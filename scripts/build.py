@@ -424,7 +424,7 @@ def main():
     modules = []
     for index, (repo, category) in enumerate(entries):
         if index:
-            time.sleep(1 + random.random())
+            time.sleep(1 + random.uniform(0, 3))
         try:
             modules.append(build_module(repo, category))
             print("ok", repo)
