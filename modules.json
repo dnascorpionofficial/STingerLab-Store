@@ -43,7 +43,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 2986,
+      "stars": 2985,
       "repo": "chenxiaolong/BCR",
       "versions": [
         {
@@ -76,7 +76,7 @@
       "homepage": "https://github.com/Pixel-Props/BetterKnownInstalled",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 598,
+      "stars": 597,
       "repo": "Pixel-Props/BetterKnownInstalled",
       "versions": [
         {
@@ -109,7 +109,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "",
-      "stars": 1569,
+      "stars": 1570,
       "repo": "bindhosts/bindhosts",
       "versions": [
         {
@@ -142,7 +142,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 931,
+      "stars": 932,
       "repo": "Seyud/device_faker",
       "versions": [
         {
@@ -214,7 +214,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "",
-      "stars": 505,
+      "stars": 504,
       "repo": "eltavine/Duck-ToolBox",
       "versions": [
         {
@@ -286,7 +286,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 281,
+      "stars": 282,
       "repo": "aerath-stuff/fgetpriority",
       "versions": [
         {
@@ -319,7 +319,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 4323,
+      "stars": 4327,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -358,7 +358,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 1882,
+      "stars": 1881,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "versions": [
         {
@@ -391,7 +391,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 535,
+      "stars": 536,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "versions": [
         {
@@ -559,7 +559,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 755,
+      "stars": 757,
       "repo": "maxsteeel/nomount",
       "versions": [
         {
@@ -625,7 +625,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 459,
+      "stars": 461,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -658,7 +658,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "",
-      "stars": 919,
+      "stars": 924,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -691,7 +691,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "",
-      "stars": 787,
+      "stars": 792,
       "repo": "qwq233/OhMyKeymint",
       "versions": [
         {
@@ -763,7 +763,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 4263,
+      "stars": 4261,
       "repo": "KOWX712/PlayIntegrityFix",
       "versions": [
         {
@@ -829,7 +829,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 505,
+      "stars": 504,
       "repo": "ZG089/Re-Malwack",
       "versions": [
         {
@@ -901,7 +901,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 4184,
+      "stars": 4185,
       "repo": "PerformanC/ReZygisk",
       "versions": [
         {
@@ -940,7 +940,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 454,
+      "stars": 457,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
@@ -973,7 +973,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 2808,
+      "stars": 2809,
       "repo": "sidex15/susfs4ksu-module",
       "versions": [
         {
@@ -1045,7 +1045,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 370,
+      "stars": 371,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "versions": [
         {
@@ -1078,7 +1078,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3559,
+      "stars": 3560,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "versions": [
         {
@@ -1111,7 +1111,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "",
-      "stars": 6517,
+      "stars": 6519,
       "repo": "5ec1cff/TrickyStore",
       "versions": [
         {
@@ -1144,7 +1144,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 1590,
+      "stars": 1591,
       "repo": "beakthoven/TrickyStoreOSS",
       "versions": [
         {
@@ -1210,14 +1210,14 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 101,
+      "stars": 102,
       "repo": "VD171/VD-Backup",
       "versions": [
         {
           "version": "v1.19",
           "versionCode": 11900,
           "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19/VD-Backup-v1.19-arm64-v8a-full.zip",
-          "changelog": "New:\n\n- Encrypted backups now seal all of their metadata, not just the data: the permissions, the app label and icon, file sizes, the file list and SELinux contexts are all encrypted, so anyone who only gets hold of the backup files learns nothing from them. The Backups list still shows everything instantly on the device that made the backup, and a backup stays portable - it restores on another device and opens on a PC with just the passphrase. ([#42](https://github.com/VD171/VD-Backup/issues/42))\n- The backup details panel gained a \"Show details\" button for an encrypted backup: enter the passphrase to view its permissions, items and device details on the spot, without restoring anything.\n- The same metadata sealing now covers the special, folder and /data/adb backups too, including their stored file index, not only app backups.\n\nFixes:\n\n- The flashless update check now fails gracefully when the device is offline or a check is already running, with a clear message, instead of an unhelpful \"could not read the response\" error.\n\n### Downloads and install\n\n- `VD-Backup-v1.19-universal-full.zip` - every architecture, every binary (incl. rclone for cloud providers and restic for snapshots). Works on any device.\n- `VD-Backup-v1.19-universal-lite.zip` - every architecture, without the two largest binaries (rclone, restic). Smallest; local, SSH/SFTP and rsync backups.\n- `VD-Backup-v1.19-<abi>-full.zip` - a single architecture, every binary (smaller than universal-full).\n\nfull = every binary, including rclone (cloud providers) and restic (snapshots).\nlite = without the two largest binaries (rclone, restic); it fetches them on demand (verified by SHA-256) the first time you use a cloud or snapshot feature. Local, SSH/SFTP and rsync work without any download.\nuniversal = every architecture; per-ABI = pick your device (arm64-v8a, armeabi-v7a, x86, x86_64).\n\nThe `assets-<abi>.tar.zst` files are the on-demand rclone+restic addons the lite edition downloads on first cloud use; they are not flashable builds, do not flash them.\n\nFlash `VD-Backup-v1.19-universal-full.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), then reboot. The installer keeps only your device's ABI and runs the mandatory `.sha256` integrity gate.\n\nAlso available in MMRL from the VD-Modules repository, with flashless incremental self-update (VDLiveUpdate) once installed.\n\n### Checksums (sha256)\n\nThe published assets:\n\n```\n99118d0a3763545c8a986f48a0117f6f0b7276905734008e26be6733743f5d32  VD-Backup-v1.19-arm64-v8a-full.zip\n64dce822e3daa75bd82f068beb89c313eacf94da09a1860673b49f818479f7d4  VD-Backup-v1.19-armeabi-v7a-full.zip\n44b89635c9e31c16f748c40e8c8a322ed93da79f8c492c0a37a24c973f16acb4  VD-Backup-v1.19-universal-full.zip\n05b2e89ab506fd96816cced040d25e7f8c395e70792190db9d14dfbd0c4b7d2c  VD-Backup-v1.19-universal-lite.zip\n6185ea140ab5466e328c0918a5d229a9f5d260ddf26b3d9dac86f5ab59da274c  VD-Backup-v1.19-x86-full.zip\n2875ad68a3ddaf9cd6f6ba7bc566e744898aff0ffe81309f926761c27667be61  VD-Backup-v1.19-x86_64-full.zip\neacad16ff2016aa97183086dae5b99e48f365e22a83c5a30aa61985d3f849aeb  assets-v1.19-arm64-v8a.tar.zst\n9324b5bd9276f5e3bf1063b53c8884e311c7205f13c0c10b1def7366b24ad88c  assets-v1.19-armeabi-v7a.tar.zst\n3ab2a7f7ca93e70a5beb57b25519241ab370e0b8b7d886676ea8c23620fcf131  assets-v1.19-x86.tar.zst\n5573589d774ea704d19373c7694ab2028e5b10cf566c5c875afd33f49201fc22  assets-v1.19-x86_64.tar.zst\n```\n\nEvery shipped binary (`bin/<abi>/*`) is listed in the attached `SHA256SUMS.txt`, and each zip carries a `.sha256` companion next to every file that the on-device install gate verifies.\n\n### See also\n\n- [COPG-VD](https://github.com/VD171/COPG-VD)\n- [VD-dropbear](https://github.com/VD171/VD-dropbear)\n- [VD-Google](https://github.com/VD171/VD-Google)\n- [VD-Installer](https://github.com/VD171/VD-Installer)\n- [VD-Infos](https://github.com/VD171/VD-Infos)\n- [VDLiveUpdate](https://github.com/VD171/VDLiveUpdate)\n- [VD-Modules](https://github.com/VD171/VD-Modules)\n- [build.prop](https://github.com/VictorGabriel7Dev/build.prop)\n- [mtproto-store](https://github.com/VictorGabriel7Dev/mtproto-store)\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelog": "New:\n\n- Encrypted backups now seal all of their metadata, not just the data: the permissions, the app label and icon, file sizes, the file list and SELinux contexts are all encrypted, so anyone who only gets hold of the backup files learns nothing from them. The Backups list still shows everything instantly on the device that made the backup, and a backup stays portable - it restores on another device and opens on a PC with just the passphrase. ([#42](https://github.com/VD171/VD-Backup/issues/42))\n- The backup details panel gained a \"Show details\" button for an encrypted backup: enter the passphrase to view its permissions, items and device details on the spot, without restoring anything.\n- The same metadata sealing now covers the special, folder and /data/adb backups too, including their stored file index, not only app backups.\n\nFixes:\n\n- The flashless update check now fails gracefully when the device is offline or a check is already running, with a clear message, instead of an unhelpful \"could not read the response\" error.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
           "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.19",
           "size": 60986695,
           "sha256": "99118d0a3763545c8a986f48a0117f6f0b7276905734008e26be6733743f5d32",
@@ -1306,7 +1306,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 13358,
+      "stars": 13364,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
@@ -1349,20 +1349,20 @@
       "repo": "VeryBaaad/ZNNext",
       "versions": [
         {
-          "version": "v2.22.0.1 (458-952f9de-release)",
-          "versionCode": 458,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.0.1/ZNNext-v2.22.0.1-458-952f9de-release.zip",
-          "changelog": "## What's Changed\n* chore(deps): bump @vueuse/core from 15.0.0 to 15.1.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/236\n* chore(deps): bump @m3e/web from 2.13.6 to 2.13.7 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/235\n* feat(riscv64): enable yukiplt for hooking by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/231\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.0...v2.22.0.1",
-          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.22.0.1",
-          "size": 6336729,
-          "sha256": "cd07fcc82001fb8543df1e3330226ef74139c137a242d76900b0c5d39b64238a",
-          "timestamp": 1795790155000,
+          "version": "v2.22.2.2 (500-68d8953-release)",
+          "versionCode": 500,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.2.2/ZNNext-v2.22.2.2-500-68d8953-release.zip",
+          "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.0.1...v2.22.2.2",
+          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.22.2.2",
+          "size": 6564555,
+          "sha256": "410731d2549bb91e2cf9f3adb3b4f4fba9680472adaab66c0eeaf7a5f21984b9",
+          "timestamp": 1795872592000,
           "assets": [
             {
-              "name": "ZNNext-v2.22.0.1-458-952f9de-release.zip",
-              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.0.1/ZNNext-v2.22.0.1-458-952f9de-release.zip",
-              "size": 6336729,
-              "sha256": "cd07fcc82001fb8543df1e3330226ef74139c137a242d76900b0c5d39b64238a"
+              "name": "ZNNext-v2.22.2.2-500-68d8953-release.zip",
+              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.2.2/ZNNext-v2.22.2.2-500-68d8953-release.zip",
+              "size": 6564555,
+              "sha256": "410731d2549bb91e2cf9f3adb3b4f4fba9680472adaab66c0eeaf7a5f21984b9"
             }
           ]
         }
@@ -1378,7 +1378,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "",
-      "stars": 1071,
+      "stars": 1070,
       "repo": "LSPosed/ZygiskNext",
       "versions": [
         {
