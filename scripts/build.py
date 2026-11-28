@@ -3,8 +3,10 @@ import hashlib
 import io
 import json
 import os
+import random
 import re
 import sys
+import time
 import urllib.request
 import zipfile
 from datetime import datetime
@@ -420,7 +422,9 @@ def main():
     entries = write_entries(read_entries())
     prune_icons(entries)
     modules = []
-    for repo, category in entries:
+    for index, (repo, category) in enumerate(entries):
+        if index:
+            time.sleep(1 + random.random())
         try:
             modules.append(build_module(repo, category))
             print("ok", repo)
