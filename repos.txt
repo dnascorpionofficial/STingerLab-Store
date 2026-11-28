@@ -1,0 +1,79 @@
+1. chenxiaolong/BCR
+
+2. Pixel-Props/BetterKnownInstalled
+
+3. bindhosts/bindhosts
+
+4. rrr333nnn333/BRENE
+
+5. AlirezaParsi/COPG
+
+6. Seyud/device_faker
+
+7. flipphoneguy/DirtySepolicy_Bypass
+
+8. eltavine/Duck-ToolBox
+
+9. Rem01Gaming/encore
+
+10. aerath-stuff/fgetpriority
+
+11. frknkrc44/HMA-OSS
+
+12. KernelSU-Next/KPatch-Next-Module
+
+13. silvzr/LSP-IrenaX
+
+14. Hybrid-Mount/meta-hybrid_mount
+
+15. Tools-cx-app/meta-magic_mount-rs
+
+16. JingMatrix/NeoZygisk
+
+17. maxsteeel/nomount
+
+18. LyraVoid/NoShot
+
+19. HSSkyBoy/NyaZygisk
+
+20. ITxiao6666/OhMyKeymint
+
+21. qwq233/OhMyKeymint
+
+22. OnyxZygisk/OnyxZygisk
+
+23. KOWX712/PlayIntegrityFix
+
+24. osm0sis/PlayIntegrityFork
+
+25. ZG089/Re-Malwack
+
+26. ThePedroo/ReLSPosed
+
+27. PerformanC/ReZygisk
+
+28. inforcqb/susfs4ksu-for-lkm
+
+29. sidex15/susfs4ksu-module
+
+30. JingMatrix/TEESimulator
+
+31. PerformanC/Treat-Wheel-Zygisk
+
+32. KOWX712/Tricky-Addon-Update-Target-List
+
+33. 5ec1cff/TrickyStore
+
+34. beakthoven/TrickyStoreOSS
+
+35. VD171/VD-dropbear
+
+36. VD171/VD-Installer
+
+37. JingMatrix/Vector
+
+38. VeryBaaad/ZNNext
+
+39. j-hc/zygisk-detach
+
+40. LSPosed/ZygiskNext

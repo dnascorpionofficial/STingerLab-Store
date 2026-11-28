@@ -1,0 +1,444 @@
+#!/usr/bin/env python3
+import hashlib
+import io
+import json
+import os
+import re
+import sys
+import urllib.request
+import zipfile
+from datetime import datetime
+
+API = "https://api.github.com"
+RAW = "https://raw.githubusercontent.com"
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
+STORE_NAME = os.environ.get("STORE_NAME", "STingerLab Store")
+MAX_HASH_BYTES = 120 * 1024 * 1024
+MAX_CHANGELOG = 8000
+MAX_ASSETS = 12
+MAX_ICON_BYTES = 512 * 1024
+ICON_DIR = "icons"
+ICON_EXTS = (".png", ".jpg", ".jpeg", ".webp")
+ICON_NAMES = [base + "icon" + ext for base in ("", "webroot/") for ext in ICON_EXTS]
+STORE_REPO = os.environ.get("GITHUB_REPOSITORY", "dnascorpionofficial/STingerLab-Store")
+NAME_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+
+
+def request(url, method="GET"):
+    headers = {"User-Agent": "stingerlab-store"}
+    if url.startswith(API):
+        headers["Accept"] = "application/vnd.github+json"
+        if TOKEN:
+            headers["Authorization"] = "Bearer " + TOKEN
+    return urllib.request.urlopen(urllib.request.Request(url, headers=headers, method=method), timeout=60)
+
+
+def get_json(url):
+    with request(url) as r:
+        return json.loads(r.read())
+
+
+def get_text(url):
+    try:
+        with request(url) as r:
+            return r.read(256 * 1024).decode("utf-8", "replace")
+    except Exception:
+        return ""
+
+
+def exists(url):
+    try:
+        with request(url, "HEAD"):
+            return True
+    except Exception:
+        return False
+
+
+def parse_props(text):
+    out = {}
+    for line in text.splitlines():
+        if "=" in line:
+            k, v = line.split("=", 1)
+            out[k.strip()] = v.strip()
+    return out
+
+
+def pick_icon(z, props):
+    names = {n.lower(): n for n in z.namelist()}
+    wanted = []
+    declared = props.get("icon", "").strip().lstrip("/").removeprefix("./").lower()
+    if declared and not declared.startswith("http"):
+        wanted.append(declared)
+    wanted += ICON_NAMES
+    for want in wanted:
+        name = names.get(want)
+        if name is None or os.path.splitext(name)[1].lower() not in ICON_EXTS:
+            continue
+        if z.getinfo(name).file_size > MAX_ICON_BYTES:
+            continue
+        return os.path.splitext(name)[1].lower(), z.read(name)
+    return None
+
+
+def inspect_zip(asset):
+    digest = asset.get("digest") or ""
+    known = digest[7:] if digest.startswith("sha256:") else ""
+    if asset.get("size", 0) > MAX_HASH_BYTES:
+        return known, {}, None, None, None
+    try:
+        h = hashlib.sha256()
+        buf = io.BytesIO()
+        with request(asset["browser_download_url"]) as r:
+            while True:
+                chunk = r.read(1024 * 1024)
+                if not chunk:
+                    break
+                h.update(chunk)
+                buf.write(chunk)
+        props = {}
+        icon = None
+        with zipfile.ZipFile(buf) as z:
+            names = z.namelist()
+            valid = "module.prop" in names
+            if valid:
+                props = parse_props(z.read("module.prop").decode("utf-8", "replace"))
+            icon = pick_icon(z, props)
+            webui = any(n.lower().startswith("webroot/") for n in names)
+        return known or h.hexdigest(), props, icon, webui, valid
+    except Exception:
+        return known, {}, None, None, None
+
+
+NOT_A_MODULE = re.compile(r"(^|[-_.\s])(source|sources|src|symbols?|mapping|samples?)([-_.\s]|$)", re.I)
+
+
+def select_module_zips(zips, inspect=None):
+    inspect = inspect or inspect_zip
+    zips = zips[:MAX_ASSETS]
+    if len(zips) == 1:
+        sha, props, icon, webui, _ = inspect(zips[0])
+        return [(zips[0], sha, props, icon, webui)]
+    found = []
+    for a in zips:
+        if NOT_A_MODULE.search(a["name"]):
+            print("  skip (name)", a["name"])
+            continue
+        sha, props, icon, webui, valid = inspect(a)
+        if valid is False:
+            print("  skip (no module.prop)", a["name"])
+            continue
+        found.append((a, sha, props, icon, webui))
+    return found
+
+
+def icon_key(repo):
+    return repo.replace("/", "__")
+
+
+def drop_icon(repo, keep=""):
+    if not os.path.isdir(ICON_DIR):
+        return
+    for old in os.listdir(ICON_DIR):
+        if os.path.splitext(old)[0] == icon_key(repo) and old != keep:
+            os.remove(os.path.join(ICON_DIR, old))
+
+
+def save_icon(repo, icon):
+    ext, data = icon
+    os.makedirs(ICON_DIR, exist_ok=True)
+    name = icon_key(repo) + ext
+    drop_icon(repo, name)
+    path = os.path.join(ICON_DIR, name)
+    same = False
+    if os.path.isfile(path):
+        with open(path, "rb") as f:
+            same = f.read() == data
+    if not same:
+        with open(path, "wb") as f:
+            f.write(data)
+    return f"{RAW}/{STORE_REPO}/HEAD/{ICON_DIR}/{name}"
+
+
+def prune_icons(entries):
+    if not os.path.isdir(ICON_DIR):
+        return
+    keep = {icon_key(repo) for repo, category in entries}
+    for old in os.listdir(ICON_DIR):
+        if os.path.splitext(old)[0] not in keep:
+            os.remove(os.path.join(ICON_DIR, old))
+
+
+def changelog(rel):
+    text = (rel.get("body") or "").replace("\r\n", "\n").strip()
+    if len(text) <= MAX_CHANGELOG:
+        return text
+    text = text[:MAX_CHANGELOG].rsplit("\n", 1)[0]
+    if text.count("```") % 2:
+        text += "\n```"
+    unclosed = len(re.findall(r"<details\b", text, re.I)) - len(re.findall(r"</details\s*>", text, re.I))
+    if unclosed > 0:
+        text += "\n\n" + "\n".join(["</details>"] * unclosed)
+    return text + "\n\n[Full release notes](" + rel.get("html_url", "") + ")"
+
+
+def to_int(value):
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return 0
+
+
+def clean(name):
+    name = name.strip()
+    if "github.com/" in name:
+        name = name.split("github.com/", 1)[1]
+    name = name.split("?", 1)[0].split("#", 1)[0]
+    parts = [p for p in name.split("/") if p]
+    if len(parts) < 2:
+        return ""
+    repo = parts[0] + "/" + parts[1].removesuffix(".git")
+    return repo if NAME_RE.match(repo) else ""
+
+
+NUMBER = re.compile(r"^\s*\d+[.)]\s+")
+
+
+def ensure_files():
+    os.makedirs(ICON_DIR, exist_ok=True)
+    if not os.path.isfile("repos.txt"):
+        open("repos.txt", "w", encoding="utf-8").close()
+    if not os.path.isfile("modules.json"):
+        with open("modules.json", "w", encoding="utf-8") as f:
+            json.dump({"name": STORE_NAME, "modules": []}, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+
+
+def read_entries():
+    entries = []
+    with open("repos.txt", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            repo, _, category = NUMBER.sub("", line).partition("|")
+            repo = clean(repo)
+            if repo:
+                entries.append((repo, category.strip()))
+    return entries
+
+
+def sort_entries(entries):
+    unique = {}
+    for repo, category in entries:
+        old = unique.get(repo.lower())
+        unique[repo.lower()] = (old[0] if old else repo, category or (old[1] if old else ""))
+    owner_name = lambda e: (e[0].split("/")[1].lower(), e[0].split("/")[0].lower())
+    return sorted(unique.values(), key=owner_name)
+
+
+def write_entries(entries):
+    entries = sort_entries(entries)
+    lines = [f"{i}. {repo}" + (f" | {category}" if category else "") for i, (repo, category) in enumerate(entries, 1)]
+    with open("repos.txt", "w", encoding="utf-8") as f:
+        f.write("\n\n".join(lines) + ("\n" if lines else ""))
+    return entries
+
+
+def add_entries(text):
+    entries = read_entries()
+    for part in re.split(r"[\n,]", text):
+        part = part.strip()
+        if not part:
+            continue
+        raw, _, category = part.partition("|")
+        repo = clean(raw)
+        if not repo:
+            sys.exit("Invalid repo name: " + raw.strip())
+        entries.append((repo, category.strip()))
+    write_entries(entries)
+
+
+def build_module(repo, category):
+    owner, name = repo.split("/")
+    info = get_json(f"{API}/repos/{repo}")
+    releases = get_json(f"{API}/repos/{repo}/releases?per_page=10")
+    versions = []
+    first_props = {}
+    first_icon = None
+    first_webui = None
+    for rel in releases:
+        if rel.get("draft") or rel.get("prerelease"):
+            continue
+        zips = [a for a in rel.get("assets", []) if a["name"].lower().endswith(".zip")]
+        if not zips:
+            continue
+        picked = select_module_zips(zips)
+        if not picked:
+            continue
+        asset, sha256, zip_props, zip_icon, zip_webui = picked[0]
+        tag = rel["tag_name"]
+        props = {**parse_props(get_text(f"{RAW}/{repo}/{tag}/module.prop")), **zip_props}
+        if not versions:
+            first_props = props
+            first_icon = zip_icon
+            first_webui = zip_webui
+        assets = []
+        for a, a_sha, _, _, _ in picked:
+            assets.append({
+                "name": a["name"],
+                "zipUrl": a["browser_download_url"],
+                "size": a.get("size", 0),
+                "sha256": a_sha,
+            })
+        versions.append({
+            "version": props.get("version") or tag,
+            "versionCode": to_int(props.get("versionCode")),
+            "zipUrl": asset["browser_download_url"],
+            "changelog": changelog(rel),
+            "changelogUrl": rel.get("html_url", ""),
+            "size": asset.get("size", 0),
+            "sha256": sha256,
+            "timestamp": 0,
+            "assets": assets,
+        })
+        published = rel.get("published_at") or ""
+        if published:
+            versions[-1]["timestamp"] = int(datetime.strptime(published, "%Y-%m-%dT%H:%M:%SZ").timestamp() * 1000)
+        break
+    if not versions:
+        raise RuntimeError("no release with a module .zip asset")
+    icon_url = ""
+    declared = first_props.get("icon", "").strip()
+    if first_icon:
+        icon_url = save_icon(repo, first_icon)
+    else:
+        drop_icon(repo)
+        if declared.lower().startswith("http"):
+            icon_url = declared
+        elif exists(f"{RAW}/{repo}/HEAD/icon.png"):
+            icon_url = f"{RAW}/{repo}/HEAD/icon.png"
+    licence = info.get("license") or {}
+    spdx = licence.get("spdx_id") or ""
+    module = {
+        "id": first_props.get("id") or name,
+        "name": first_props.get("name") or name,
+        "author": first_props.get("author") or owner,
+        "description": first_props.get("description") or info.get("description") or "",
+        "icon": icon_url,
+        "homepage": info.get("html_url", ""),
+        "license": "" if spdx == "NOASSERTION" else spdx,
+        "category": category,
+        "stars": info.get("stargazers_count", 0),
+        "repo": repo,
+        "versions": versions,
+    }
+    if first_webui is not None:
+        module["webui"] = first_webui
+    return module
+
+
+def rate_limit():
+    try:
+        return get_json(f"{API}/rate_limit")["resources"]["core"]
+    except Exception:
+        return None
+
+
+def report(lines):
+    text = "\n".join(lines)
+    print(text)
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write("\n".join("- " + line for line in lines) + "\n")
+
+
+def report_limits():
+    core = rate_limit()
+    lines = ["Token: " + os.environ.get("TOKEN_SOURCE", "none")]
+    if core:
+        lines.append(f"API calls available: {core['remaining']} of {core['limit']}")
+    report(lines)
+    return core
+
+
+def report_usage(start):
+    end = rate_limit()
+    if start and end:
+        report([f"API calls used this run: {start['remaining'] - end['remaining']}", f"API calls left: {end['remaining']} of {end['limit']}"])
+
+
+def latest(module):
+    versions = module.get("versions") or [{}]
+    return versions[0]
+
+
+def build_message(previous, modules):
+    current = {m.get("repo", ""): m for m in modules}
+    added, updated, removed = [], [], []
+    for repo, m in current.items():
+        new = latest(m)
+        old_module = previous.get(repo)
+        if old_module is None:
+            added.append(f"{m['name']}: {new.get('version', '')}".rstrip(": "))
+            continue
+        old = latest(old_module)
+        keys = ("version", "versionCode", "zipUrl")
+        if any(old.get(k) != new.get(k) for k in keys):
+            if old.get("version") != new.get("version"):
+                updated.append(f"{m['name']}: {old.get('version', '')} \u2192 {new.get('version', '')}")
+            else:
+                updated.append(f"{m['name']}: {new.get('version', '')}")
+    for repo, m in previous.items():
+        if repo not in current:
+            removed.append(m.get("name", repo))
+    groups = [("Added", added), ("Updated", updated), ("Removed", removed)]
+    groups = [(label, items) for label, items in groups if items]
+    if not groups:
+        return "Refresh store data"
+    subject = ", ".join(f"{len(items)} Module{'s' if len(items) != 1 else ''} {label}" for label, items in groups)
+    if len(groups) == 1:
+        body = "\n".join(groups[0][1])
+    else:
+        body = "\n\n".join(label + "\n" + "\n".join("- " + i for i in items) for label, items in groups)
+    return subject + "\n\n" + body
+
+
+def main():
+    ensure_files()
+    args = sys.argv[1:]
+    if args[:1] == ["--add"] and len(args) > 1 and args[1].strip():
+        add_entries(args[1])
+
+    previous = {}
+    if os.path.isfile("modules.json"):
+        with open("modules.json", encoding="utf-8") as f:
+            for m in json.load(f).get("modules", []):
+                previous[m.get("repo", "")] = m
+
+    start = report_limits()
+    entries = write_entries(read_entries())
+    prune_icons(entries)
+    modules = []
+    for repo, category in entries:
+        try:
+            modules.append(build_module(repo, category))
+            print("ok", repo)
+        except Exception as e:
+            print("failed", repo, e)
+            if repo in previous:
+                modules.append(previous[repo])
+
+    modules.sort(key=lambda m: m["name"].lower())
+    with open("modules.json", "w", encoding="utf-8") as f:
+        json.dump({"name": STORE_NAME, "modules": modules}, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+    report_usage(start)
+    message_file = os.environ.get("COMMIT_MSG_FILE")
+    if message_file:
+        with open(message_file, "w", encoding="utf-8") as f:
+            f.write(build_message(previous, modules) + "\n")
+
+
+main()
