@@ -11,6 +11,8 @@ import urllib.request
 import zipfile
 from datetime import datetime
 
+sys.stdout.reconfigure(line_buffering=True)
+
 API = "https://api.github.com"
 RAW = "https://raw.githubusercontent.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -513,11 +515,21 @@ def main():
     for index, (repo, category) in enumerate(entries):
         if index:
             time.sleep(1 + random.uniform(0, 3))
+        position = f"[{index + 1}/{len(entries)}]"
         try:
-            modules.append(build_module(repo, category))
-            print("ok", repo)
+            module = build_module(repo, category)
+            modules.append(module)
+            old_module = previous.get(repo)
+            new_version = latest(module).get("version", "")
+            if old_module is None:
+                status = "new"
+            elif latest(old_module).get("version") != new_version:
+                status = f"updated from {latest(old_module).get('version', '')}"
+            else:
+                status = "unchanged"
+            print(f"{position} ok {repo} {new_version} ({status})")
         except Exception as e:
-            print("failed", repo, e)
+            print(f"{position} failed {repo}: {e}")
             failed.append((repo, e))
             if repo in previous:
                 modules.append(previous[repo])
