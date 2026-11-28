@@ -66,15 +66,16 @@
 
 34. beakthoven/TrickyStoreOSS
 
-35. VD171/VD-dropbear
+35. VD171/VD-Backup
 
-36. VD171/VD-Installer
+36. VD171/VD-dropbear
 
-37. JingMatrix/Vector
+37. VD171/VD-Installer
 
-38. VeryBaaad/ZNNext
+38. JingMatrix/Vector
 
-39. j-hc/zygisk-detach
+39. VeryBaaad/ZNNext
 
-40. LSPosed/ZygiskNext
-https://github.com/VD171/VD-Backup
+40. j-hc/zygisk-detach
+
+41. LSPosed/ZygiskNext
