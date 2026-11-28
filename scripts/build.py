@@ -20,6 +20,7 @@ MAX_CHANGELOG = 8000
 MAX_ASSETS = 12
 MAX_ICON_BYTES = 512 * 1024
 ICON_DIR = "icons"
+ICON_CHANGED = set()
 ICON_EXTS = (".png", ".jpg", ".jpeg", ".webp")
 ICON_NAMES = [base + "icon" + ext for base in ("", "webroot/") for ext in ICON_EXTS]
 STORE_REPO = os.environ.get("GITHUB_REPOSITORY", "dnascorpionofficial/STingerLab-Store")
@@ -143,6 +144,7 @@ def drop_icon(repo, keep=""):
     for old in os.listdir(ICON_DIR):
         if os.path.splitext(old)[0] == icon_key(repo) and old != keep:
             os.remove(os.path.join(ICON_DIR, old))
+            ICON_CHANGED.add(repo)
 
 
 def save_icon(repo, icon):
@@ -158,6 +160,7 @@ def save_icon(repo, icon):
     if not same:
         with open(path, "wb") as f:
             f.write(data)
+        ICON_CHANGED.add(repo)
     return f"{RAW}/{STORE_REPO}/HEAD/{ICON_DIR}/{name}"
 
 
@@ -309,6 +312,8 @@ def build_module(repo, category):
         break
     if not versions:
         raise RuntimeError("no release with a module .zip asset")
+    if first_webui is None and versions[0]["size"] <= MAX_HASH_BYTES:
+        raise RuntimeError("could not read the release zip")
     icon_url = ""
     declared = first_props.get("icon", "").strip()
     if first_icon:
@@ -346,6 +351,15 @@ def rate_limit():
         return None
 
 
+def github_reachable(attempts=3, wait=15):
+    for attempt in range(attempts):
+        if rate_limit() is not None and exists(f"{RAW}/{STORE_REPO}/HEAD/repos.txt"):
+            return True
+        if attempt < attempts - 1:
+            time.sleep(wait)
+    return False
+
+
 def report(lines):
     text = "\n".join(lines)
     print(text)
@@ -375,9 +389,38 @@ def latest(module):
     return versions[0]
 
 
-def build_message(previous, modules):
+DETAIL_FIELDS = (
+    ("id", "id"),
+    ("name", "name"),
+    ("author", "author"),
+    ("description", "description"),
+    ("homepage", "homepage"),
+    ("license", "license"),
+    ("category", "category"),
+)
+SUBJECT_LIMIT = 72
+GROUP_LIMIT = 8
+TINY = {"Added": "add", "Updated": "upd", "Removed": "rm", "Stars": "stars", "Icons": "icons", "Edited": "edit", "Store": "store", "Failed": "fail"}
+
+
+def plural(n, word):
+    return f"{n} {word}{'s' if n != 1 else ''}"
+
+
+def capped(items):
+    if len(items) <= GROUP_LIMIT:
+        return items
+    return items[:GROUP_LIMIT] + [f"and {len(items) - GROUP_LIMIT} more"]
+
+
+def one_line(text, limit=60):
+    line = (str(text).strip().splitlines() or [""])[0]
+    return line if len(line) <= limit else line[: limit - 1] + "\u2026"
+
+
+def build_message(previous, modules, old_store="", new_store="", failed=()):
     current = {m.get("repo", ""): m for m in modules}
-    added, updated, removed = [], [], []
+    added, updated, removed, stars, icons, edited = [], [], [], [], [], []
     for repo, m in current.items():
         new = latest(m)
         old_module = previous.get(repo)
@@ -385,43 +428,88 @@ def build_message(previous, modules):
             added.append(f"{m['name']}: {new.get('version', '')}".rstrip(": "))
             continue
         old = latest(old_module)
+        old_icon, new_icon = old_module.get("icon", ""), m.get("icon", "")
+        if repo in ICON_CHANGED or old_icon != new_icon:
+            state = "removed" if old_icon and not new_icon else "added" if new_icon and not old_icon else "updated"
+            icons.append(f"{m['name']}: {state}")
+        if old_module.get("stars") != m.get("stars"):
+            stars.append(f"{m['name']}: {old_module.get('stars', 0)} \u2192 {m.get('stars', 0)}")
         keys = ("version", "versionCode", "zipUrl")
         if any(old.get(k) != new.get(k) for k in keys):
             if old.get("version") != new.get("version"):
                 updated.append(f"{m['name']}: {old.get('version', '')} \u2192 {new.get('version', '')}")
             else:
                 updated.append(f"{m['name']}: {new.get('version', '')}")
+        elif any(old.get(k) != new.get(k) for k in ("sha256", "size", "assets")):
+            updated.append(f"{m['name']}: {new.get('version', '')} (files changed)")
+        labels = []
+        for key, label in DETAIL_FIELDS:
+            if old_module.get(key) != m.get(key):
+                if key == "name":
+                    label = f"name ({old_module.get('name', '')} \u2192 {m.get('name', '')})"
+                labels.append(label)
+        if old_module.get("webui") != m.get("webui"):
+            labels.append("WebUI " + ("enabled" if m.get("webui") else "disabled"))
+        if old.get("changelog") != new.get("changelog") or old.get("changelogUrl") != new.get("changelogUrl"):
+            labels.append("release notes")
+        if old.get("timestamp") != new.get("timestamp"):
+            labels.append("release date")
+        if labels:
+            edited.append(f"{m['name']}: {', '.join(labels)}")
     for repo, m in previous.items():
         if repo not in current:
             removed.append(m.get("name", repo))
-    groups = [("Added", added), ("Updated", updated), ("Removed", removed)]
-    groups = [(label, items) for label, items in groups if items]
+    store = [f"{old_store} \u2192 {new_store}"] if old_store and new_store and old_store != new_store else []
+    fails = [f"{repo}: {one_line(reason)}" for repo, reason in failed]
+
+    groups = [
+        (plural(len(added), "Module") + " Added", "Added", "Added", added),
+        (plural(len(updated), "Module") + " Updated", "Updated", "Updated", updated),
+        (plural(len(removed), "Module") + " Removed", "Removed", "Removed", removed),
+        (plural(len(stars), "Star Count") + " Changed", "Stars", "Stars", stars),
+        (plural(len(icons), "Icon") + " Changed", "Icons", "Icons", icons),
+        (plural(len(edited), "Module") + " Edited", "Edited", "Edited", edited),
+        ("Store Renamed", "Store", "Store", store),
+        (plural(len(fails), "Build") + " Failed", "Failed", "Failed", fails),
+    ]
+    groups = [g for g in groups if g[3]]
     if not groups:
         return "Refresh store data"
-    subject = ", ".join(f"{len(items)} Module{'s' if len(items) != 1 else ''} {label}" for label, items in groups)
+    subject = ", ".join(g[0] for g in groups)
+    if len(subject) > SUBJECT_LIMIT:
+        subject = ", ".join(f"{len(g[3])} {g[1]}" for g in groups)
+    if len(subject) > SUBJECT_LIMIT:
+        subject = ", ".join(TINY[g[1]] if g[1] == "Store" else f"{len(g[3])} {TINY[g[1]]}" for g in groups)
     if len(groups) == 1:
-        body = "\n".join(groups[0][1])
+        body = "\n".join(capped(groups[0][3]))
     else:
-        body = "\n\n".join(label + "\n" + "\n".join("- " + i for i in items) for label, items in groups)
+        body = "\n\n".join(g[2] + "\n" + "\n".join("- " + i for i in capped(g[3])) for g in groups)
     return subject + "\n\n" + body
 
 
 def main():
     ensure_files()
     args = sys.argv[1:]
+    if not github_reachable():
+        report(["GitHub is unreachable, skipped this run"])
+        sys.exit(1 if args[:1] == ["--add"] and len(args) > 1 and args[1].strip() else 0)
     if args[:1] == ["--add"] and len(args) > 1 and args[1].strip():
         add_entries(args[1])
 
     previous = {}
+    old_store = ""
     if os.path.isfile("modules.json"):
         with open("modules.json", encoding="utf-8") as f:
-            for m in json.load(f).get("modules", []):
+            data = json.load(f)
+            old_store = data.get("name", "")
+            for m in data.get("modules", []):
                 previous[m.get("repo", "")] = m
 
     start = report_limits()
     entries = write_entries(read_entries())
     prune_icons(entries)
     modules = []
+    failed = []
     for index, (repo, category) in enumerate(entries):
         if index:
             time.sleep(1 + random.uniform(0, 3))
@@ -430,6 +518,7 @@ def main():
             print("ok", repo)
         except Exception as e:
             print("failed", repo, e)
+            failed.append((repo, e))
             if repo in previous:
                 modules.append(previous[repo])
 
@@ -442,7 +531,7 @@ def main():
     message_file = os.environ.get("COMMIT_MSG_FILE")
     if message_file:
         with open(message_file, "w", encoding="utf-8") as f:
-            f.write(build_message(previous, modules) + "\n")
+            f.write(build_message(previous, modules, old_store, STORE_NAME, failed) + "\n")
 
 
 main()
