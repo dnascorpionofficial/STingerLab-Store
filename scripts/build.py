@@ -17,7 +17,7 @@ API = "https://api.github.com"
 RAW = "https://raw.githubusercontent.com"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 STORE_NAME = os.environ.get("STORE_NAME", "STingerLab Store")
-MAX_HASH_BYTES = 120 * 1024 * 1024
+MAX_HASH_BYTES = 300 * 1024 * 1024
 MAX_CHANGELOG = 8000
 MAX_ASSETS = 12
 MAX_ICON_BYTES = 512 * 1024
@@ -41,14 +41,6 @@ def request(url, method="GET"):
 def get_json(url):
     with request(url) as r:
         return json.loads(r.read())
-
-
-def get_text(url):
-    try:
-        with request(url) as r:
-            return r.read(256 * 1024).decode("utf-8", "replace")
-    except Exception:
-        return ""
 
 
 def exists(url):
@@ -134,6 +126,26 @@ def select_module_zips(zips, inspect=None):
             continue
         found.append((a, sha, props, icon, webui))
     return found
+
+
+def first_candidate(zips):
+    zips = zips[:MAX_ASSETS]
+    if len(zips) == 1:
+        return zips[0]
+    return next((a for a in zips if not NOT_A_MODULE.search(a["name"])), None)
+
+
+def reusable(old, zips):
+    if not old or "webui" not in old or not old.get("versions"):
+        return None
+    saved = old["versions"][0]
+    cand = first_candidate(zips)
+    if not cand:
+        return None
+    digest = (cand.get("digest") or "")[7:]
+    if digest and saved.get("zipUrl") == cand["browser_download_url"] and saved.get("sha256") == digest:
+        return cand, saved
+    return None
 
 
 def icon_key(repo):
@@ -265,7 +277,7 @@ def add_entries(text):
     write_entries(entries)
 
 
-def build_module(repo, category):
+def build_module(repo, category, old=None):
     owner, name = repo.split("/")
     info = get_json(f"{API}/repos/{repo}")
     releases = get_json(f"{API}/repos/{repo}/releases?per_page=10")
@@ -273,30 +285,48 @@ def build_module(repo, category):
     first_props = {}
     first_icon = None
     first_webui = None
+    reused = False
     for rel in releases:
         if rel.get("draft"):
             continue
         zips = [a for a in rel.get("assets", []) if a["name"].lower().endswith(".zip")]
         if not zips:
             continue
-        picked = select_module_zips(zips)
-        if not picked:
-            continue
-        asset, sha256, zip_props, zip_icon, zip_webui = picked[0]
+        hit = reusable(old, zips)
+        if hit:
+            asset, saved = hit
+            sha256 = saved["sha256"]
+            props = {
+                "id": old.get("id"),
+                "name": old.get("name"),
+                "author": old.get("author"),
+                "description": old.get("description"),
+                "version": saved.get("version"),
+                "versionCode": saved.get("versionCode"),
+            }
+            zip_icon = None
+            zip_webui = old["webui"]
+            picked = [(asset, sha256, props, None, zip_webui)]
+            reused = True
+        else:
+            picked = select_module_zips(zips)
+            if not picked:
+                continue
+            asset, sha256, props, zip_icon, zip_webui = picked[0]
         tag = rel["tag_name"]
-        props = {**parse_props(get_text(f"{RAW}/{repo}/{tag}/module.prop")), **zip_props}
         if not versions:
             first_props = props
             first_icon = zip_icon
             first_webui = zip_webui
-        assets = []
-        for a, a_sha, _, _, _ in picked:
-            assets.append({
+        assets = saved["assets"] if hit else [
+            {
                 "name": a["name"],
                 "zipUrl": a["browser_download_url"],
                 "size": a.get("size", 0),
                 "sha256": a_sha,
-            })
+            }
+            for a, a_sha, _, _, _ in picked
+        ]
         versions.append({
             "version": props.get("version") or tag,
             "prerelease": bool(rel.get("prerelease")),
@@ -319,14 +349,18 @@ def build_module(repo, category):
         raise RuntimeError("could not read the release zip")
     icon_url = ""
     declared = first_props.get("icon", "").strip()
-    if first_icon:
+    if reused:
+        icon_url = old.get("icon", "")
+    elif first_icon:
         icon_url = save_icon(repo, first_icon)
     else:
         drop_icon(repo)
         if declared.lower().startswith("http"):
             icon_url = declared
-        elif exists(f"{RAW}/{repo}/HEAD/icon.png"):
-            icon_url = f"{RAW}/{repo}/HEAD/icon.png"
+        else:
+            found = next((n for n in ICON_NAMES if exists(f"{RAW}/{repo}/HEAD/{n}")), None)
+            if found:
+                icon_url = f"{RAW}/{repo}/HEAD/{found}"
     licence = info.get("license") or {}
     spdx = licence.get("spdx_id") or ""
     module = {
@@ -518,7 +552,7 @@ def main():
             time.sleep(1 + random.uniform(0, 3))
         position = f"[{index + 1}/{len(entries)}]"
         try:
-            module = build_module(repo, category)
+            module = build_module(repo, category, previous.get(repo))
             modules.append(module)
             old_module = previous.get(repo)
             new_version = latest(module).get("version", "")
@@ -527,7 +561,10 @@ def main():
             elif latest(old_module).get("version") != new_version:
                 status = f"updated from {latest(old_module).get('version', '')}"
             else:
-                status = "unchanged"
+                changed = [k for k in sorted(set(module) | set(old_module)) if k != "versions" and module.get(k) != old_module.get(k)]
+                if module.get("versions") != old_module.get("versions"):
+                    changed.append("release")
+                status = "changed: " + ", ".join(changed) if changed else "unchanged"
             print(f"{position} ok {repo} {new_version} ({status})")
         except Exception as e:
             print(f"{position} failed {repo}: {e}")
