@@ -220,7 +220,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "",
-      "stars": 506,
+      "stars": 507,
       "repo": "eltavine/Duck-ToolBox",
       "versions": [
         {
@@ -313,6 +313,40 @@
               "zipUrl": "https://github.com/aerath-stuff/fgetpriority/releases/download/v0.0.4/fgetpriority_v0.0.4.zip",
               "size": 55209,
               "sha256": "a91bf33c9c2d149d72442473957530939cc6100bc20142f574574bbe0c2f01bb"
+            }
+          ]
+        }
+      ],
+      "webui": false
+    },
+    {
+      "id": "googlephotos-jhc",
+      "name": "GooglePhotos DeVanced",
+      "author": "j-hc",
+      "description": "GooglePhotos DeVanced module",
+      "icon": "",
+      "homepage": "https://github.com/j-hc/revanced-magisk-module",
+      "license": "GPL-3.0",
+      "category": "",
+      "stars": 7744,
+      "repo": "j-hc/revanced-magisk-module",
+      "versions": [
+        {
+          "version": "v7.92.0.977185651 (patches 1.6.6.mpp)",
+          "prerelease": false,
+          "versionCode": 20221131,
+          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221131/googlephotos-devanced-module-v7.92.0.977185651-all.zip",
+          "changelog": "GooglePhotos: 7.92.0.977185651  \nTwitter: 12.46.1-prod.01  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: crimera/piko/patches-3.12.0-dev.7.mpp  \n[Changelog](https://github.com/crimera/piko/releases/tag/v3.12.0-dev.7)\n\nPatches: RookieEnough/De-Vanced/patches-1.6.6.mpp  \n[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.4.0-all.jar    \n\nSkipped:  \nPatches: MorpheApp/morphe-patches/patches-2.4.0.mpp",
+          "changelogUrl": "https://github.com/j-hc/revanced-magisk-module/releases/tag/20221131",
+          "size": 233792842,
+          "sha256": "f25470f8ae83dd4c2189be76cbac04a3820d36e690f57b476e50f4f29c635333",
+          "timestamp": 1795968395000,
+          "assets": [
+            {
+              "name": "googlephotos-devanced-module-v7.92.0.977185651-all.zip",
+              "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221131/googlephotos-devanced-module-v7.92.0.977185651-all.zip",
+              "size": 233792842,
+              "sha256": "f25470f8ae83dd4c2189be76cbac04a3820d36e690f57b476e50f4f29c635333"
             }
           ]
         }
@@ -524,52 +558,6 @@
         }
       ],
       "webui": true
-    },
-    {
-      "id": "music-morphe-jhc-arm",
-      "name": "Music Morphe",
-      "author": "j-hc",
-      "description": "Music Morphe module",
-      "icon": "",
-      "homepage": "https://github.com/j-hc/revanced-magisk-module",
-      "license": "GPL-3.0",
-      "category": "",
-      "stars": 7744,
-      "repo": "j-hc/revanced-magisk-module",
-      "versions": [
-        {
-          "version": "v9.30.53 (patches 2.4.0.mpp)",
-          "prerelease": false,
-          "versionCode": 20221130,
-          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/music-morphe-module-v9.30.53-arm-v7a.zip",
-          "changelog": "Music-Morphe (arm64-v8a): 9.30.53  \nMusic-Morphe (arm-v7a): 9.30.53  \nReddit-Morphe: 2026.40.0  \nYouTube-Morphe: 21.30.216  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: MorpheApp/morphe-patches/patches-2.4.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.4.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.4.0-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.4.mpp  \nPatches: crimera/piko-newx/patches-3.75.0.mpp",
-          "changelogUrl": "https://github.com/j-hc/revanced-magisk-module/releases/tag/20221130",
-          "size": 68611666,
-          "sha256": "a82848928d7a67b263eced949c324c99d6b4477bc477a2d42c6ed5f6d92eda5c",
-          "timestamp": 1795710091000,
-          "assets": [
-            {
-              "name": "music-morphe-module-v9.30.53-arm-v7a.zip",
-              "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/music-morphe-module-v9.30.53-arm-v7a.zip",
-              "size": 68611666,
-              "sha256": "a82848928d7a67b263eced949c324c99d6b4477bc477a2d42c6ed5f6d92eda5c"
-            },
-            {
-              "name": "music-morphe-module-v9.30.53-arm64-v8a.zip",
-              "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/music-morphe-module-v9.30.53-arm64-v8a.zip",
-              "size": 71411155,
-              "sha256": "e7cb9e50cb18243bcf95b1e8a7ad4e4224dbeba8d304541daacdb9e5132adc45"
-            },
-            {
-              "name": "youtube-morphe-module-v21.30.216-all.zip",
-              "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/youtube-morphe-module-v21.30.216-all.zip",
-              "size": 239826888,
-              "sha256": "e8a265ac856d7508d09665a039d333180411d48dfe6621916cf555e605c40805"
-            }
-          ]
-        }
-      ],
-      "webui": false
     },
     {
       "id": "zygisksu",
