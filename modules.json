@@ -642,7 +642,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 462,
+      "stars": 463,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -784,7 +784,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 4265,
+      "stars": 4266,
       "repo": "KOWX712/PlayIntegrityFix",
       "versions": [
         {
@@ -970,21 +970,21 @@
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
-          "version": "v2.4.0-r2",
+          "version": "v2.4.0-r3-287194e",
           "prerelease": true,
-          "versionCode": 1795945213,
-          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r2/susfs_guard_lkm-module-v2.4.0-r2-arm64.zip",
-          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
-          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r2",
-          "size": 19718874,
-          "sha256": "ca590e5a9dc3dc2b6af74a3fa3c04b915a64ff6204c8a59f0fcbb627d7c96bfb",
-          "timestamp": 1795945198000,
+          "versionCode": 1795964804,
+          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r3/susfs_guard_lkm-module-v2.4.0-r3-arm64.zip",
+          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#233** — a name that `filename_parentat()` had already released was released again; `mknodat`/`mkdirat`/`symlinkat`/`linkat` could panic where the lookup fails.\n- **#234** — on 5.10 the hook table was walked with a build-time size, which read past it: a fault at a non-kernel address, or a hang on boot.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
+          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r3",
+          "size": 19739212,
+          "sha256": "d42ae2033b3d5cbc503c5c922d9196e20bd80aae28e6f8de4480be9435163e88",
+          "timestamp": 1795965568000,
           "assets": [
             {
-              "name": "susfs_guard_lkm-module-v2.4.0-r2-arm64.zip",
-              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r2/susfs_guard_lkm-module-v2.4.0-r2-arm64.zip",
-              "size": 19718874,
-              "sha256": "ca590e5a9dc3dc2b6af74a3fa3c04b915a64ff6204c8a59f0fcbb627d7c96bfb"
+              "name": "susfs_guard_lkm-module-v2.4.0-r3-arm64.zip",
+              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r3/susfs_guard_lkm-module-v2.4.0-r3-arm64.zip",
+              "size": 19739212,
+              "sha256": "d42ae2033b3d5cbc503c5c922d9196e20bd80aae28e6f8de4480be9435163e88"
             }
           ]
         }
