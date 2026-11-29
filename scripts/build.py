@@ -28,6 +28,14 @@ ICON_EXTS = (".png", ".jpg", ".jpeg", ".webp")
 ICON_NAMES = [base + "icon" + ext for base in ("", "webroot/") for ext in ICON_EXTS]
 STORE_REPO = os.environ.get("GITHUB_REPOSITORY", "dnascorpionofficial/STingerLab-Store")
 NAME_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+STATS = {"fast_bytes": 0, "fast_ok": 0, "fast_failed": [], "full_bytes": 0, "full_ok": 0, "full_failed": [], "no_digest": [], "too_large": []}
+
+
+def fmt_size(n):
+    for unit in ("B", "KB", "MB", "GB"):
+        if n < 1024 or unit == "GB":
+            return f"{n:.0f} {unit}" if unit == "B" else f"{n:.2f} {unit}"
+        n /= 1024
 
 
 def request(url, method="GET"):
@@ -82,6 +90,7 @@ def inspect_zip_full(asset):
     digest = asset.get("digest") or ""
     known = digest[7:] if digest.startswith("sha256:") else ""
     if asset.get("size", 0) > MAX_HASH_BYTES:
+        STATS["too_large"].append(f"{asset['name']} ({fmt_size(asset.get('size', 0))})")
         return known, {}, None, None, None
     try:
         h = hashlib.sha256()
@@ -91,6 +100,7 @@ def inspect_zip_full(asset):
                 chunk = r.read(1024 * 1024)
                 if not chunk:
                     break
+                STATS["full_bytes"] += len(chunk)
                 h.update(chunk)
                 buf.write(chunk)
         props = {}
@@ -102,8 +112,10 @@ def inspect_zip_full(asset):
                 props = parse_props(z.read("module.prop").decode("utf-8", "replace"))
             icon = pick_icon(z, props)
             webui = any(n.lower().startswith("webroot/") for n in names)
+        STATS["full_ok"] += 1
         return known or h.hexdigest(), props, icon, webui, valid
-    except Exception:
+    except Exception as e:
+        STATS["full_failed"].append(f"{asset['name']}: {one_line(e, 80)}")
         return known, {}, None, None, None
 
 
@@ -164,14 +176,18 @@ class RangeFile:
 
 def read_remote(asset, sha):
     remote = RangeFile(asset["browser_download_url"], asset["size"])
-    with zipfile.ZipFile(remote) as z:
-        names = z.namelist()
-        valid = "module.prop" in names
-        props = {}
-        if valid:
-            props = parse_props(z.read("module.prop").decode("utf-8", "replace"))
-        icon = pick_icon(z, props)
-        webui = any(n.lower().startswith("webroot/") for n in names)
+    try:
+        with zipfile.ZipFile(remote) as z:
+            names = z.namelist()
+            valid = "module.prop" in names
+            props = {}
+            if valid:
+                props = parse_props(z.read("module.prop").decode("utf-8", "replace"))
+            icon = pick_icon(z, props)
+            webui = any(n.lower().startswith("webroot/") for n in names)
+    finally:
+        STATS["fast_bytes"] += remote.fetched
+    STATS["fast_ok"] += 1
     print(f"  fast read {asset['name']}: {remote.fetched} of {asset['size']} bytes")
     return sha, props, icon, webui, valid
 
@@ -184,6 +200,9 @@ def inspect_zip(asset):
             return read_remote(asset, known)
         except Exception as e:
             print("  fast read failed", asset["name"], one_line(e))
+            STATS["fast_failed"].append(f"{asset['name']}: {one_line(e, 80)}")
+    else:
+        STATS["no_digest"].append(asset["name"])
     return inspect_zip_full(asset)
 
 
@@ -501,10 +520,30 @@ def report_limits():
     return core
 
 
+def listed(label, items, limit=10):
+    if not items:
+        return []
+    lines = [f"{label}: {len(items)}"]
+    lines += ["    " + item for item in items[:limit]]
+    if len(items) > limit:
+        lines.append(f"    and {len(items) - limit} more")
+    return lines
+
+
 def report_usage(start):
     end = rate_limit()
+    lines = []
     if start and end:
-        report([f"API calls used this run: {start['remaining'] - end['remaining']}", f"API calls left: {end['remaining']} of {end['limit']}"])
+        lines += [f"API calls used this run: {start['remaining'] - end['remaining']}", f"API calls left: {end['remaining']} of {end['limit']}"]
+    total = STATS["fast_bytes"] + STATS["full_bytes"]
+    lines.append(f"Total downloaded: {fmt_size(total)}")
+    lines.append(f"Fast read: {STATS['fast_ok']} zips, {fmt_size(STATS['fast_bytes'])}")
+    lines.append(f"Full download: {STATS['full_ok']} zips, {fmt_size(STATS['full_bytes'])}")
+    lines += listed("Fast read failed (fell back to full download)", STATS["fast_failed"])
+    lines += listed("Full download failed", STATS["full_failed"])
+    lines += listed("Full download, no digest from GitHub", STATS["no_digest"])
+    lines += listed(f"Skipped, over {fmt_size(MAX_HASH_BYTES)}", STATS["too_large"])
+    report(lines)
 
 
 def latest(module):
@@ -720,7 +759,47 @@ def split_module(repo, owner, name, info, category, rel, group):
     return module
 
 
-def build_split(repo, category, info, releases):
+def reusable_split(olds, zips):
+    if len(olds) < 2 or not all(o.get("split") and "webui" in o and o.get("versions") for o in olds):
+        return False
+    saved = {
+        (a.get("zipUrl"), a.get("size", 0), a.get("sha256"))
+        for o in olds
+        for a in o["versions"][0].get("assets", [])
+    }
+    current = set()
+    for a in zips[:MAX_ASSETS]:
+        if NOT_A_MODULE.search(a["name"]):
+            continue
+        digest = (a.get("digest") or "")[7:]
+        if not digest:
+            return False
+        current.add((a["browser_download_url"], a.get("size", 0), digest))
+    return bool(current) and current == saved
+
+
+def refresh_split(olds, rel, info, category):
+    spdx = (info.get("license") or {}).get("spdx_id") or ""
+    published = rel.get("published_at") or ""
+    out = []
+    for old in olds:
+        module = dict(old)
+        module["homepage"] = info.get("html_url", "")
+        module["license"] = "" if spdx == "NOASSERTION" else spdx
+        module["category"] = category
+        module["stars"] = info.get("stargazers_count", 0)
+        version = dict(module["versions"][0])
+        version["prerelease"] = bool(rel.get("prerelease"))
+        version["changelog"] = changelog(rel)
+        version["changelogUrl"] = rel.get("html_url", "")
+        if published:
+            version["timestamp"] = int(datetime.strptime(published, "%Y-%m-%dT%H:%M:%SZ").timestamp() * 1000)
+        module["versions"] = [version]
+        out.append(module)
+    return out
+
+
+def build_split(repo, category, info, releases, olds=()):
     owner, name = repo.split("/")
     chosen = None
     picked = []
@@ -732,6 +811,10 @@ def build_split(repo, category, info, releases):
             continue
         if len(zips) < 2:
             return None
+        if olds and len(olds) == 1 and not olds[0].get("split") and reusable(olds[0], zips):
+            return None
+        if reusable_split(olds, zips):
+            return refresh_split(olds, rel, info, category)
         picked = select_module_zips(zips)
         if picked:
             chosen = rel
@@ -748,7 +831,7 @@ def build_split(repo, category, info, releases):
 def build_repo(repo, category, olds):
     info = get_json(f"{API}/repos/{repo}")
     releases = get_json(f"{API}/repos/{repo}/releases?per_page=10")
-    built = build_split(repo, category, info, releases)
+    built = build_split(repo, category, info, releases, olds)
     if built:
         return built
     old = olds[0] if len(olds) == 1 and not olds[0].get("split") else None
