@@ -79,3 +79,5 @@
 40. j-hc/zygisk-detach
 
 41. LSPosed/ZygiskNext
+
+https://github.com/j-hc/revanced-magisk-module
