@@ -324,7 +324,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 285,
+      "stars": 286,
       "repo": "aerath-stuff/fgetpriority",
       "versions": [
         {
@@ -392,7 +392,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 4340,
+      "stars": 4339,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "",
-      "stars": 937,
+      "stars": 938,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -1278,21 +1278,21 @@
       "repo": "VD171/VD-dropbear",
       "versions": [
         {
-          "version": "v1.15",
+          "version": "v1.15.1",
           "prerelease": false,
-          "versionCode": 10015,
-          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.15/VD-dropbear-v1.15.zip",
-          "changelog": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.15.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\n7b09aa059493a84711e8ae6ea25c522bd097825cb6668d057fe0fd49bfd54511  VD-dropbear-v1.15.zip\nd48663132f42d97d9206dd5a74bd43a9bbb97273a2d21879208681a97a969ce3  bin/arm64-v8a/dropbearkey\n39c0fe7408edbc091f740809b2ebc3274301ddd6c5799345e0061be4d199b825  bin/arm64-v8a/rsync\nf064233627ff25612f357c680bfc41bfab13dca45211a5048ff3afe6d146260b  bin/arm64-v8a/scp\n0c8508cb3c71efb3fbd177644d29d385cf24422a1166dd4ad37d5d0a2a15016d  bin/arm64-v8a/sftp-server\ne4296a21194cf8b598cad28b1642843158e1c0d7c8a47b509902ae0d34928ebc  bin/arm64-v8a/vddropbear\nc8462ea665bbf7742c6f6d1209e612276bf5a72c62a0c0a9769fb3aca6d42ec0  bin/armeabi-v7a/dropbearkey\n4eac3ed460e7c9700b05e6b440077e68507be3f2802475729908fad5d94745bf  bin/armeabi-v7a/rsync\n5a1d7955146d76d7626149c86dc63abdd036b15675e2012f0257b27fc46ac852  bin/armeabi-v7a/scp\n08cb10e72a1773aefd81c78b3f299551e328403105331fe1aaffa2a2d0a5c98b  bin/armeabi-v7a/sftp-server\n07551dcd2088de2344df5b6fa2ed19c546be7f80a2e63d5423cedce3a241514e  bin/armeabi-v7a/vddropbear\n31393e8da271321b160c4467595b1baf8f3b729239cbdbd468a79d5440b78588  bin/x86/dropbearkey\nf5234ab52dc2efa31bfffdc130223287063f5da008eab743a57c27d8605ea4fb  bin/x86/rsync\nf4d53980e643719f2f6251b5a1212bfb286806ca3fa189923fdef5de5a9953f4  bin/x86/scp\nb3b4569f90ec0b9afe131222d276e5a9d91bc803c8803c85e2d416048b7710bc  bin/x86/sftp-server\ne0e7dd3126ef7ff222a2fbcef9701d56874320eeb80d1eff43dbcc526b2a835a  bin/x86/vddropbear\n5ec14e8119092b2901bae714562932ccc7669d6ab5a5140379e84dddc102906b  bin/x86_64/dropbearkey\n2d1ea0c7b3eb6dec8b6b5df42afd107ea85a77c74b0db031a71072dfc3347c14  bin/x86_64/rsync\n4e22075e3aa4cdca68300e06ddb1d3273387fb7af327116013d8d7e0bc3b80d0  bin/x86_64/scp\n3093a922b8e2a69e213c7091ed2e700bdec59f859b9cf83bb6e693cb5a6bce7c  bin/x86_64/sftp-server\n49e0a2e0f3481f850a10b262da16a596235555fa08044e973398aa93cfc0cb3d  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.15",
-          "size": 2693146,
-          "sha256": "7b09aa059493a84711e8ae6ea25c522bd097825cb6668d057fe0fd49bfd54511",
-          "timestamp": 1795744359000,
+          "versionCode": 11501,
+          "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.15.1/VD-dropbear-v1.15.1.zip",
+          "changelog": "Standalone, fully configurable rooted SSH server for KernelSU, APatch and Magisk, with a WebUI.\n\n> **An authenticated login defaults to a root shell.** Prefer keys over passwords, bind only to networks you trust, and keep the port off the open Internet.\n\n### Install\nFlash `VD-dropbear-v1.15.1.zip` in the KernelSU / APatch / Magisk manager (or `ksud module install` / `apd module install`), open its **WebUI** to set the port and add your keys, then reboot.\n\n### Documentation\nFull guide and reference: https://github.com/VD171/VD-dropbear/wiki\n\n### Checksums (sha256)\nThe module zip and the shipped per-ABI SSH binaries.\n\n```\n8255ae2e730e55d38a2434e053a87784203ac85c5966c023c90541defbad3935  VD-dropbear-v1.15.1.zip\nd48663132f42d97d9206dd5a74bd43a9bbb97273a2d21879208681a97a969ce3  bin/arm64-v8a/dropbearkey\n39c0fe7408edbc091f740809b2ebc3274301ddd6c5799345e0061be4d199b825  bin/arm64-v8a/rsync\nf064233627ff25612f357c680bfc41bfab13dca45211a5048ff3afe6d146260b  bin/arm64-v8a/scp\n0c8508cb3c71efb3fbd177644d29d385cf24422a1166dd4ad37d5d0a2a15016d  bin/arm64-v8a/sftp-server\ne4296a21194cf8b598cad28b1642843158e1c0d7c8a47b509902ae0d34928ebc  bin/arm64-v8a/vddropbear\nc8462ea665bbf7742c6f6d1209e612276bf5a72c62a0c0a9769fb3aca6d42ec0  bin/armeabi-v7a/dropbearkey\n4eac3ed460e7c9700b05e6b440077e68507be3f2802475729908fad5d94745bf  bin/armeabi-v7a/rsync\n5a1d7955146d76d7626149c86dc63abdd036b15675e2012f0257b27fc46ac852  bin/armeabi-v7a/scp\n08cb10e72a1773aefd81c78b3f299551e328403105331fe1aaffa2a2d0a5c98b  bin/armeabi-v7a/sftp-server\n07551dcd2088de2344df5b6fa2ed19c546be7f80a2e63d5423cedce3a241514e  bin/armeabi-v7a/vddropbear\n31393e8da271321b160c4467595b1baf8f3b729239cbdbd468a79d5440b78588  bin/x86/dropbearkey\nf5234ab52dc2efa31bfffdc130223287063f5da008eab743a57c27d8605ea4fb  bin/x86/rsync\nf4d53980e643719f2f6251b5a1212bfb286806ca3fa189923fdef5de5a9953f4  bin/x86/scp\nb3b4569f90ec0b9afe131222d276e5a9d91bc803c8803c85e2d416048b7710bc  bin/x86/sftp-server\ne0e7dd3126ef7ff222a2fbcef9701d56874320eeb80d1eff43dbcc526b2a835a  bin/x86/vddropbear\n5ec14e8119092b2901bae714562932ccc7669d6ab5a5140379e84dddc102906b  bin/x86_64/dropbearkey\n2d1ea0c7b3eb6dec8b6b5df42afd107ea85a77c74b0db031a71072dfc3347c14  bin/x86_64/rsync\n4e22075e3aa4cdca68300e06ddb1d3273387fb7af327116013d8d7e0bc3b80d0  bin/x86_64/scp\n3093a922b8e2a69e213c7091ed2e700bdec59f859b9cf83bb6e693cb5a6bce7c  bin/x86_64/sftp-server\n49e0a2e0f3481f850a10b262da16a596235555fa08044e973398aa93cfc0cb3d  bin/x86_64/vddropbear\n```\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-dropbear/releases/tag/v1.15.1",
+          "size": 2693723,
+          "sha256": "8255ae2e730e55d38a2434e053a87784203ac85c5966c023c90541defbad3935",
+          "timestamp": 1795972134000,
           "assets": [
             {
-              "name": "VD-dropbear-v1.15.zip",
-              "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.15/VD-dropbear-v1.15.zip",
-              "size": 2693146,
-              "sha256": "7b09aa059493a84711e8ae6ea25c522bd097825cb6668d057fe0fd49bfd54511"
+              "name": "VD-dropbear-v1.15.1.zip",
+              "zipUrl": "https://github.com/VD171/VD-dropbear/releases/download/v1.15.1/VD-dropbear-v1.15.1.zip",
+              "size": 2693723,
+              "sha256": "8255ae2e730e55d38a2434e053a87784203ac85c5966c023c90541defbad3935"
             }
           ]
         }
@@ -1372,7 +1372,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 27,
+      "stars": 28,
       "repo": "VD171/VD-Installer",
       "versions": [
         {
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 13376,
+      "stars": 13374,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
@@ -1446,7 +1446,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 125,
+      "stars": 126,
       "repo": "VeryBaaad/ZNNext",
       "versions": [
         {
