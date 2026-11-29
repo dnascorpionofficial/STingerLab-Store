@@ -19,7 +19,8 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 STORE_NAME = os.environ.get("STORE_NAME", "STingerLab Store")
 MAX_HASH_BYTES = 300 * 1024 * 1024
 MAX_CHANGELOG = 8000
-MAX_ASSETS = 12
+MAX_ASSETS = 24
+RANGE_WINDOW = 256 * 1024
 MAX_ICON_BYTES = 512 * 1024
 ICON_DIR = "icons"
 ICON_CHANGED = set()
@@ -77,7 +78,7 @@ def pick_icon(z, props):
     return None
 
 
-def inspect_zip(asset):
+def inspect_zip_full(asset):
     digest = asset.get("digest") or ""
     known = digest[7:] if digest.startswith("sha256:") else ""
     if asset.get("size", 0) > MAX_HASH_BYTES:
@@ -104,6 +105,86 @@ def inspect_zip(asset):
         return known or h.hexdigest(), props, icon, webui, valid
     except Exception:
         return known, {}, None, None, None
+
+
+def fetch_range(url, start, end):
+    headers = {"User-Agent": "stingerlab-store", "Range": f"bytes={start}-{end}"}
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
+        if r.status != 206:
+            raise RuntimeError("server ignored the range request")
+        return r.read()
+
+
+class RangeFile:
+    def __init__(self, url, size):
+        self.url = url
+        self.size = size
+        self.pos = 0
+        self.fetched = 0
+        self.start = 0
+        self.block = b""
+
+    def seekable(self):
+        return True
+
+    def readable(self):
+        return True
+
+    def tell(self):
+        return self.pos
+
+    def seek(self, offset, whence=0):
+        if whence == 1:
+            offset += self.pos
+        elif whence == 2:
+            offset += self.size
+        self.pos = max(0, offset)
+        return self.pos
+
+    def read(self, count=-1):
+        if count is None or count < 0:
+            count = self.size - self.pos
+        count = min(count, self.size - self.pos)
+        if count <= 0:
+            return b""
+        end = self.pos + count
+        if not (self.start <= self.pos and end <= self.start + len(self.block)):
+            last = min(self.size, self.pos + max(count, RANGE_WINDOW))
+            self.block = fetch_range(self.url, self.pos, last - 1)
+            self.start = self.pos
+            self.fetched += len(self.block)
+        offset = self.pos - self.start
+        data = self.block[offset:offset + count]
+        self.pos += len(data)
+        return data
+
+    def close(self):
+        pass
+
+
+def read_remote(asset, sha):
+    remote = RangeFile(asset["browser_download_url"], asset["size"])
+    with zipfile.ZipFile(remote) as z:
+        names = z.namelist()
+        valid = "module.prop" in names
+        props = {}
+        if valid:
+            props = parse_props(z.read("module.prop").decode("utf-8", "replace"))
+        icon = pick_icon(z, props)
+        webui = any(n.lower().startswith("webroot/") for n in names)
+    print(f"  fast read {asset['name']}: {remote.fetched} of {asset['size']} bytes")
+    return sha, props, icon, webui, valid
+
+
+def inspect_zip(asset):
+    digest = asset.get("digest") or ""
+    known = digest[7:] if digest.startswith("sha256:") else ""
+    if known and asset.get("size", 0) > 0:
+        try:
+            return read_remote(asset, known)
+        except Exception as e:
+            print("  fast read failed", asset["name"], one_line(e))
+    return inspect_zip_full(asset)
 
 
 NOT_A_MODULE = re.compile(r"(^|[-_.\s])(source|sources|src|symbols?|mapping|samples?)([-_.\s]|$)", re.I)
@@ -144,7 +225,10 @@ def reusable(old, zips):
         return None
     digest = (cand.get("digest") or "")[7:]
     if digest and saved.get("zipUrl") == cand["browser_download_url"] and saved.get("sha256") == digest:
-        return cand, saved
+        known = {(x.get("zipUrl"), x.get("size")) for x in saved.get("assets", [])}
+        others = [a for a in zips[:MAX_ASSETS] if not NOT_A_MODULE.search(a["name"])]
+        if all((a["browser_download_url"], a.get("size", 0)) in known for a in others):
+            return cand, saved
     return None
 
 
@@ -182,8 +266,10 @@ def prune_icons(entries):
     if not os.path.isdir(ICON_DIR):
         return
     keep = {icon_key(repo) for repo, category in entries}
+    prefixes = tuple(icon_key(repo) + "__" for repo, category in entries)
     for old in os.listdir(ICON_DIR):
-        if os.path.splitext(old)[0] not in keep:
+        stem = os.path.splitext(old)[0]
+        if stem not in keep and not stem.startswith(prefixes):
             os.remove(os.path.join(ICON_DIR, old))
 
 
@@ -277,10 +363,10 @@ def add_entries(text):
     write_entries(entries)
 
 
-def build_module(repo, category, old=None):
+def build_module(repo, category, old=None, info=None, releases=None):
     owner, name = repo.split("/")
-    info = get_json(f"{API}/repos/{repo}")
-    releases = get_json(f"{API}/repos/{repo}/releases?per_page=10")
+    info = info or get_json(f"{API}/repos/{repo}")
+    releases = releases or get_json(f"{API}/repos/{repo}/releases?per_page=10")
     versions = []
     first_props = {}
     first_icon = None
@@ -456,7 +542,7 @@ def one_line(text, limit=60):
 
 
 def build_message(previous, modules, old_store="", new_store="", failed=()):
-    current = {m.get("repo", ""): m for m in modules}
+    current = {module_key(m): m for m in modules}
     added, updated, removed, stars, icons, edited = [], [], [], [], [], []
     for repo, m in current.items():
         new = latest(m)
@@ -524,6 +610,151 @@ def build_message(previous, modules, old_store="", new_store="", failed=()):
     return subject + "\n\n" + body
 
 
+ARM64 = re.compile(r"arm64|aarch64", re.I)
+
+
+def module_key(module):
+    repo = module.get("repo", "")
+    if module.get("split"):
+        return f"{repo}__{module.get('id', '')}"
+    return repo
+
+
+def same_module(first, second):
+    first_props, second_props = first[2], second[2]
+    first_id, second_id = first_props.get("id", ""), second_props.get("id", "")
+    if first_id and first_id == second_id:
+        return True
+    first_name = first_props.get("name", "")
+    return bool(first_name) and first_name == second_props.get("name", "")
+
+
+def group_picked(picked):
+    groups = []
+    loose = []
+    for item in picked:
+        props = item[2]
+        if not props.get("id") and not props.get("name"):
+            loose.append(item)
+            continue
+        for group in groups:
+            if any(same_module(item, member) for member in group):
+                group.append(item)
+                break
+        else:
+            groups.append([item])
+    if loose:
+        if groups:
+            groups[0].extend(loose)
+        else:
+            groups.append(loose)
+    return groups
+
+
+def lead_item(group):
+    for item in group:
+        if ARM64.search(item[0]["name"]) or ARM64.search(item[2].get("id", "")):
+            return item
+    return group[0]
+
+
+def split_module(repo, owner, name, info, category, rel, group):
+    asset, sha256, props, icon, webui = lead_item(group)
+    module_id = props.get("id") or name
+    key = f"{repo}__{module_id}"
+    if webui is None and asset.get("size", 0) <= MAX_HASH_BYTES:
+        raise RuntimeError("could not read the release zip")
+    version = {
+        "version": props.get("version") or rel["tag_name"],
+        "prerelease": bool(rel.get("prerelease")),
+        "versionCode": to_int(props.get("versionCode")),
+        "zipUrl": asset["browser_download_url"],
+        "changelog": changelog(rel),
+        "changelogUrl": rel.get("html_url", ""),
+        "size": asset.get("size", 0),
+        "sha256": sha256,
+        "timestamp": 0,
+        "assets": [
+            {
+                "name": a["name"],
+                "zipUrl": a["browser_download_url"],
+                "size": a.get("size", 0),
+                "sha256": s,
+            }
+            for a, s, p, i, w in group
+        ],
+    }
+    published = rel.get("published_at") or ""
+    if published:
+        version["timestamp"] = int(datetime.strptime(published, "%Y-%m-%dT%H:%M:%SZ").timestamp() * 1000)
+    declared = props.get("icon", "").strip()
+    icon_url = ""
+    if icon:
+        icon_url = save_icon(key, icon)
+    else:
+        drop_icon(key)
+        if declared.lower().startswith("http"):
+            icon_url = declared
+        else:
+            found = next((n for n in ICON_NAMES if exists(f"{RAW}/{repo}/HEAD/{n}")), None)
+            if found:
+                icon_url = f"{RAW}/{repo}/HEAD/{found}"
+    licence = info.get("license") or {}
+    spdx = licence.get("spdx_id") or ""
+    module = {
+        "id": module_id,
+        "name": props.get("name") or name,
+        "author": props.get("author") or owner,
+        "description": props.get("description") or info.get("description") or "",
+        "icon": icon_url,
+        "homepage": info.get("html_url", ""),
+        "license": "" if spdx == "NOASSERTION" else spdx,
+        "category": category,
+        "stars": info.get("stargazers_count", 0),
+        "repo": repo,
+        "split": True,
+        "versions": [version],
+    }
+    if webui is not None:
+        module["webui"] = webui
+    return module
+
+
+def build_split(repo, category, info, releases):
+    owner, name = repo.split("/")
+    chosen = None
+    picked = []
+    for rel in releases:
+        if rel.get("draft"):
+            continue
+        zips = [a for a in rel.get("assets", []) if a["name"].lower().endswith(".zip")]
+        if not zips:
+            continue
+        if len(zips) < 2:
+            return None
+        picked = select_module_zips(zips)
+        if picked:
+            chosen = rel
+            break
+    if chosen is None:
+        return None
+    groups = group_picked(picked)
+    if len(groups) < 2:
+        return None
+    drop_icon(repo)
+    return [split_module(repo, owner, name, info, category, chosen, group) for group in groups]
+
+
+def build_repo(repo, category, olds):
+    info = get_json(f"{API}/repos/{repo}")
+    releases = get_json(f"{API}/repos/{repo}/releases?per_page=10")
+    built = build_split(repo, category, info, releases)
+    if built:
+        return built
+    old = olds[0] if len(olds) == 1 and not olds[0].get("split") else None
+    return [build_module(repo, category, old, info, releases)]
+
+
 def main():
     ensure_files()
     args = sys.argv[1:]
@@ -534,13 +765,15 @@ def main():
         add_entries(args[1])
 
     previous = {}
+    previous_by_repo = {}
     old_store = ""
     if os.path.isfile("modules.json"):
         with open("modules.json", encoding="utf-8") as f:
             data = json.load(f)
             old_store = data.get("name", "")
             for m in data.get("modules", []):
-                previous[m.get("repo", "")] = m
+                previous[module_key(m)] = m
+                previous_by_repo.setdefault(m.get("repo", ""), []).append(m)
 
     start = report_limits()
     entries = write_entries(read_entries())
@@ -552,25 +785,26 @@ def main():
             time.sleep(1 + random.uniform(0, 3))
         position = f"[{index + 1}/{len(entries)}]"
         try:
-            module = build_module(repo, category, previous.get(repo))
-            modules.append(module)
-            old_module = previous.get(repo)
-            new_version = latest(module).get("version", "")
-            if old_module is None:
-                status = "new"
-            elif latest(old_module).get("version") != new_version:
-                status = f"updated from {latest(old_module).get('version', '')}"
-            else:
-                changed = [k for k in sorted(set(module) | set(old_module)) if k != "versions" and module.get(k) != old_module.get(k)]
-                if module.get("versions") != old_module.get("versions"):
-                    changed.append("release")
-                status = "changed: " + ", ".join(changed) if changed else "unchanged"
-            print(f"{position} ok {repo} {new_version} ({status})")
+            built = build_repo(repo, category, previous_by_repo.get(repo, []))
+            modules.extend(built)
+            for module in built:
+                key = module_key(module)
+                old_module = previous.get(key)
+                new_version = latest(module).get("version", "")
+                if old_module is None:
+                    status = "new"
+                elif latest(old_module).get("version") != new_version:
+                    status = f"updated from {latest(old_module).get('version', '')}"
+                else:
+                    changed = [k for k in sorted(set(module) | set(old_module)) if k != "versions" and module.get(k) != old_module.get(k)]
+                    if module.get("versions") != old_module.get("versions"):
+                        changed.append("release")
+                    status = "changed: " + ", ".join(changed) if changed else "unchanged"
+                print(f"{position} ok {key} {new_version} ({status})")
         except Exception as e:
             print(f"{position} failed {repo}: {e}")
             failed.append((repo, e))
-            if repo in previous:
-                modules.append(previous[repo])
+            modules.extend(previous_by_repo.get(repo, []))
 
     modules.sort(key=lambda m: m["name"].lower())
     with open("modules.json", "w", encoding="utf-8") as f:
