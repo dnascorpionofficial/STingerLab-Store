@@ -43,7 +43,16 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A repos.txt modules.json icons
-          git diff --cached --quiet || { git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -F "$COMMIT_MSG_FILE" && git push; }
+          git diff --cached --quiet && exit 0
+          git commit --author="$OWNER <$OWNER_ID+$OWNER@users.noreply.github.com>" -F "$COMMIT_MSG_FILE"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 3))
+          done
+          exit 1
 
       - name: Delete old runs
         if: always()
