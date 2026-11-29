@@ -274,7 +274,7 @@ def build_module(repo, category):
     first_icon = None
     first_webui = None
     for rel in releases:
-        if rel.get("draft") or rel.get("prerelease"):
+        if rel.get("draft"):
             continue
         zips = [a for a in rel.get("assets", []) if a["name"].lower().endswith(".zip")]
         if not zips:
@@ -299,6 +299,7 @@ def build_module(repo, category):
             })
         versions.append({
             "version": props.get("version") or tag,
+            "prerelease": bool(rel.get("prerelease")),
             "versionCode": to_int(props.get("versionCode")),
             "zipUrl": asset["browser_download_url"],
             "changelog": changelog(rel),
