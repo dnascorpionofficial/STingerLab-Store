@@ -212,6 +212,41 @@
       "webui": false
     },
     {
+      "id": "duck-toolbox",
+      "name": "Duck ToolBox",
+      "author": "Eltavine & KOW & MhmRdd",
+      "description": "Android attestation toolbox: Tricky Store / TEESimulator / OhMyKeymint manager (a full Tricky Addon port), RKP workbench and device ID provisioning (Qualcomm / MediaTek TrustKernel), in one WebUI.",
+      "icon": "",
+      "homepage": "https://github.com/eltavine/Duck-ToolBox",
+      "license": "MIT",
+      "category": "",
+      "stars": 507,
+      "repo": "eltavine/Duck-ToolBox",
+      "split": true,
+      "versions": [
+        {
+          "version": "0.2.2-Stable",
+          "prerelease": false,
+          "versionCode": 155,
+          "zipUrl": "https://github.com/eltavine/Duck-ToolBox/releases/download/v0.2.2-Stable/duck-toolbox-0.2.2-Stable.zip",
+          "changelog": "# Changelog\n\n## Unreleased\n\n## 0.2.2-Stable - 2026-11-09\n\n### Lite\n\n- Publish a Zygisk-free Lite ZIP with the Tricky Store manager, RKP workbench and\n  device RKP issuer. Full remains the default update edition.\n- Publish independent SPDX inventories, build-provenance and SBOM attestations\n  for both editions in the same release.\n\n### Device Faker\n\n- Add per-app device profiles, reusable templates and installed app selection. Resolve\n  profiles and target assignments separately for each Android user.\n- Embed 207 searchable device presets contributed by SkyQiQiQwQ in Issue #48.\n  Preserve supplied identity, marketing and build fields without filling missing values.\n  Review and edit presets before adding them to a draft; saving and enabling remain separate.\n- Add brand filtering, fingerprint mismatch notices and accessible field review across\n  all 16 locales, including narrow layouts and right-to-left text.\n\n### Play Integrity\n\n- Add Full injection mode and expose process-level activation diagnostics in the WebUI.\n- Default the engine to disabled unless explicitly enabled. Keep existing explicit\n  enable settings and leave configuration import, preview and application independent\n  of the power setting.\n\n### Remote Key Provisioning\n\n- Allow users to include a build fingerprint explicitly in remote signing requests.\n- Recognize `rkpdapp.google.apk` in the system RKP APEX for device V1 provisioning.\n\n### Language spoofing\n\n- Add per-app and per-user language rules in the Full edition through Zygisk.\n\n### ZRAM\n\n- Add swap inventory, runtime ZRAM configuration and opt-in boot profiles. Protect\n  devices managed by the system and preserve saved settings across failed changes.\n\n### Linux environments\n\n- Reject ARM64 core dumps, malformed load segments and unavailable ELF interpreters\n  during import; resolve interpreter paths within the guest filesystem.\n- Distinguish zombie processes from live guests and reject symbolic links used as\n  private state directories.\n- Preserve edited drafts across external configuration changes, identify invalid fields\n  and distinguish empty logs from missing environments across all 16 locales.\n\n- Preserve cancellation codes during decompression, handle concurrent cgroup removal,\n  and verify the final init identity and supervisor lease before confirming stop.\n- Drain final log output, refresh active runtime state without filling operation history,\n  and make inspection feedback, cancelled imports and disabled settings explicit.\n\n- Import trusted ARM64 rootfs archives with inspected SHA-256 verification, bounded\n  extraction, asynchronous progress, cancellation and private staging.\n- Manage private mounts, terminal entry, foreground services, DNS, bounded logs and\n  optional startup after boot. Use PID namespaces or cgroup v2 to track guest processes.\n- Confirm changes against the current configuration revision and preserve data when\n  termination cannot be verified. Keep all 16 locales and RTL layouts aligned with\n  existing interface components.\n\n### Kernel modules\n\n- Reject duplicate or unreadable ELF metadata sections, and mark inferred or repeated\n  module names explicitly during inspection.\n- Validate load parameters by UTF-8 bytes before confirmation, with localized field errors\n  and persistent inspection progress/error feedback across 16 locales.\n- Protect the `kernelsu` root core from unloading, reject unknown holder state, and\n  expose protection reasons consistently in the backend and all 16 interface locales.\n- Use explicit confirmation action labels and isolate module names in RTL sentences;\n  preserve confirmation content through close transitions and label module taint accurately.\n- Add a separate Linux kernel module browser with loaded/sysfs-only state, references,\n  dependents, runtime metadata and read-only parameters.\n- Browse standard Android module directories and inspect uncompressed `.ko` ELF metadata.\n- Add confirmed, serialized runtime load/unload operations with inspected-file digest checks,\n  dependency checks, kernel-enforced restrictions and explicit unknown-outcome timeout reports.\n- Match Android kernel procfs variants and keep release-prefix comparison advisory for\n  symbol-versioned modules. Check ELF class/byte order and preserve parameter whitespace.\n- Validate worker protocol/results, bound process cleanup, and retain partial read failures.\n- Add localized runtime states, isolated technical strings, persistent operation feedback,\n  keyboard focus restoration and layouts that adapt to larger text across 16 locales.\n\n## 0.2.1-Stable - 2026-10-26\n\n### Play Integrity\n\n- Fetch selectable Pixel release fingerprints from Google build metadata, with\n  Pixel 6a selected by default. Preview candidates and save their source metadata\n  without applying them or enabling the engine. Leave unknown patch dates unset.\n- Add quick controls for Build, property and Play Store fingerprint overrides.\n  Explain the Play Store SDK compatibility mode and its precedence over fingerprints.\n- Preview system, vendor and boot patch policies separately while retaining\n  unselected partition settings and backend-specific formats.\n- Persist process restart and device reboot requirements across page reloads.\n  Keep independent keystore recovery available when an activation marker fails.\n- Compare process-local Build and property snapshots with the saved configuration,\n  matching revision, boot identity, PID and process start time. Import decoded\n  integrity reports as unverified summaries; missing labels remain unknown.\n- Extend configuration, recovery, JNI and mobile browser regression coverage,\n  including narrow English, Chinese and right-to-left layouts. Local diagnostics\n  and tests do not establish a Google Play Integrity verdict.\n\n### Translations\n\n- Add Ukrainian and Polish translations and localize the new integrity controls.\n\n## 0.2.0-Stable - 2026-10-24\n\n### Integrity and keystore compatibility\n\n- Keep OEM lock-state and AVB property changes in their appropriate boot stages,\n  including when Play Integrity is disabled, unconfigured or falls back after a failure.\n- Validate SHA-256/SHA-512 boot hashes against backend requirements before saving.\n  Preserve independent OhMyKeymint trust settings when only the prop handler changes.\n- Serialize keystore configuration writes, restore failed updates, retain unknown\n  default and per-app policy fields, and reject stale configuration or backend selections.\n- Keep unsaved property and policy edits across background refreshes. Add explicit\n  property reload and report settings that require a reboot.\n- Align module disable/remove handling across the CLI, shell and native companion.\n  Reject invalid compatibility options consistently without changing saved enable intent.\n- Respect separate system, vendor and boot patch values when preparing optional\n  keystore synchronization. Retain explicit configurations and skip incompatible\n  single-date updates.\n\n### Device provisioning\n\n- Add MediaTek SoC detection, AIDL V1 RKP support and TrustKernel device-ID\n  provisioning while retaining Qualcomm-specific defaults and backend selection.\n- Refuse contradictory platform evidence and retain diagnostics for failed native\n  provisioning. Firmware support and successful hardware issuance remain device-specific.\n\n### Verification\n\n- Extend configuration rollback, lifecycle, native/JVM, contract and mobile WebUI\n  regression coverage, including API 36 AVD checks with KernelSU 3.3.0 and\n  OhMyKeymint 1.2.0-b12557c.\n- Local tests and emulator behavior do not establish Google Play Integrity verdicts\n  or physical-device TEE, fingerprint and display compatibility.\n\n## 0.1.8-stable - 2026-10-24\n\n### Play Integrity\n\n- Integrate a separately built Play Integrity Fork-derived engine with an opt-in\n  configuration workflow, generation of Pixel Canary candidates, compatibility\n  controls, diagnostics and history. Candidate generation and local configuration\n\n[Full release notes](https://github.com/eltavine/Duck-ToolBox/releases/tag/v0.2.2-Stable)",
+          "changelogUrl": "https://github.com/eltavine/Duck-ToolBox/releases/tag/v0.2.2-Stable",
+          "size": 11455471,
+          "sha256": "c95549fd561349407d9eb6ec32a29595199fe9039a0ebc11ba1bbfe7277240d2",
+          "timestamp": 1794206803000,
+          "assets": [
+            {
+              "name": "duck-toolbox-0.2.2-Stable.zip",
+              "zipUrl": "https://github.com/eltavine/Duck-ToolBox/releases/download/v0.2.2-Stable/duck-toolbox-0.2.2-Stable.zip",
+              "size": 11455471,
+              "sha256": "c95549fd561349407d9eb6ec32a29595199fe9039a0ebc11ba1bbfe7277240d2"
+            }
+          ]
+        }
+      ],
+      "webui": true
+    },
+    {
       "id": "duck-toolbox-lite",
       "name": "Duck ToolBox Lite",
       "author": "Eltavine & KOW & MhmRdd",
@@ -222,6 +257,7 @@
       "category": "",
       "stars": 507,
       "repo": "eltavine/Duck-ToolBox",
+      "split": true,
       "versions": [
         {
           "version": "0.2.2-Stable",
@@ -239,12 +275,6 @@
               "zipUrl": "https://github.com/eltavine/Duck-ToolBox/releases/download/v0.2.2-Stable/duck-lite-0.2.2-Stable.zip",
               "size": 4304994,
               "sha256": "4f33903d25f8feb0f75a7d361e01eaeab7ad830d864e87a88810d63a7d280c83"
-            },
-            {
-              "name": "duck-toolbox-0.2.2-Stable.zip",
-              "zipUrl": "https://github.com/eltavine/Duck-ToolBox/releases/download/v0.2.2-Stable/duck-toolbox-0.2.2-Stable.zip",
-              "size": 11455471,
-              "sha256": "c95549fd561349407d9eb6ec32a29595199fe9039a0ebc11ba1bbfe7277240d2"
             }
           ]
         }
