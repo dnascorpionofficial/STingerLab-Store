@@ -1376,21 +1376,21 @@
       "repo": "VD171/VD-Installer",
       "versions": [
         {
-          "version": "v1.04",
+          "version": "v1.04.1",
           "prerelease": false,
-          "versionCode": 10400,
-          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.04/VD-Installer-v1.04-universal.zip",
-          "changelog": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.03...v1.04\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.04",
+          "versionCode": 10401,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.04.1/VD-Installer-v1.04.1-universal.zip",
+          "changelog": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.04...v1.04.1\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.04.1",
           "size": 4026709,
-          "sha256": "7453198f612115490a9d738ef11da3089d9be808260af4d52a8f30b633578513",
-          "timestamp": 1795712751000,
+          "sha256": "01492cb07444389e87f09f279ab96f89aa4ae946c94ae8804a1bf60c6bd8ef5a",
+          "timestamp": 1795970053000,
           "assets": [
             {
-              "name": "VD-Installer-v1.04-universal.zip",
-              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.04/VD-Installer-v1.04-universal.zip",
+              "name": "VD-Installer-v1.04.1-universal.zip",
+              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.04.1/VD-Installer-v1.04.1-universal.zip",
               "size": 4026709,
-              "sha256": "7453198f612115490a9d738ef11da3089d9be808260af4d52a8f30b633578513"
+              "sha256": "01492cb07444389e87f09f279ab96f89aa4ae946c94ae8804a1bf60c6bd8ef5a"
             }
           ]
         }
