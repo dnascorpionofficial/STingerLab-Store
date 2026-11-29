@@ -50,34 +50,34 @@
 
 26. ThePedroo/ReLSPosed
 
-27. PerformanC/ReZygisk
+27. j-hc/revanced-magisk-module
 
-28. inforcqb/susfs4ksu-for-lkm
+28. PerformanC/ReZygisk
 
-29. sidex15/susfs4ksu-module
+29. inforcqb/susfs4ksu-for-lkm
 
-30. JingMatrix/TEESimulator
+30. sidex15/susfs4ksu-module
 
-31. PerformanC/Treat-Wheel-Zygisk
+31. JingMatrix/TEESimulator
 
-32. KOWX712/Tricky-Addon-Update-Target-List
+32. PerformanC/Treat-Wheel-Zygisk
 
-33. 5ec1cff/TrickyStore
+33. KOWX712/Tricky-Addon-Update-Target-List
 
-34. beakthoven/TrickyStoreOSS
+34. 5ec1cff/TrickyStore
 
-35. VD171/VD-Backup
+35. beakthoven/TrickyStoreOSS
 
-36. VD171/VD-dropbear
+36. VD171/VD-Backup
 
-37. VD171/VD-Installer
+37. VD171/VD-dropbear
 
-38. JingMatrix/Vector
+38. VD171/VD-Installer
 
-39. VeryBaaad/ZNNext
+39. JingMatrix/Vector
 
-40. j-hc/zygisk-detach
+40. VeryBaaad/ZNNext
 
-41. LSPosed/ZygiskNext
+41. j-hc/zygisk-detach
 
-https://github.com/j-hc/revanced-magisk-module
+42. LSPosed/ZygiskNext

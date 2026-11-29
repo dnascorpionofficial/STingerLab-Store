@@ -526,6 +526,52 @@
       "webui": true
     },
     {
+      "id": "music-morphe-jhc-arm",
+      "name": "Music Morphe",
+      "author": "j-hc",
+      "description": "Music Morphe module",
+      "icon": "",
+      "homepage": "https://github.com/j-hc/revanced-magisk-module",
+      "license": "GPL-3.0",
+      "category": "",
+      "stars": 7744,
+      "repo": "j-hc/revanced-magisk-module",
+      "versions": [
+        {
+          "version": "v9.30.53 (patches 2.4.0.mpp)",
+          "prerelease": false,
+          "versionCode": 20221130,
+          "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/music-morphe-module-v9.30.53-arm-v7a.zip",
+          "changelog": "Music-Morphe (arm64-v8a): 9.30.53  \nMusic-Morphe (arm-v7a): 9.30.53  \nReddit-Morphe: 2026.40.0  \nYouTube-Morphe: 21.30.216  \n\nInstall [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  \nUse [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  \n\n[revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)\n  \nPatches: MorpheApp/morphe-patches/patches-2.4.0.mpp  \n[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.4.0)\n\nCLI: MorpheApp/morphe-cli/morphe-desktop-2.4.0-all.jar    \n\nSkipped:  \nPatches: RookieEnough/De-Vanced/patches-1.6.4.mpp  \nPatches: crimera/piko-newx/patches-3.75.0.mpp",
+          "changelogUrl": "https://github.com/j-hc/revanced-magisk-module/releases/tag/20221130",
+          "size": 68611666,
+          "sha256": "a82848928d7a67b263eced949c324c99d6b4477bc477a2d42c6ed5f6d92eda5c",
+          "timestamp": 1795710091000,
+          "assets": [
+            {
+              "name": "music-morphe-module-v9.30.53-arm-v7a.zip",
+              "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/music-morphe-module-v9.30.53-arm-v7a.zip",
+              "size": 68611666,
+              "sha256": "a82848928d7a67b263eced949c324c99d6b4477bc477a2d42c6ed5f6d92eda5c"
+            },
+            {
+              "name": "music-morphe-module-v9.30.53-arm64-v8a.zip",
+              "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/music-morphe-module-v9.30.53-arm64-v8a.zip",
+              "size": 71411155,
+              "sha256": "e7cb9e50cb18243bcf95b1e8a7ad4e4224dbeba8d304541daacdb9e5132adc45"
+            },
+            {
+              "name": "youtube-morphe-module-v21.30.216-all.zip",
+              "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/youtube-morphe-module-v21.30.216-all.zip",
+              "size": 239826888,
+              "sha256": "e8a265ac856d7508d09665a039d333180411d48dfe6621916cf555e605c40805"
+            }
+          ]
+        }
+      ],
+      "webui": false
+    },
+    {
       "id": "zygisksu",
       "name": "NeoZygisk",
       "author": "JingMatrix",
@@ -970,21 +1016,21 @@
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
-          "version": "v2.4.0-r3-287194e",
+          "version": "v2.4.0-r4",
           "prerelease": true,
-          "versionCode": 1795964804,
-          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r3/susfs_guard_lkm-module-v2.4.0-r3-arm64.zip",
-          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#233** — a name that `filename_parentat()` had already released was released again; `mknodat`/`mkdirat`/`symlinkat`/`linkat` could panic where the lookup fails.\n- **#234** — on 5.10 the hook table was walked with a build-time size, which read past it: a fault at a non-kernel address, or a hang on boot.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
-          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r3",
-          "size": 19739212,
-          "sha256": "d42ae2033b3d5cbc503c5c922d9196e20bd80aae28e6f8de4480be9435163e88",
-          "timestamp": 1795965568000,
+          "versionCode": 1795966312,
+          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r4/susfs_guard_lkm-module-v2.4.0-r4-arm64.zip",
+          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#236** — `priority_uid_filter` has a rule surface: `/proc/susfs_priority_uid` reports the package list and the uids resolved from it, and takes `add` / `del` / `clear` / `cover-set`.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
+          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r4",
+          "size": 19806156,
+          "sha256": "f3401279943b143e3b869ae830bb926c3e5dde3b6857873f6e7206ecdc53f7c9",
+          "timestamp": 1795966298000,
           "assets": [
             {
-              "name": "susfs_guard_lkm-module-v2.4.0-r3-arm64.zip",
-              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r3/susfs_guard_lkm-module-v2.4.0-r3-arm64.zip",
-              "size": 19739212,
-              "sha256": "d42ae2033b3d5cbc503c5c922d9196e20bd80aae28e6f8de4480be9435163e88"
+              "name": "susfs_guard_lkm-module-v2.4.0-r4-arm64.zip",
+              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r4/susfs_guard_lkm-module-v2.4.0-r4-arm64.zip",
+              "size": 19806156,
+              "sha256": "f3401279943b143e3b869ae830bb926c3e5dde3b6857873f6e7206ecdc53f7c9"
             }
           ]
         }
