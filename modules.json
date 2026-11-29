@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 455,
+      "stars": 456,
       "repo": "rrr333nnn333/BRENE",
       "versions": [
         {
@@ -109,7 +109,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "",
-      "stars": 1570,
+      "stars": 1572,
       "repo": "bindhosts/bindhosts",
       "versions": [
         {
@@ -286,7 +286,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 283,
+      "stars": 285,
       "repo": "aerath-stuff/fgetpriority",
       "versions": [
         {
@@ -319,7 +319,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 4331,
+      "stars": 4336,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -358,7 +358,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 1882,
+      "stars": 1884,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "versions": [
         {
@@ -463,7 +463,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 642,
+      "stars": 644,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "versions": [
         {
@@ -520,7 +520,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 2669,
+      "stars": 2671,
       "repo": "JingMatrix/NeoZygisk",
       "versions": [
         {
@@ -559,7 +559,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 757,
+      "stars": 764,
       "repo": "maxsteeel/nomount",
       "versions": [
         {
@@ -625,7 +625,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 461,
+      "stars": 460,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -658,7 +658,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "",
-      "stars": 926,
+      "stars": 933,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -691,7 +691,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "",
-      "stars": 792,
+      "stars": 793,
       "repo": "qwq233/OhMyKeymint",
       "versions": [
         {
@@ -763,7 +763,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 4262,
+      "stars": 4264,
       "repo": "KOWX712/PlayIntegrityFix",
       "versions": [
         {
@@ -901,7 +901,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 4185,
+      "stars": 4186,
       "repo": "PerformanC/ReZygisk",
       "versions": [
         {
@@ -940,7 +940,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 458,
+      "stars": 459,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
@@ -1078,7 +1078,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3560,
+      "stars": 3562,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "versions": [
         {
@@ -1111,7 +1111,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "",
-      "stars": 6521,
+      "stars": 6522,
       "repo": "5ec1cff/TrickyStore",
       "versions": [
         {
@@ -1306,7 +1306,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 13367,
+      "stars": 13372,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
@@ -1345,7 +1345,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 124,
+      "stars": 125,
       "repo": "VeryBaaad/ZNNext",
       "versions": [
         {
@@ -1378,7 +1378,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "",
-      "stars": 1071,
+      "stars": 1070,
       "repo": "LSPosed/ZygiskNext",
       "versions": [
         {
@@ -1444,7 +1444,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 443,
+      "stars": 445,
       "repo": "AlirezaParsi/COPG",
       "versions": [
         {
