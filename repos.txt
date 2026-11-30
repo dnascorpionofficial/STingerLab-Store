@@ -2,71 +2,71 @@
 
 2. Pixel-Props/BetterKnownInstalled
 
-3. bindhosts/bindhosts
+3. bindhosts/bindhosts | Adblocker
 
-4. rrr333nnn333/BRENE
+4. rrr333nnn333/BRENE | SuSFS
 
-5. AlirezaParsi/COPG
+5. AlirezaParsi/COPG | Spoofs
 
-6. Seyud/device_faker
+6. Seyud/device_faker | Spoofs
 
-7. flipphoneguy/DirtySepolicy_Bypass
+7. flipphoneguy/DirtySepolicy_Bypass | RootHide
 
-8. eltavine/Duck-ToolBox
+8. eltavine/Duck-ToolBox | Integrity
 
-9. Rem01Gaming/encore
+9. Rem01Gaming/encore | Gaming
 
 10. aerath-stuff/fgetpriority
 
-11. frknkrc44/HMA-OSS
+11. frknkrc44/HMA-OSS | RootHide
 
 12. KernelSU-Next/KPatch-Next-Module
 
-13. silvzr/LSP-IrenaX
+13. silvzr/LSP-IrenaX | LSPosed
 
-14. Hybrid-Mount/meta-hybrid_mount
+14. Hybrid-Mount/meta-hybrid_mount | MetaModule
 
-15. Tools-cx-app/meta-magic_mount-rs
+15. Tools-cx-app/meta-magic_mount-rs | MetaModule
 
-16. JingMatrix/NeoZygisk
+16. JingMatrix/NeoZygisk | Zygisk
 
-17. maxsteeel/nomount
+17. maxsteeel/nomount | MetaModule
 
 18. LyraVoid/NoShot
 
-19. HSSkyBoy/NyaZygisk
+19. HSSkyBoy/NyaZygisk | Zygisk
 
-20. ITxiao6666/OhMyKeymint
+20. ITxiao6666/OhMyKeymint | Integrity
 
-21. qwq233/OhMyKeymint
+21. qwq233/OhMyKeymint | Integrity
 
-22. OnyxZygisk/OnyxZygisk
+22. OnyxZygisk/OnyxZygisk | Zygisk
 
-23. KOWX712/PlayIntegrityFix
+23. KOWX712/PlayIntegrityFix | Integrity
 
-24. osm0sis/PlayIntegrityFork
+24. osm0sis/PlayIntegrityFork | Integrity
 
-25. ZG089/Re-Malwack | Adblock
+25. ZG089/Re-Malwack | Adblocker
 
-26. ThePedroo/ReLSPosed
+26. ThePedroo/ReLSPosed | LSPosed
 
 27. j-hc/revanced-magisk-module
 
-28. PerformanC/ReZygisk
+28. PerformanC/ReZygisk | Zygisk
 
-29. inforcqb/susfs4ksu-for-lkm
+29. inforcqb/susfs4ksu-for-lkm | SuSFS
 
-30. sidex15/susfs4ksu-module
+30. sidex15/susfs4ksu-module | SuSFS
 
-31. JingMatrix/TEESimulator
+31. JingMatrix/TEESimulator | Integrity
 
-32. PerformanC/Treat-Wheel-Zygisk
+32. PerformanC/Treat-Wheel-Zygisk | RootHide
 
 33. KOWX712/Tricky-Addon-Update-Target-List
 
-34. 5ec1cff/TrickyStore
+34. 5ec1cff/TrickyStore | Integrity
 
-35. beakthoven/TrickyStoreOSS
+35. beakthoven/TrickyStoreOSS | Integrity
 
 36. VD171/VD-Backup
 
@@ -74,10 +74,10 @@
 
 38. VD171/VD-Installer
 
-39. JingMatrix/Vector
+39. JingMatrix/Vector | LSPosed
 
 40. VeryBaaad/ZNNext
 
 41. j-hc/zygisk-detach
 
-42. LSPosed/ZygiskNext
+42. LSPosed/ZygiskNext | Zygisk
