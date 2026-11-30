@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 953,
+      "stars": 954,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -1380,27 +1380,27 @@
       "repo": "JingMatrix/Vector",
       "versions": [
         {
-          "version": "v2.2 (3119-6f6b976e-JingMatrix-Vector)",
+          "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
           "prerelease": true,
-          "versionCode": 3119,
-          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3119/Vector-v2.2-3119-Debug.zip",
-          "changelog": "**Build the Store's catalogue from two hosts, in manager-ui (#1022)**\n\nBuilt from [`6f6b976e`](https://github.com/JingMatrix/Vector/commit/6f6b976e3315c158d501f743c3c609e80cae7ec8) by [run 43700186579](https://github.com/JingMatrix/Vector/actions/runs/43700186579).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3119-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3119-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
-          "changelogUrl": "https://github.com/JingMatrix/Vector/releases/tag/canary-3119",
-          "size": 34592528,
-          "sha256": "59de22377b7692c8e2a86dc75001707e1784ef9437867259ef87f0349b3f0fac",
-          "timestamp": 1794735915000,
+          "versionCode": 3120,
+          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Debug.zip",
+          "changelog": "**Update dependencies and rebase LSPlant (#1111)**\n\nBuilt from [`7afa2b83`](https://github.com/JingMatrix/Vector/commit/7afa2b83a37c53403fb06b95045e5875344dd52c) by [run 46513092358](https://github.com/JingMatrix/Vector/actions/runs/46513092358).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3120-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3120-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
+          "changelogUrl": "https://github.com/JingMatrix/Vector/releases/tag/canary-3120",
+          "size": 35029906,
+          "sha256": "a736f49293b1cf7f1879115ba8c47adf27db27feddf8c923737ef2956b612e20",
+          "timestamp": 1796073316000,
           "assets": [
             {
-              "name": "Vector-v2.2-3119-Debug.zip",
-              "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3119/Vector-v2.2-3119-Debug.zip",
-              "size": 34592528,
-              "sha256": "59de22377b7692c8e2a86dc75001707e1784ef9437867259ef87f0349b3f0fac"
+              "name": "Vector-v2.2-3120-Debug.zip",
+              "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Debug.zip",
+              "size": 35029906,
+              "sha256": "a736f49293b1cf7f1879115ba8c47adf27db27feddf8c923737ef2956b612e20"
             },
             {
-              "name": "Vector-v2.2-3119-Release.zip",
-              "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3119/Vector-v2.2-3119-Release.zip",
-              "size": 7458120,
-              "sha256": "31c83bc75837e3282f74f0d3228cb683461e68b578af728ad211e2eee9fcafc0"
+              "name": "Vector-v2.2-3120-Release.zip",
+              "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
+              "size": 7534147,
+              "sha256": "9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d"
             }
           ]
         }
