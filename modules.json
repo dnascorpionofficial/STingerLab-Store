@@ -9,7 +9,7 @@
       "icon": "",
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
-      "category": "",
+      "category": "SuSFS",
       "stars": 456,
       "repo": "rrr333nnn333/BRENE",
       "versions": [
@@ -111,7 +111,7 @@
       "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/bindhosts__bindhosts.png",
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
-      "category": "",
+      "category": "Adblocker",
       "stars": 1576,
       "repo": "bindhosts/bindhosts",
       "versions": [
@@ -145,7 +145,7 @@
       "icon": "",
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "Spoofs",
       "stars": 937,
       "repo": "Seyud/device_faker",
       "versions": [
@@ -179,7 +179,7 @@
       "icon": "",
       "homepage": "https://github.com/flipphoneguy/DirtySepolicy_Bypass",
       "license": "Apache-2.0",
-      "category": "",
+      "category": "RootHide",
       "stars": 93,
       "repo": "flipphoneguy/DirtySepolicy_Bypass",
       "versions": [
@@ -219,7 +219,7 @@
       "icon": "",
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
-      "category": "",
+      "category": "Integrity",
       "stars": 511,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
@@ -254,7 +254,7 @@
       "icon": "",
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
-      "category": "",
+      "category": "Integrity",
       "stars": 511,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
@@ -289,7 +289,7 @@
       "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/Rem01Gaming__encore.webp",
       "homepage": "https://github.com/Rem01Gaming/encore",
       "license": "Apache-2.0",
-      "category": "",
+      "category": "Gaming",
       "stars": 540,
       "repo": "Rem01Gaming/encore",
       "versions": [
@@ -391,7 +391,7 @@
       "icon": "",
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
-      "category": "",
+      "category": "RootHide",
       "stars": 4351,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
@@ -431,7 +431,7 @@
       "icon": "https://raw.githubusercontent.com/Hybrid-Mount/meta-hybrid_mount/HEAD/icon.png",
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "MetaModule",
       "stars": 1893,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "versions": [
@@ -499,7 +499,7 @@
       "icon": "",
       "homepage": "https://github.com/silvzr/LSP-IrenaX",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "LSPosed",
       "stars": 115,
       "repo": "silvzr/LSP-IrenaX",
       "versions": [
@@ -539,7 +539,7 @@
       "icon": "",
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "MetaModule",
       "stars": 648,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "versions": [
@@ -597,7 +597,7 @@
       "icon": "",
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "Zygisk",
       "stars": 2675,
       "repo": "JingMatrix/NeoZygisk",
       "versions": [
@@ -637,7 +637,7 @@
       "icon": "",
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "MetaModule",
       "stars": 775,
       "repo": "maxsteeel/nomount",
       "versions": [
@@ -705,7 +705,7 @@
       "icon": "",
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "Zygisk",
       "stars": 469,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
@@ -739,7 +739,7 @@
       "icon": "",
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
-      "category": "",
+      "category": "Integrity",
       "stars": 953,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
@@ -773,7 +773,7 @@
       "icon": "",
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
-      "category": "",
+      "category": "Integrity",
       "stars": 800,
       "repo": "qwq233/OhMyKeymint",
       "versions": [
@@ -813,7 +813,7 @@
       "icon": "",
       "homepage": "https://github.com/OnyxZygisk/OnyxZygisk",
       "license": "AGPL-3.0",
-      "category": "",
+      "category": "Zygisk",
       "stars": 173,
       "repo": "OnyxZygisk/OnyxZygisk",
       "versions": [
@@ -847,7 +847,7 @@
       "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/KOWX712__PlayIntegrityFix.jpg",
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "Integrity",
       "stars": 4272,
       "repo": "KOWX712/PlayIntegrityFix",
       "versions": [
@@ -881,7 +881,7 @@
       "icon": "",
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "Integrity",
       "stars": 4739,
       "repo": "osm0sis/PlayIntegrityFork",
       "versions": [
@@ -915,7 +915,7 @@
       "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/ZG089__Re-Malwack.png",
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
-      "category": "Adblock",
+      "category": "Adblocker",
       "stars": 506,
       "repo": "ZG089/Re-Malwack",
       "versions": [
@@ -949,7 +949,7 @@
       "icon": "",
       "homepage": "https://github.com/ThePedroo/ReLSPosed",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "LSPosed",
       "stars": 912,
       "repo": "ThePedroo/ReLSPosed",
       "versions": [
@@ -989,7 +989,7 @@
       "icon": "",
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "Zygisk",
       "stars": 4187,
       "repo": "PerformanC/ReZygisk",
       "versions": [
@@ -1029,7 +1029,7 @@
       "icon": "",
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
-      "category": "",
+      "category": "SuSFS",
       "stars": 465,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
@@ -1063,7 +1063,7 @@
       "icon": "",
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
-      "category": "",
+      "category": "SuSFS",
       "stars": 2815,
       "repo": "sidex15/susfs4ksu-module",
       "versions": [
@@ -1097,7 +1097,7 @@
       "icon": "",
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "Integrity",
       "stars": 2855,
       "repo": "JingMatrix/TEESimulator",
       "versions": [
@@ -1137,7 +1137,7 @@
       "icon": "",
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
-      "category": "",
+      "category": "RootHide",
       "stars": 373,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "versions": [
@@ -1205,7 +1205,7 @@
       "icon": "",
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
-      "category": "",
+      "category": "Integrity",
       "stars": 6525,
       "repo": "5ec1cff/TrickyStore",
       "versions": [
@@ -1239,7 +1239,7 @@
       "icon": "",
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "Integrity",
       "stars": 1594,
       "repo": "beakthoven/TrickyStoreOSS",
       "versions": [
@@ -1375,7 +1375,7 @@
       "icon": "",
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
-      "category": "",
+      "category": "LSPosed",
       "stars": 13394,
       "repo": "JingMatrix/Vector",
       "versions": [
@@ -1449,7 +1449,7 @@
       "icon": "",
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
-      "category": "",
+      "category": "Zygisk",
       "stars": 1070,
       "repo": "LSPosed/ZygiskNext",
       "versions": [
@@ -1517,7 +1517,7 @@
       "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/AlirezaParsi__COPG.png",
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
-      "category": "",
+      "category": "Spoofs",
       "stars": 445,
       "repo": "AlirezaParsi/COPG",
       "versions": [
