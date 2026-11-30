@@ -220,7 +220,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "",
-      "stars": 510,
+      "stars": 511,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
       "versions": [
@@ -255,7 +255,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "",
-      "stars": 510,
+      "stars": 511,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
       "versions": [
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 468,
+      "stars": 469,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -1312,51 +1312,21 @@
       "repo": "VD171/VD-Backup",
       "versions": [
         {
-          "version": "v1.19",
+          "version": "v1.19.1",
           "prerelease": false,
-          "versionCode": 11900,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19/VD-Backup-v1.19-arm64-v8a-full.zip",
-          "changelog": "New:\n\n- Encrypted backups now seal all of their metadata, not just the data: the permissions, the app label and icon, file sizes, the file list and SELinux contexts are all encrypted, so anyone who only gets hold of the backup files learns nothing from them. The Backups list still shows everything instantly on the device that made the backup, and a backup stays portable - it restores on another device and opens on a PC with just the passphrase. ([#42](https://github.com/VD171/VD-Backup/issues/42))\n- The backup details panel gained a \"Show details\" button for an encrypted backup: enter the passphrase to view its permissions, items and device details on the spot, without restoring anything.\n- The same metadata sealing now covers the special, folder and /data/adb backups too, including their stored file index, not only app backups.\n\nFixes:\n\n- The flashless update check now fails gracefully when the device is offline or a check is already running, with a clear message, instead of an unhelpful \"could not read the response\" error.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.19",
-          "size": 60986695,
-          "sha256": "99118d0a3763545c8a986f48a0117f6f0b7276905734008e26be6733743f5d32",
-          "timestamp": 1795790753000,
+          "versionCode": 11901,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19.1/VD-Backup-v1.19.1-universal-full.zip",
+          "changelog": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.19.1",
+          "size": 267022984,
+          "sha256": "48a2a4f4b5fb188cdd2e8a576bdd11090a352b6e47f5f7cd760cf620bc3d6cfe",
+          "timestamp": 1796052634000,
           "assets": [
             {
-              "name": "VD-Backup-v1.19-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19/VD-Backup-v1.19-arm64-v8a-full.zip",
-              "size": 60986695,
-              "sha256": "99118d0a3763545c8a986f48a0117f6f0b7276905734008e26be6733743f5d32"
-            },
-            {
-              "name": "VD-Backup-v1.19-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19/VD-Backup-v1.19-armeabi-v7a-full.zip",
-              "size": 61753043,
-              "sha256": "64dce822e3daa75bd82f068beb89c313eacf94da09a1860673b49f818479f7d4"
-            },
-            {
-              "name": "VD-Backup-v1.19-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19/VD-Backup-v1.19-universal-full.zip",
-              "size": 267105507,
-              "sha256": "44b89635c9e31c16f748c40e8c8a322ed93da79f8c492c0a37a24c973f16acb4"
-            },
-            {
-              "name": "VD-Backup-v1.19-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19/VD-Backup-v1.19-universal-lite.zip",
-              "size": 65442142,
-              "sha256": "05b2e89ab506fd96816cced040d25e7f8c395e70792190db9d14dfbd0c4b7d2c"
-            },
-            {
-              "name": "VD-Backup-v1.19-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19/VD-Backup-v1.19-x86-full.zip",
-              "size": 74829712,
-              "sha256": "6185ea140ab5466e328c0918a5d229a9f5d260ddf26b3d9dac86f5ab59da274c"
-            },
-            {
-              "name": "VD-Backup-v1.19-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19/VD-Backup-v1.19-x86_64-full.zip",
-              "size": 72765625,
-              "sha256": "2875ad68a3ddaf9cd6f6ba7bc566e744898aff0ffe81309f926761c27667be61"
+              "name": "VD-Backup-v1.19.1-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19.1/VD-Backup-v1.19.1-universal-full.zip",
+              "size": 267022984,
+              "sha256": "48a2a4f4b5fb188cdd2e8a576bdd11090a352b6e47f5f7cd760cf620bc3d6cfe"
             }
           ]
         }
@@ -1406,7 +1376,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 13390,
+      "stars": 13391,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
