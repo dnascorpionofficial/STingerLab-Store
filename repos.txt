@@ -46,7 +46,7 @@
 
 24. osm0sis/PlayIntegrityFork
 
-25. ZG089/Re-Malwack
+25. ZG089/Re-Malwack | Adblock
 
 26. ThePedroo/ReLSPosed
 
