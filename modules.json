@@ -598,7 +598,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2676,
+      "stars": 2677,
       "repo": "JingMatrix/NeoZygisk",
       "versions": [
         {
@@ -672,7 +672,7 @@
       "homepage": "https://github.com/LyraVoid/NoShot",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 32,
+      "stars": 33,
       "repo": "LyraVoid/NoShot",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 469,
+      "stars": 470,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -1376,7 +1376,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13396,
+      "stars": 13397,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
