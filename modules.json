@@ -146,7 +146,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 938,
+      "stars": 939,
       "repo": "Seyud/device_faker",
       "versions": [
         {
@@ -432,7 +432,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1895,
+      "stars": 1896,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 473,
+      "stars": 474,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13406,
+      "stars": 13407,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
