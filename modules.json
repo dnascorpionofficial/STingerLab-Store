@@ -598,7 +598,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2683,
+      "stars": 2684,
       "repo": "JingMatrix/NeoZygisk",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 474,
+      "stars": 473,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -1240,7 +1240,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1597,
+      "stars": 1598,
       "repo": "beakthoven/TrickyStoreOSS",
       "versions": [
         {
@@ -1308,7 +1308,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 105,
+      "stars": 106,
       "repo": "VD171/VD-Backup",
       "versions": [
         {
