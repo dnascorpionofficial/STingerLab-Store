@@ -598,7 +598,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2681,
+      "stars": 2682,
       "repo": "JingMatrix/NeoZygisk",
       "versions": [
         {
@@ -638,7 +638,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 775,
+      "stars": 776,
       "repo": "maxsteeel/nomount",
       "versions": [
         {
