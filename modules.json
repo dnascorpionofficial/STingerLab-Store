@@ -392,7 +392,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4367,
+      "stars": 4368,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -598,7 +598,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2680,
+      "stars": 2681,
       "repo": "JingMatrix/NeoZygisk",
       "versions": [
         {
@@ -848,7 +848,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4273,
+      "stars": 4274,
       "repo": "KOWX712/PlayIntegrityFix",
       "versions": [
         {
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 507,
+      "stars": 508,
       "repo": "ZG089/Re-Malwack",
       "versions": [
         {
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2859,
+      "stars": 2858,
       "repo": "JingMatrix/TEESimulator",
       "versions": [
         {
@@ -1376,7 +1376,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13403,
+      "stars": 13404,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
