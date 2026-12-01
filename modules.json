@@ -432,7 +432,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1896,
+      "stars": 1897,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "versions": [
         {
@@ -672,7 +672,7 @@
       "homepage": "https://github.com/LyraVoid/NoShot",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 33,
+      "stars": 34,
       "repo": "LyraVoid/NoShot",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 473,
+      "stars": 474,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -882,7 +882,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4743,
+      "stars": 4742,
       "repo": "osm0sis/PlayIntegrityFork",
       "versions": [
         {
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13407,
+      "stars": 13408,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
