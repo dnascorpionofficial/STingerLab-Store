@@ -598,7 +598,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2679,
+      "stars": 2680,
       "repo": "JingMatrix/NeoZygisk",
       "versions": [
         {
@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 957,
+      "stars": 958,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 801,
+      "stars": 802,
       "repo": "qwq233/OhMyKeymint",
       "versions": [
         {
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4190,
+      "stars": 4191,
       "repo": "PerformanC/ReZygisk",
       "versions": [
         {
@@ -1376,7 +1376,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13402,
+      "stars": 13403,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
