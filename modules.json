@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 961,
+      "stars": 962,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -1312,21 +1312,51 @@
       "repo": "VD171/VD-Backup",
       "versions": [
         {
-          "version": "v1.19.1",
+          "version": "v1.20",
           "prerelease": false,
-          "versionCode": 11901,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19.1/VD-Backup-v1.19.1-universal-full.zip",
-          "changelog": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.19.1",
-          "size": 267022984,
-          "sha256": "48a2a4f4b5fb188cdd2e8a576bdd11090a352b6e47f5f7cd760cf620bc3d6cfe",
-          "timestamp": 1796052634000,
+          "versionCode": 102000,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.20/VD-Backup-v1.20-arm64-v8a-full.zip",
+          "changelog": "New:\n\n- The Apps tab can now filter by backup state: show only apps that are not backed up yet, apps that already have a backup, or apps whose installed version is newer than their newest backup. Every app row also carries a small badge for its state, so spotting the apps that still need a backup, or a fresh one after an update, is immediate.\n- A scheduled job can now cover more than one Android user at once: pick specific users or \"All users\" (which also includes a user added later, such as a work profile), and the job runs one backup per user on every trigger. A single-user device is unchanged.\n- The optional sub-folder for a cloud or rclone destination is now spelled out in the Destinations form, with a hint, so you can keep backups under a folder of your choice on the remote (for example Backups/Phone) instead of its root.\n- An app's backup history now has an **Install source** action to set or clear what the system records as having installed the app. Clear it so a system app looks like a real one, or set it to the Play Store so a sideloaded app looks store-installed. The dialog shows the current source and warns when an app is a tell (a system app still carrying a store installer); the package database is backed up first and the change applies after a reboot.\n- **Mount as system** now lets you choose a regular (`/system/app`) or privileged (`/system/priv-app`) system app, and a privileged app gets its privapp-permissions allowlist written automatically so its privileged permissions are granted on ROMs that enforce them.\n\nFixes:\n\n- Runtime permissions are now captured correctly on single-user devices with link-handling settings: the list was read from the wrong section of the package dump and came back empty, so a restore granted no permissions. ([#41](https://github.com/VD171/VD-Backup/issues/41), contributed by ash-iir)\n- A restic REST server destination given as a plain `http(s)://user:password@host` URL now works, and the password is kept out of the process arguments and the activity log. ([#43](https://github.com/VD171/VD-Backup/issues/43), contributed by ash-iir)\n- Mirror backups now show the app name and icon and count toward the Apps tab totals, and the Backups list refreshes after a language change. ([#38](https://github.com/VD171/VD-Backup/issues/38), contributed by ash-iir)\n- Batch restore can now include ART profiles, \"select uninstalled\" skips Mirror backups and selects nothing when the app list cannot be read, and bulk delete shows the total size. ([#39](https://github.com/VD171/VD-Backup/issues/39), [#40](https://github.com/VD171/VD-Backup/issues/40), contributed by ash-iir)\n- The single-app backup dialog now has the optional SSAID toggle (off by default), and the scheduled-job destination field is renamed to \"Destination\" and shown in the job list, so it is not confused with the persistent Settings default. ([#50](https://github.com/VD171/VD-Backup/issues/50))\n- Exported logs are now safe to share for a bug report: app names, destinations and file paths are redacted, the activity history is limited to recent entries instead of the whole log, and the per-operation logs (where a failed backup or restore records its real cause) are included. The report carries what is needed to debug without revealing which apps you have or where your backups go.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.20",
+          "size": 61013309,
+          "sha256": "088f48487fd1852c66d9cfbd8bd383cea24121a7c240e092f86a0c0c8e57b79b",
+          "timestamp": 1796135103000,
           "assets": [
             {
-              "name": "VD-Backup-v1.19.1-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.19.1/VD-Backup-v1.19.1-universal-full.zip",
-              "size": 267022984,
-              "sha256": "48a2a4f4b5fb188cdd2e8a576bdd11090a352b6e47f5f7cd760cf620bc3d6cfe"
+              "name": "VD-Backup-v1.20-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.20/VD-Backup-v1.20-arm64-v8a-full.zip",
+              "size": 61013309,
+              "sha256": "088f48487fd1852c66d9cfbd8bd383cea24121a7c240e092f86a0c0c8e57b79b"
+            },
+            {
+              "name": "VD-Backup-v1.20-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.20/VD-Backup-v1.20-armeabi-v7a-full.zip",
+              "size": 61779650,
+              "sha256": "961f307222fae92229d9b343e358c3ebbaef87ff3c2c840d5b8082b208edf061"
+            },
+            {
+              "name": "VD-Backup-v1.20-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.20/VD-Backup-v1.20-universal-full.zip",
+              "size": 267132112,
+              "sha256": "d6ec83aafc48d1ffb4412a71eb5a7128e86731abeee89836b10e2a0702c3b8ba"
+            },
+            {
+              "name": "VD-Backup-v1.20-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.20/VD-Backup-v1.20-universal-lite.zip",
+              "size": 65468738,
+              "sha256": "40da361d4498f86ea55b0ed4a5c9407759c659494a225e610c4fbdc8e078e38a"
+            },
+            {
+              "name": "VD-Backup-v1.20-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.20/VD-Backup-v1.20-x86-full.zip",
+              "size": 74856311,
+              "sha256": "9411ad5798b8f1873625f6bb8c5028957bce0d37e2d81eaa2a878837bce65f2f"
+            },
+            {
+              "name": "VD-Backup-v1.20-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.20/VD-Backup-v1.20-x86_64-full.zip",
+              "size": 72792240,
+              "sha256": "5084480494eb70a0d40e5e0436e154e7bc63dc493490c0c271555572295be969"
             }
           ]
         }
@@ -1450,7 +1480,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1072,
+      "stars": 1071,
       "repo": "LSPosed/ZygiskNext",
       "versions": [
         {
