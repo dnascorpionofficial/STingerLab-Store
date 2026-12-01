@@ -392,7 +392,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4364,
+      "stars": 4365,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2855,
+      "stars": 2856,
       "repo": "JingMatrix/TEESimulator",
       "versions": [
         {
@@ -1346,21 +1346,21 @@
       "repo": "VD171/VD-Installer",
       "versions": [
         {
-          "version": "v1.04.1",
+          "version": "v1.05",
           "prerelease": false,
-          "versionCode": 10401,
-          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.04.1/VD-Installer-v1.04.1-universal.zip",
-          "changelog": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.04...v1.04.1\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.04.1",
-          "size": 4026709,
-          "sha256": "01492cb07444389e87f09f279ab96f89aa4ae946c94ae8804a1bf60c6bd8ef5a",
-          "timestamp": 1795970053000,
+          "versionCode": 100500,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05/VD-Installer-v1.05-universal.zip",
+          "changelog": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.04.1...v1.05\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.05",
+          "size": 4062557,
+          "sha256": "95f82b663a482d9d03615af3795254fd74133bb4bb85797b8b3dc5943f02587f",
+          "timestamp": 1796105853000,
           "assets": [
             {
-              "name": "VD-Installer-v1.04.1-universal.zip",
-              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.04.1/VD-Installer-v1.04.1-universal.zip",
-              "size": 4026709,
-              "sha256": "01492cb07444389e87f09f279ab96f89aa4ae946c94ae8804a1bf60c6bd8ef5a"
+              "name": "VD-Installer-v1.05-universal.zip",
+              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05/VD-Installer-v1.05-universal.zip",
+              "size": 4062557,
+              "sha256": "95f82b663a482d9d03615af3795254fd74133bb4bb85797b8b3dc5943f02587f"
             }
           ]
         }
