@@ -638,7 +638,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 776,
+      "stars": 777,
       "repo": "maxsteeel/nomount",
       "versions": [
         {
@@ -1034,21 +1034,21 @@
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
-          "version": "v2.4.0-r5",
+          "version": "v2.4.0-r6-c0808a4",
           "prerelease": true,
-          "versionCode": 1795968079,
-          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r5/susfs_guard_lkm-module-v2.4.0-r5-arm64.zip",
-          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#237** — `/proc/susfs_priority_uid` was created with a path instead of an entry name, so `proc_create()` refused it and the node never appeared.\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
-          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r5",
-          "size": 19806457,
-          "sha256": "b7990225fe692ef5165a34ed8150ce72093f5d90bb2658caf9c4793a6f3fb6ff",
-          "timestamp": 1795968066000,
+          "versionCode": 1796130626,
+          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r6/susfs_guard_lkm-module-v2.4.0-r6-arm64.zip",
+          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#241** — the create gate treated a `filename_parentat()` that answered success without filling the parent as usable, then dereferenced the NULL mount in `mnt_want_write()`; such an op now fails instead of panicking.\n- **#243** — `selinux_hide` declared the `inode_setxattr` hook with an extra id-map argument on kernels before 5.12, a kCFI type-hash mismatch that panicked on the first SELinux xattr write.\n- **#240** — `susfs_prio` now accepts its documented three arguments (it required five and printed the usage instead).\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
+          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r6",
+          "size": 19807063,
+          "sha256": "0d5a2f10a6264fd81bc1f0248155d8728955f45338917033cdb7656909be5d53",
+          "timestamp": 1796131039000,
           "assets": [
             {
-              "name": "susfs_guard_lkm-module-v2.4.0-r5-arm64.zip",
-              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r5/susfs_guard_lkm-module-v2.4.0-r5-arm64.zip",
-              "size": 19806457,
-              "sha256": "b7990225fe692ef5165a34ed8150ce72093f5d90bb2658caf9c4793a6f3fb6ff"
+              "name": "susfs_guard_lkm-module-v2.4.0-r6-arm64.zip",
+              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r6/susfs_guard_lkm-module-v2.4.0-r6-arm64.zip",
+              "size": 19807063,
+              "sha256": "0d5a2f10a6264fd81bc1f0248155d8728955f45338917033cdb7656909be5d53"
             }
           ]
         }
