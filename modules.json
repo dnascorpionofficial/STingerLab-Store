@@ -848,7 +848,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4274,
+      "stars": 4273,
       "repo": "KOWX712/PlayIntegrityFix",
       "versions": [
         {
@@ -1172,7 +1172,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3569,
+      "stars": 3570,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "versions": [
         {
@@ -1206,7 +1206,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6524,
+      "stars": 6525,
       "repo": "5ec1cff/TrickyStore",
       "versions": [
         {
@@ -1376,21 +1376,21 @@
       "repo": "VD171/VD-Installer",
       "versions": [
         {
-          "version": "v1.05",
+          "version": "v1.05.1",
           "prerelease": false,
-          "versionCode": 100500,
-          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05/VD-Installer-v1.05-universal.zip",
-          "changelog": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.04.1...v1.05\n\n📣 Join the channel for updates: @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.05",
-          "size": 4062557,
-          "sha256": "95f82b663a482d9d03615af3795254fd74133bb4bb85797b8b3dc5943f02587f",
-          "timestamp": 1796105853000,
+          "versionCode": 100501,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05.1/VD-Installer-v1.05.1-universal.zip",
+          "changelog": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.05...v1.05.1\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.05.1",
+          "size": 4062645,
+          "sha256": "4dc10d745e43980c253fd2388ed6317f3feaadcb3b154ce3c2cb4c061e5a2022",
+          "timestamp": 1796147387000,
           "assets": [
             {
-              "name": "VD-Installer-v1.05-universal.zip",
-              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05/VD-Installer-v1.05-universal.zip",
-              "size": 4062557,
-              "sha256": "95f82b663a482d9d03615af3795254fd74133bb4bb85797b8b3dc5943f02587f"
+              "name": "VD-Installer-v1.05.1-universal.zip",
+              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05.1/VD-Installer-v1.05.1-universal.zip",
+              "size": 4062645,
+              "sha256": "4dc10d745e43980c253fd2388ed6317f3feaadcb3b154ce3c2cb4c061e5a2022"
             }
           ]
         }
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13408,
+      "stars": 13409,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
