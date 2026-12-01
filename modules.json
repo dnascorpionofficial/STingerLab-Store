@@ -180,7 +180,7 @@
       "homepage": "https://github.com/flipphoneguy/DirtySepolicy_Bypass",
       "license": "Apache-2.0",
       "category": "RootHide",
-      "stars": 93,
+      "stars": 92,
       "repo": "flipphoneguy/DirtySepolicy_Bypass",
       "versions": [
         {
@@ -220,7 +220,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 514,
+      "stars": 515,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
       "versions": [
@@ -255,7 +255,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 514,
+      "stars": 515,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
       "versions": [
@@ -392,7 +392,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4368,
+      "stars": 4370,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 959,
+      "stars": 961,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -1030,7 +1030,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 467,
+      "stars": 468,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2858,
+      "stars": 2859,
       "repo": "JingMatrix/TEESimulator",
       "versions": [
         {
