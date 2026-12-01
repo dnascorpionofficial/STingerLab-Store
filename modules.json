@@ -358,7 +358,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7747,
+      "stars": 7746,
       "repo": "j-hc/revanced-magisk-module",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 472,
+      "stars": 473,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
