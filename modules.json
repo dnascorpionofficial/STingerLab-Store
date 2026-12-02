@@ -112,7 +112,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1576,
+      "stars": 1578,
       "repo": "bindhosts/bindhosts",
       "versions": [
         {
@@ -392,7 +392,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4382,
+      "stars": 4383,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 966,
+      "stars": 967,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 802,
+      "stars": 803,
       "repo": "qwq233/OhMyKeymint",
       "versions": [
         {
@@ -1030,7 +1030,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 475,
+      "stars": 476,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
@@ -1064,7 +1064,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2822,
+      "stars": 2823,
       "repo": "sidex15/susfs4ksu-module",
       "versions": [
         {
