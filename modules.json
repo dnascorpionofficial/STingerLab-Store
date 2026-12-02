@@ -324,7 +324,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 301,
+      "stars": 302,
       "repo": "aerath-stuff/fgetpriority",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 477,
+      "stars": 478,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13417,
+      "stars": 13418,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
