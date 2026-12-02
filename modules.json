@@ -392,7 +392,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4386,
+      "stars": 4387,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -466,7 +466,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 540,
+      "stars": 541,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "versions": [
         {
@@ -598,7 +598,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2685,
+      "stars": 2684,
       "repo": "JingMatrix/NeoZygisk",
       "versions": [
         {
@@ -638,7 +638,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 781,
+      "stars": 782,
       "repo": "maxsteeel/nomount",
       "versions": [
         {
@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 967,
+      "stars": 968,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -1034,21 +1034,21 @@
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
-          "version": "v2.4.0-r6-c0808a4",
+          "version": "v2.4.0-r7-5a75694",
           "prerelease": true,
-          "versionCode": 1796130626,
-          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r6/susfs_guard_lkm-module-v2.4.0-r6-arm64.zip",
-          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#241** — the create gate treated a `filename_parentat()` that answered success without filling the parent as usable, then dereferenced the NULL mount in `mnt_want_write()`; such an op now fails instead of panicking.\n- **#243** — `selinux_hide` declared the `inode_setxattr` hook with an extra id-map argument on kernels before 5.12, a kCFI type-hash mismatch that panicked on the first SELinux xattr write.\n- **#240** — `susfs_prio` now accepts its documented three arguments (it required five and printed the usage instead).\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
-          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r6",
-          "size": 19807063,
-          "sha256": "0d5a2f10a6264fd81bc1f0248155d8728955f45338917033cdb7656909be5d53",
-          "timestamp": 1796131039000,
+          "versionCode": 1796222736,
+          "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r7/susfs_guard_lkm-module-v2.4.0-r7-arm64.zip",
+          "changelog": "### Note: Some features are only supported when loaded using `susfs_insmod -p`.\n\n## Fixes\n\n- **#253** — the create gate now follows each kernel's real `filename_parentat()` ABI: pointer-returning and consuming the name on failure below 5.15, `int`-returning with call-site ownership from 5.15 on. Before this, 5.15+ kernels answered a 32-bit `-ENOENT` where a `struct filename *` was expected (`putname(0xFFFFFFFE)`, #238 / #239) or returned success without filling the parent (`mnt_want_write(NULL)`, #239).\n\n## Supported kernels\n\n| File | Android / kernel |\n|---|---|\n| `susfs_guard_lkm-android12-5.10.ko` | Android 12 / 5.10 |\n| `susfs_guard_lkm-android13-5.10.ko` | Android 13 / 5.10 |\n| `susfs_guard_lkm-android13-5.15.ko` | Android 13 / 5.15 |\n| `susfs_guard_lkm-android14-5.15.ko` | Android 14 / 5.15 |\n| `susfs_guard_lkm-android14-6.1.ko` | Android 14 / 6.1 |\n| `susfs_guard_lkm-android15-6.6.ko` | Android 15 / 6.6 |\n| `susfs_guard_lkm-android16-6.12.ko` | Android 16 / 6.12 |\n| `susfs_guard_lkm-android17-6.18.ko` | Android 17 / 6.18 |",
+          "changelogUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/tag/v2.4.0-r7",
+          "size": 19852393,
+          "sha256": "5b36c9c7f9e301850bbad5c541cf4119a37775351927ae4ba4a990aab838bb24",
+          "timestamp": 1796223145000,
           "assets": [
             {
-              "name": "susfs_guard_lkm-module-v2.4.0-r6-arm64.zip",
-              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r6/susfs_guard_lkm-module-v2.4.0-r6-arm64.zip",
-              "size": 19807063,
-              "sha256": "0d5a2f10a6264fd81bc1f0248155d8728955f45338917033cdb7656909be5d53"
+              "name": "susfs_guard_lkm-module-v2.4.0-r7-arm64.zip",
+              "zipUrl": "https://github.com/inforcqb/susfs4ksu-for-lkm/releases/download/v2.4.0-r7/susfs_guard_lkm-module-v2.4.0-r7-arm64.zip",
+              "size": 19852393,
+              "sha256": "5b36c9c7f9e301850bbad5c541cf4119a37775351927ae4ba4a990aab838bb24"
             }
           ]
         }
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13418,
+      "stars": 13420,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
@@ -1480,7 +1480,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1071,
+      "stars": 1070,
       "repo": "LSPosed/ZygiskNext",
       "versions": [
         {
