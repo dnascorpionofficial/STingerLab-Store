@@ -432,7 +432,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1901,
+      "stars": 1902,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 474,
+      "stars": 473,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 803,
+      "stars": 802,
       "repo": "qwq233/OhMyKeymint",
       "versions": [
         {
@@ -1030,7 +1030,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 474,
+      "stars": 475,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
@@ -1480,7 +1480,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1073,
+      "stars": 1072,
       "repo": "LSPosed/ZygiskNext",
       "versions": [
         {
