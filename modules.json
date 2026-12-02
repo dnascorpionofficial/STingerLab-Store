@@ -358,7 +358,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7749,
+      "stars": 7750,
       "repo": "j-hc/revanced-magisk-module",
       "versions": [
         {
@@ -392,7 +392,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4384,
+      "stars": 4385,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 477,
+      "stars": 476,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -1030,7 +1030,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 476,
+      "stars": 477,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
