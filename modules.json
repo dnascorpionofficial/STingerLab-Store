@@ -432,7 +432,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1902,
+      "stars": 1903,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 473,
+      "stars": 474,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2861,
+      "stars": 2862,
       "repo": "JingMatrix/TEESimulator",
       "versions": [
         {
