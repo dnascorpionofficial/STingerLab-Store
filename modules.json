@@ -324,7 +324,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 299,
+      "stars": 300,
       "repo": "aerath-stuff/fgetpriority",
       "versions": [
         {
@@ -392,7 +392,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4378,
+      "stars": 4379,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -432,7 +432,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1900,
+      "stars": 1901,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "versions": [
         {
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 473,
+      "stars": 474,
       "repo": "HSSkyBoy/NyaZygisk",
       "versions": [
         {
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 802,
+      "stars": 803,
       "repo": "qwq233/OhMyKeymint",
       "versions": [
         {
@@ -1030,7 +1030,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 473,
+      "stars": 474,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
