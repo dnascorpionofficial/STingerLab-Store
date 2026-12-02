@@ -12,6 +12,7 @@
       "category": "SuSFS",
       "stars": 458,
       "repo": "rrr333nnn333/BRENE",
+      "webui": true,
       "versions": [
         {
           "version": "v0.0.77",
@@ -32,8 +33,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "com.chiller3.bcr",
@@ -46,6 +46,7 @@
       "category": "",
       "stars": 2988,
       "repo": "chenxiaolong/BCR",
+      "webui": false,
       "versions": [
         {
           "version": "v3.12",
@@ -66,8 +67,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "BetterKnownInstalled",
@@ -80,6 +80,7 @@
       "category": "",
       "stars": 600,
       "repo": "Pixel-Props/BetterKnownInstalled",
+      "webui": false,
       "versions": [
         {
           "version": "v1.6.1",
@@ -100,8 +101,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "bindhosts",
@@ -114,6 +114,7 @@
       "category": "Adblocker",
       "stars": 1578,
       "repo": "bindhosts/bindhosts",
+      "webui": true,
       "versions": [
         {
           "version": "v2.1.5",
@@ -134,8 +135,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "device_faker",
@@ -148,6 +148,7 @@
       "category": "Spoofs",
       "stars": 942,
       "repo": "Seyud/device_faker",
+      "webui": true,
       "versions": [
         {
           "version": "v1.7.0 (172-9ce1894-release)",
@@ -168,8 +169,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "dirtysepbypass",
@@ -182,6 +182,7 @@
       "category": "RootHide",
       "stars": 93,
       "repo": "flipphoneguy/DirtySepolicy_Bypass",
+      "webui": false,
       "versions": [
         {
           "version": "v3.0.0",
@@ -208,8 +209,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "duck-toolbox",
@@ -222,6 +222,7 @@
       "category": "Integrity",
       "stars": 517,
       "repo": "eltavine/Duck-ToolBox",
+      "webui": true,
       "split": true,
       "versions": [
         {
@@ -243,8 +244,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "duck-toolbox-lite",
@@ -257,6 +257,7 @@
       "category": "Integrity",
       "stars": 517,
       "repo": "eltavine/Duck-ToolBox",
+      "webui": true,
       "split": true,
       "versions": [
         {
@@ -278,8 +279,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "encore",
@@ -292,6 +292,7 @@
       "category": "Gaming",
       "stars": 540,
       "repo": "Rem01Gaming/encore",
+      "webui": true,
       "versions": [
         {
           "version": "5.2.2 (1571-47cdb70-main)",
@@ -312,8 +313,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "fgetpriority",
@@ -326,6 +326,7 @@
       "category": "",
       "stars": 304,
       "repo": "aerath-stuff/fgetpriority",
+      "webui": false,
       "versions": [
         {
           "version": "v0.0.4",
@@ -346,8 +347,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "googlephotos-jhc",
@@ -360,6 +360,7 @@
       "category": "",
       "stars": 7751,
       "repo": "j-hc/revanced-magisk-module",
+      "webui": false,
       "versions": [
         {
           "version": "v7.92.0.977185651 (patches 1.6.6.mpp)",
@@ -380,8 +381,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "hma_oss_zygisk",
@@ -394,6 +394,7 @@
       "category": "RootHide",
       "stars": 4391,
       "repo": "frknkrc44/HMA-OSS",
+      "webui": false,
       "versions": [
         {
           "version": "oss-177",
@@ -420,8 +421,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "hybrid_mount",
@@ -434,6 +434,7 @@
       "category": "MetaModule",
       "stars": 1904,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
+      "webui": true,
       "versions": [
         {
           "version": "6.2.6",
@@ -454,8 +455,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "KPatch-Next",
@@ -468,6 +468,7 @@
       "category": "",
       "stars": 541,
       "repo": "KernelSU-Next/KPatch-Next-Module",
+      "webui": true,
       "versions": [
         {
           "version": "v0.0.1",
@@ -488,8 +489,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "zygisk_lsposed",
@@ -502,6 +502,7 @@
       "category": "LSPosed",
       "stars": 115,
       "repo": "silvzr/LSP-IrenaX",
+      "webui": false,
       "versions": [
         {
           "version": "v2.0.1 (7371)",
@@ -528,8 +529,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "magic_mount_rs",
@@ -542,6 +542,7 @@
       "category": "MetaModule",
       "stars": 650,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
+      "webui": true,
       "versions": [
         {
           "version": "v4.2.0-980",
@@ -586,8 +587,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "zygisksu",
@@ -600,6 +600,7 @@
       "category": "Zygisk",
       "stars": 2685,
       "repo": "JingMatrix/NeoZygisk",
+      "webui": false,
       "versions": [
         {
           "version": "v2.4 (289-08080ef-debug)",
@@ -626,8 +627,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "nomount",
@@ -640,6 +640,7 @@
       "category": "MetaModule",
       "stars": 783,
       "repo": "maxsteeel/nomount",
+      "webui": true,
       "versions": [
         {
           "version": "v2.3.1 (785)",
@@ -660,8 +661,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "noshot_zygisk",
@@ -674,6 +674,7 @@
       "category": "",
       "stars": 34,
       "repo": "LyraVoid/NoShot",
+      "webui": true,
       "versions": [
         {
           "version": "v2.1.1",
@@ -694,8 +695,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "zygisksu",
@@ -708,6 +708,7 @@
       "category": "Zygisk",
       "stars": 478,
       "repo": "HSSkyBoy/NyaZygisk",
+      "webui": true,
       "versions": [
         {
           "version": "v2.6 (408-0ab3401-release)",
@@ -728,8 +729,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "oh_my_keymint",
@@ -742,6 +742,7 @@
       "category": "Integrity",
       "stars": 970,
       "repo": "ITxiao6666/OhMyKeymint",
+      "webui": true,
       "versions": [
         {
           "version": "1.4.6 (274-a6afaa5-release)",
@@ -762,8 +763,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "oh_my_keymint",
@@ -776,6 +776,7 @@
       "category": "Integrity",
       "stars": 804,
       "repo": "qwq233/OhMyKeymint",
+      "webui": false,
       "versions": [
         {
           "version": "1.3.0-7742865",
@@ -802,8 +803,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "onyxzygisk",
@@ -816,6 +816,7 @@
       "category": "Zygisk",
       "stars": 174,
       "repo": "OnyxZygisk/OnyxZygisk",
+      "webui": true,
       "versions": [
         {
           "version": "v1.09",
@@ -836,8 +837,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "playintegrityfix",
@@ -850,6 +850,7 @@
       "category": "Integrity",
       "stars": 4277,
       "repo": "KOWX712/PlayIntegrityFix",
+      "webui": true,
       "versions": [
         {
           "version": "v4.9-inject-s",
@@ -870,8 +871,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "playintegrityfix",
@@ -884,6 +884,7 @@
       "category": "Integrity",
       "stars": 4749,
       "repo": "osm0sis/PlayIntegrityFork",
+      "webui": false,
       "versions": [
         {
           "version": "v19",
@@ -904,8 +905,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "Re-Malwack",
@@ -918,6 +918,7 @@
       "category": "Adblocker",
       "stars": 510,
       "repo": "ZG089/Re-Malwack",
+      "webui": true,
       "versions": [
         {
           "version": "v8.2",
@@ -938,8 +939,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "zygisk_lsposed",
@@ -952,6 +952,7 @@
       "category": "LSPosed",
       "stars": 911,
       "repo": "ThePedroo/ReLSPosed",
+      "webui": false,
       "versions": [
         {
           "version": "v1.0.2 (7211)",
@@ -978,8 +979,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "rezygisk",
@@ -992,6 +992,7 @@
       "category": "Zygisk",
       "stars": 4196,
       "repo": "PerformanC/ReZygisk",
+      "webui": true,
       "versions": [
         {
           "version": "v1.0.0 (515-333d423-debug)",
@@ -1018,8 +1019,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "susfs_guard_lkm",
@@ -1032,6 +1032,7 @@
       "category": "SuSFS",
       "stars": 480,
       "repo": "inforcqb/susfs4ksu-for-lkm",
+      "webui": false,
       "versions": [
         {
           "version": "v2.4.0-r7-5a75694",
@@ -1052,8 +1053,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "susfs4ksu",
@@ -1066,6 +1066,7 @@
       "category": "SuSFS",
       "stars": 2823,
       "repo": "sidex15/susfs4ksu-module",
+      "webui": true,
       "versions": [
         {
           "version": "v1.5.2-R28",
@@ -1086,8 +1087,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "teesim",
@@ -1100,6 +1100,7 @@
       "category": "Integrity",
       "stars": 2867,
       "repo": "JingMatrix/TEESimulator",
+      "webui": true,
       "versions": [
         {
           "version": "v4.0 (77-83f75fc-debug)",
@@ -1126,8 +1127,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "treat_wheel",
@@ -1140,6 +1140,7 @@
       "category": "RootHide",
       "stars": 375,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
+      "webui": true,
       "versions": [
         {
           "version": "v0.0.11",
@@ -1160,8 +1161,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "TA_utl",
@@ -1174,6 +1174,7 @@
       "category": "",
       "stars": 3576,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
+      "webui": false,
       "versions": [
         {
           "version": "v5.0-beta.4",
@@ -1194,8 +1195,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "tricky_store",
@@ -1208,6 +1208,7 @@
       "category": "Integrity",
       "stars": 6528,
       "repo": "5ec1cff/TrickyStore",
+      "webui": false,
       "versions": [
         {
           "version": "v1.4.1 (245-72b2e84-release)",
@@ -1228,8 +1229,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "tricky_store",
@@ -1242,6 +1242,7 @@
       "category": "Integrity",
       "stars": 1599,
       "repo": "beakthoven/TrickyStoreOSS",
+      "webui": false,
       "versions": [
         {
           "version": "v3.1.0 (172-41383f5-release)",
@@ -1262,8 +1263,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "vddropbear",
@@ -1276,6 +1276,7 @@
       "category": "",
       "stars": 28,
       "repo": "VD171/VD-dropbear",
+      "webui": true,
       "versions": [
         {
           "version": "v1.15.2",
@@ -1296,8 +1297,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "vdbackup",
@@ -1310,6 +1310,7 @@
       "category": "",
       "stars": 108,
       "repo": "VD171/VD-Backup",
+      "webui": true,
       "versions": [
         {
           "version": "v1.21",
@@ -1360,8 +1361,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "vdinstaller",
@@ -1374,6 +1374,7 @@
       "category": "",
       "stars": 30,
       "repo": "VD171/VD-Installer",
+      "webui": true,
       "versions": [
         {
           "version": "v1.05.1",
@@ -1394,8 +1395,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "zygisk_vector",
@@ -1408,6 +1408,7 @@
       "category": "LSPosed",
       "stars": 13425,
       "repo": "JingMatrix/Vector",
+      "webui": false,
       "versions": [
         {
           "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
@@ -1434,8 +1435,7 @@
             }
           ]
         }
-      ],
-      "webui": false
+      ]
     },
     {
       "id": "zygisknextsu",
@@ -1448,6 +1448,7 @@
       "category": "",
       "stars": 127,
       "repo": "VeryBaaad/ZNNext",
+      "webui": true,
       "versions": [
         {
           "version": "v2.22.2.2 (500-68d8953-release)",
@@ -1468,8 +1469,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "zygisksu",
@@ -1482,6 +1482,7 @@
       "category": "Zygisk",
       "stars": 1070,
       "repo": "LSPosed/ZygiskNext",
+      "webui": true,
       "versions": [
         {
           "version": "1.5.3 (880-22a1bf5-release)",
@@ -1502,8 +1503,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "zygisk-detach",
@@ -1516,6 +1516,7 @@
       "category": "",
       "stars": 2231,
       "repo": "j-hc/zygisk-detach",
+      "webui": true,
       "versions": [
         {
           "version": "v1.24.0",
@@ -1536,8 +1537,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     },
     {
       "id": "COPG",
@@ -1550,6 +1550,7 @@
       "category": "Spoofs",
       "stars": 446,
       "repo": "AlirezaParsi/COPG",
+      "webui": true,
       "versions": [
         {
           "version": "7.8.2",
@@ -1570,8 +1571,7 @@
             }
           ]
         }
-      ],
-      "webui": true
+      ]
     }
   ]
 }
