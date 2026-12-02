@@ -146,7 +146,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 940,
+      "stars": 941,
       "repo": "Seyud/device_faker",
       "versions": [
         {
@@ -220,7 +220,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 515,
+      "stars": 516,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
       "versions": [
@@ -255,7 +255,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 515,
+      "stars": 516,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
       "versions": [
@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 964,
+      "stars": 965,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -1064,7 +1064,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2820,
+      "stars": 2821,
       "repo": "sidex15/susfs4ksu-module",
       "versions": [
         {
