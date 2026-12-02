@@ -324,7 +324,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 300,
+      "stars": 299,
       "repo": "aerath-stuff/fgetpriority",
       "versions": [
         {
@@ -598,7 +598,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2684,
+      "stars": 2685,
       "repo": "JingMatrix/NeoZygisk",
       "versions": [
         {
@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 964,
+      "stars": 963,
       "repo": "ITxiao6666/OhMyKeymint",
       "versions": [
         {
@@ -882,7 +882,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4744,
+      "stars": 4743,
       "repo": "osm0sis/PlayIntegrityFork",
       "versions": [
         {
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4192,
+      "stars": 4193,
       "repo": "PerformanC/ReZygisk",
       "versions": [
         {
