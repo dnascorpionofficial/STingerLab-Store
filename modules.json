@@ -1030,7 +1030,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 477,
+      "stars": 478,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
@@ -1308,7 +1308,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 107,
+      "stars": 108,
       "repo": "VD171/VD-Backup",
       "versions": [
         {
@@ -1480,7 +1480,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1072,
+      "stars": 1071,
       "repo": "LSPosed/ZygiskNext",
       "versions": [
         {
