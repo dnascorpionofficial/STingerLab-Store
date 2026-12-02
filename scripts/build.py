@@ -840,7 +840,7 @@ def main():
     failed = []
     for index, (repo, category) in enumerate(entries):
         if index:
-            time.sleep(1 + random.uniform(0, 3))
+            time.sleep(1 + random.uniform(0.1, 0.6))
         position = f"[{index + 1}/{len(entries)}]"
         try:
             built = build_repo(repo, category, previous_by_repo.get(repo, []))
