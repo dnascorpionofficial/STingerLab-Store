@@ -392,7 +392,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4381,
+      "stars": 4382,
       "repo": "frknkrc44/HMA-OSS",
       "versions": [
         {
@@ -432,7 +432,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1903,
+      "stars": 1904,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "versions": [
         {
@@ -638,7 +638,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 778,
+      "stars": 779,
       "repo": "maxsteeel/nomount",
       "versions": [
         {
