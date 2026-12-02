@@ -220,7 +220,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 516,
+      "stars": 515,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
       "versions": [
@@ -255,7 +255,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 516,
+      "stars": 515,
       "repo": "eltavine/Duck-ToolBox",
       "split": true,
       "versions": [
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4193,
+      "stars": 4192,
       "repo": "PerformanC/ReZygisk",
       "versions": [
         {
@@ -1030,7 +1030,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 470,
+      "stars": 472,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "versions": [
         {
@@ -1064,7 +1064,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2819,
+      "stars": 2820,
       "repo": "sidex15/susfs4ksu-module",
       "versions": [
         {
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13413,
+      "stars": 13414,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
