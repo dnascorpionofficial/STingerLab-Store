@@ -882,7 +882,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4744,
+      "stars": 4743,
       "repo": "osm0sis/PlayIntegrityFork",
       "versions": [
         {
@@ -990,7 +990,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4192,
+      "stars": 4193,
       "repo": "PerformanC/ReZygisk",
       "versions": [
         {
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2860,
+      "stars": 2861,
       "repo": "JingMatrix/TEESimulator",
       "versions": [
         {
@@ -1138,7 +1138,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 373,
+      "stars": 374,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "versions": [
         {
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13416,
+      "stars": 13415,
       "repo": "JingMatrix/Vector",
       "versions": [
         {
