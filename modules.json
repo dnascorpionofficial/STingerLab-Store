@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 458,
+      "stars": 459,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4401,
+      "stars": 4400,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -842,7 +842,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 809,
+      "stars": 810,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4278,
+      "stars": 4277,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2868,
+      "stars": 2869,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
