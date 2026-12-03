@@ -138,6 +138,74 @@
       ]
     },
     {
+      "id": "COPG-VD",
+      "name": "COPG-VD",
+      "author": "fork by VD171",
+      "description": "Spoof your device.",
+      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/VD171__COPG-VD.png",
+      "homepage": "https://github.com/VD171/COPG-VD",
+      "license": "AGPL-3.0",
+      "category": "Spoofs",
+      "stars": 184,
+      "repo": "VD171/COPG-VD",
+      "webui": true,
+      "versions": [
+        {
+          "version": "v6.20-vd",
+          "prerelease": false,
+          "versionCode": 602000,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip",
+          "changelog": "- The VDLU self-updater moves to engine v9, in step with the rest of the fleet. An update check now always returns promptly with a clear state (up to date, busy, offline, or failed) instead of ever stalling on an empty response, and a per-ABI install trims to the files that ABI needs rather than refetching the whole package.\n- Security: the bundled build-provenance metadata no longer names specific test devices; it records only the tested architecture.\n- The upstream project's Apache-2.0 license text now ships as LICENSE-APACHE. COPG-VD forks the upstream COPG under the GNU AGPL-3.0-or-later, and the bundled upstream code keeps its original Apache-2.0 license.\n- Documentation: the WebUI's network behavior is now described accurately across the README, the docs and the About tab. The module runs on your device, and only its update features reach the internet, and only when you use them. No functionality changed.\n- Housekeeping: refreshed the bundled update widget and its translations, code comments and project metadata to the shared fleet conventions.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.20-vd",
+          "size": 898504,
+          "sha256": "7f5427db983aef5bbc205be9c861e1ee21b919a6e4ad5d4f5a9f72dd350453f4",
+          "timestamp": 1796168420000,
+          "assets": [
+            {
+              "name": "COPG-VD-v6.20-vd.zip",
+              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip",
+              "size": 898504,
+              "sha256": "7f5427db983aef5bbc205be9c861e1ee21b919a6e4ad5d4f5a9f72dd350453f4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deadhand",
+      "name": "deadhand (panic wipe)",
+      "author": "VD171 (fork of nedorazrab0/abootloop)",
+      "description": "[!] CATASTROPHIC AND IRREVERSIBLE. A configurable key-hold gesture wipes the device: crypto-shred of the FBE keys + factory reset. Ships DISARMED and in DRY_RUN (simulation only). Action button = arm/disarm. READ THE README FIRST.",
+      "icon": "",
+      "homepage": "https://github.com/VD171/deadhand",
+      "license": "MIT",
+      "category": "Security",
+      "stars": 9,
+      "repo": "VD171/deadhand",
+      "webui": false,
+      "versions": [
+        {
+          "version": "v0.3.1",
+          "prerelease": false,
+          "versionCode": 4,
+          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.1/deadhand-v0.3.1.zip",
+          "changelog": "###### v0.3.1\n\n- Fleet standardization pass: 21-language READMEs with a language switcher, a\n  full top banner and a See-also section, the canonical contact banner, and the\n  full contact-chain banner on every source file.\n- Release asset renamed to `deadhand-<version>.zip`.\n- No change to the wipe logic.\n\n###### v0.3.0\n\n- **Trigger changed to a hold-combo: HOLD Volume-Down + Volume-Up together for\n  HOLD_SECONDS (default 5s).** Release either key before the time is up to\n  cancel. A sustained two-button hold is far harder to hit by accident than a\n  tap count, and the hold itself is the change-your-mind window.\n- Detection now tracks the pressed state of both keys and measures the hold with\n  a `timeout getevent` clock (no events flow during a static hold, so a plain\n  event loop cannot time it). A release event within the window cancels.\n- Config: `WINDOW_MS`/`DEBOUNCE_MS`/`ABORT_SECONDS` replaced by `HOLD_SECONDS`.\n  Existing installs keep their config; `HOLD_SECONDS` defaults to 5 if absent.\n\n###### v0.2.0\n\n- Trigger changed from Power to Volume-Down (VOL-) 4x. On Android 12+ rapid\n  Power presses are grabbed by the OS Emergency SOS feature, so Power is\n  unreliable and unsafe as a trigger. Detection reads all input nodes instead of\n  guessing one.\n\n###### v0.1.0\n\n- First release of deadhand (fork of nedorazrab0/abootloop).\n- Trigger: 4x Power presses (rapid) within a configurable window.\n- Action: crypto-shred of the FBE/metadata/keystore keys + factory reset via BCB (recovery).\n- Safety rails: ships DISARMED (ARMED=0) and in SIMULATION (DRY_RUN=1);\n  abort window; debounce; single-instance daemon.\n- Action button arms/disarms and shows state + log.",
+          "changelogUrl": "https://github.com/VD171/deadhand/releases/tag/v0.3.1",
+          "size": 15161,
+          "sha256": "9ff8f01bb5ec43156a0858b63ac2e9aac3a7e8d2a4f63d7931d8e5d0c22cf89a",
+          "timestamp": 1795823737000,
+          "assets": [
+            {
+              "name": "deadhand-v0.3.1.zip",
+              "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.1/deadhand-v0.3.1.zip",
+              "size": 15161,
+              "sha256": "9ff8f01bb5ec43156a0858b63ac2e9aac3a7e8d2a4f63d7931d8e5d0c22cf89a"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "device_faker",
       "name": "Device Faker",
       "author": "酷安@瓦力喀/GitHub@Seyud",
@@ -1273,7 +1341,7 @@
       "icon": "",
       "homepage": "https://github.com/VD171/VD-dropbear",
       "license": "Apache-2.0",
-      "category": "",
+      "category": "SSH",
       "stars": 28,
       "repo": "VD171/VD-dropbear",
       "webui": true,
@@ -1300,6 +1368,40 @@
       ]
     },
     {
+      "id": "vdgoogle",
+      "name": "VD Google",
+      "author": "VD171",
+      "description": "Read your RCS, Google Wallet and Play Integrity attestation state on-device, via root. No internet. Open the WebUI from your root manager.",
+      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/VD171__VD-Google.png",
+      "homepage": "https://github.com/VD171/VD-Google",
+      "license": "AGPL-3.0",
+      "category": "Google",
+      "stars": 155,
+      "repo": "VD171/VD-Google",
+      "webui": true,
+      "versions": [
+        {
+          "version": "v1.16.1",
+          "prerelease": false,
+          "versionCode": 20,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip",
+          "changelog": "- Maintenance release: no functional changes.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.1",
+          "size": 4812447,
+          "sha256": "a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7",
+          "timestamp": 1795971578000,
+          "assets": [
+            {
+              "name": "VDGoogle-WebUI-v1.16.1.zip",
+              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip",
+              "size": 4812447,
+              "sha256": "a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "vdbackup",
       "name": "VDBackup",
       "author": "VD171",
@@ -1307,7 +1409,7 @@
       "icon": "",
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
-      "category": "",
+      "category": "Backup",
       "stars": 108,
       "repo": "VD171/VD-Backup",
       "webui": true,
@@ -1371,7 +1473,7 @@
       "icon": "",
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
-      "category": "",
+      "category": "Installer",
       "stars": 31,
       "repo": "VD171/VD-Installer",
       "webui": true,
@@ -1406,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13428,
+      "stars": 13429,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
