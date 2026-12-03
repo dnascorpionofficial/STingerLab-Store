@@ -146,7 +146,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 185,
+      "stars": 186,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4398,
+      "stars": 4399,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -666,7 +666,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2689,
+      "stars": 2690,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4200,
+      "stars": 4201,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13434,
+      "stars": 13435,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
