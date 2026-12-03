@@ -426,7 +426,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7752,
+      "stars": 7751,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4406,
+      "stars": 4407,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 480,
+      "stars": 481,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -842,7 +842,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 811,
+      "stars": 812,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
