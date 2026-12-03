@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4200,
+      "stars": 4201,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1274,7 +1274,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6531,
+      "stars": 6532,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1410,7 +1410,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 108,
+      "stars": 109,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1548,7 +1548,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 129,
+      "stars": 130,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
