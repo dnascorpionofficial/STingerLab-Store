@@ -808,7 +808,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 975,
+      "stars": 977,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -950,7 +950,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4752,
+      "stars": 4753,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
