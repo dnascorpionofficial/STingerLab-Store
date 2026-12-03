@@ -44,7 +44,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 2990,
+      "stars": 2991,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 541,
+      "stars": 542,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "webui": true,
       "versions": [
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 787,
+      "stars": 786,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 484,
+      "stars": 485,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2824,
+      "stars": 2826,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1650,7 +1650,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 446,
+      "stars": 447,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
