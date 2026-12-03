@@ -68,11 +68,11 @@
 
 35. beakthoven/TrickyStoreOSS | Integrity
 
-36. VD171/VD-Backup
+36. VD171/VD-Backup | Backup
 
-37. VD171/VD-dropbear
+37. VD171/VD-dropbear | SSH
 
-38. VD171/VD-Installer
+38. VD171/VD-Installer | Installer
 
 39. JingMatrix/Vector | LSPosed
 
@@ -81,3 +81,9 @@
 41. j-hc/zygisk-detach
 
 42. LSPosed/ZygiskNext | Zygisk
+
+43. VD171/COPG-VD | Spoofs
+
+44. VD171/VD-Google | Google
+
+45. VD171/deadhand | Security
