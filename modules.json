@@ -220,7 +220,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 517,
+      "stars": 518,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -255,7 +255,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 517,
+      "stars": 518,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -432,7 +432,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1905,
+      "stars": 1906,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -740,7 +740,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 969,
+      "stars": 971,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 806,
+      "stars": 805,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13426,
+      "stars": 13427,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
