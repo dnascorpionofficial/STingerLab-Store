@@ -112,7 +112,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1579,
+      "stars": 1580,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -848,7 +848,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4277,
+      "stars": 4278,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2866,
+      "stars": 2867,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
