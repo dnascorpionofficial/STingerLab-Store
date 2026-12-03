@@ -44,7 +44,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 2991,
+      "stars": 2992,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2869,
+      "stars": 2868,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13439,
+      "stars": 13440,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
