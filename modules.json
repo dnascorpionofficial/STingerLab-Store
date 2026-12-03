@@ -808,7 +808,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 978,
+      "stars": 980,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -1616,7 +1616,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2232,
+      "stars": 2233,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
