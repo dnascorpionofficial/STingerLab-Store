@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2826,
+      "stars": 2827,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1274,7 +1274,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6531,
+      "stars": 6530,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13436,
+      "stars": 13435,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
