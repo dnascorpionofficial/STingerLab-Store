@@ -426,7 +426,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7751,
+      "stars": 7752,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -666,7 +666,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2691,
+      "stars": 2692,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 786,
+      "stars": 787,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1650,7 +1650,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 447,
+      "stars": 448,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
