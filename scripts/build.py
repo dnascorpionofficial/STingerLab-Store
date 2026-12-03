@@ -30,6 +30,11 @@ ICON_EXTS = (".png", ".jpg", ".jpeg", ".webp")
 ICON_NAMES = [base + "icon" + ext for base in ("", "webroot/") for ext in ICON_EXTS]
 ICON_CHANGED = set()
 
+CONTRIB_REPO = os.environ.get("CONTRIB_REPO", STORE_REPO.split("/")[0] + "/STingerLab-SN")
+CONTRIB_DIR = "contributors"
+CONTRIB_ICONS = CONTRIB_DIR + "/icons"
+AVATAR_EXTS = {"image/png": ".png", "image/jpeg": ".jpg", "image/webp": ".webp"}
+
 NAME_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 NUMBER = re.compile(r"^\s*\d+[.)]\s+")
 NOT_A_MODULE = re.compile(r"(^|[-_.\s])(source|sources|src|symbols?|mapping|samples?)([-_.\s]|$)", re.I)
@@ -44,7 +49,7 @@ SUBJECT_LIMIT = 72
 GROUP_LIMIT = 8
 TINY = {
     "Added": "add", "Updated": "upd", "Removed": "rm", "Stars": "stars",
-    "Icons": "icons", "Edited": "edit", "Store": "store", "Failed": "fail",
+    "Icons": "icons", "Edited": "edit", "Store": "store", "Contributors": "contrib", "Failed": "fail",
 }
 
 STATS = {
@@ -690,6 +695,58 @@ def write_modules(modules):
         f.write("\n")
 
 
+def fetch_avatar(url):
+    with request(url + ("&" if "?" in url else "?") + "s=128") as r:
+        ext = AVATAR_EXTS.get(r.headers.get_content_type())
+        return (ext, r.read()) if ext else None
+
+
+def write_contributors():
+    path = f"{CONTRIB_DIR}/contribution.json"
+    try:
+        people = [c for c in get_json(f"{API}/repos/{CONTRIB_REPO}/contributors?per_page=100") if c.get("type") == "User"]
+    except Exception as e:
+        report([f"Contributors skipped: {one_line(e)}"])
+        return []
+    old = {}
+    if os.path.isfile(path):
+        with open(path, encoding="utf-8") as f:
+            old = {c["login"]: c["contributions"] for c in json.load(f)}
+    os.makedirs(CONTRIB_ICONS, exist_ok=True)
+    have = {os.path.splitext(f)[0]: f for f in os.listdir(CONTRIB_ICONS)}
+    entries, keep, changes, missed = [], set(), [], []
+    for c in people:
+        login, count = c["login"], c["contributions"]
+        key = "profile__" + login
+        name = have.get(key, "")
+        try:
+            icon = fetch_avatar(c["avatar_url"])
+        except Exception:
+            icon = None
+        if icon:
+            name = key + icon[0]
+            with open(os.path.join(CONTRIB_ICONS, name), "wb") as f:
+                f.write(icon[1])
+        else:
+            missed.append(login)
+        keep.add(name)
+        url = f"{RAW}/{STORE_REPO}/HEAD/{CONTRIB_ICONS}/{name}" if name else ""
+        entries.append({"login": login, "contributions": count, "icon": url})
+        if login not in old:
+            changes.append(f"{login}: {count}")
+        elif old[login] != count:
+            changes.append(f"{login}: {old[login]} \u2192 {count}")
+    current = {c["login"] for c in people}
+    changes += [f"{login}: removed" for login in old if login not in current]
+    for stale in set(have.values()) - keep:
+        os.remove(os.path.join(CONTRIB_ICONS, stale))
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(entries, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    report([f"Contributors: {len(entries)} from {CONTRIB_REPO}"] + listed("Avatar download failed", missed))
+    return changes
+
+
 def describe_change(old_module, module):
     if old_module is None:
         return "new"
@@ -705,7 +762,7 @@ def describe_change(old_module, module):
     return "changed: " + ", ".join(changed) if changed else "unchanged"
 
 
-def build_message(previous, modules, old_store="", new_store="", failed=()):
+def build_message(previous, modules, old_store="", new_store="", failed=(), people=()):
     current = {module_key(m): m for m in modules}
     added, updated, removed, stars, icons, edited = [], [], [], [], [], []
     for repo, m in current.items():
@@ -754,6 +811,7 @@ def build_message(previous, modules, old_store="", new_store="", failed=()):
         (plural(len(icons), "Icon") + " Changed", "Icons", icons),
         (plural(len(edited), "Module") + " Edited", "Edited", edited),
         ("Store Renamed", "Store", store),
+        (plural(len(people), "Contributor") + " Updated", "Contributors", list(people)),
         (plural(len(fails), "Build") + " Failed", "Failed", fails),
     ]
     groups = [g for g in groups if g[2]]
@@ -857,11 +915,12 @@ def main():
 
     modules.sort(key=lambda m: m["name"].lower())
     write_modules(modules)
+    people = write_contributors()
     report_usage(start)
     message_file = os.environ.get("COMMIT_MSG_FILE")
     if message_file:
         with open(message_file, "w", encoding="utf-8") as f:
-            f.write(build_message(previous, modules, old_store, STORE_NAME, failed) + "\n")
+            f.write(build_message(previous, modules, old_store, STORE_NAME, failed, people) + "\n")
 
 
 if __name__ == "__main__":
