@@ -1376,7 +1376,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 156,
+      "stars": 157,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13440,
+      "stars": 13441,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
