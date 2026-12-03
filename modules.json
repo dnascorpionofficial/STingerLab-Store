@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4401,
+      "stars": 4402,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -666,7 +666,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2690,
+      "stars": 2691,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1098,7 +1098,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 485,
+      "stars": 486,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
