@@ -540,7 +540,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 650,
+      "stars": 651,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -598,7 +598,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2685,
+      "stars": 2686,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1406,7 +1406,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13427,
+      "stars": 13428,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
