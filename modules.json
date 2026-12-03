@@ -324,7 +324,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 304,
+      "stars": 305,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -432,7 +432,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1904,
+      "stars": 1905,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 804,
+      "stars": 805,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1030,7 +1030,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 481,
+      "stars": 482,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
