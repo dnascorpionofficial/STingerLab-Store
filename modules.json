@@ -813,21 +813,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.4.6 (276-b71c83e-release)",
+          "version": "1.4.6 (277-ed8afd5-release)",
           "prerelease": false,
-          "versionCode": 276,
-          "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-276-b71c83e/OhMyKeymint-1.4.6-276-b71c83e-release.zip",
-          "changelog": "修复已知问题",
-          "changelogUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/tag/v1.4.6-276-b71c83e",
-          "size": 8030605,
-          "sha256": "f3ce29c0d793101d8ac66591d8e1eca27966cdcd15ce3e47f9101fbc16f8c165",
-          "timestamp": 1796305698000,
+          "versionCode": 277,
+          "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-277-ed8afd5/OhMyKeymint-1.4.6-277-ed8afd5-release.zip",
+          "changelog": "修复 SOTER 在重启后首次扫描时未接管本地身份的问题。\n\n- 开机后主动拉起 SOTER host（deviceidle 白名单 + start-service，必要时经 su 域），客户端首次调用前 payload 已注入。\n- 未注入完成前使用更短的轮询间隔，注入完成后恢复常态，避免常驻开销。\n- Binder 线程首个无 scope 事务中的 hasAsk/hasAuth 查询按请求携带的调用方 uid 本地应答，其余事务仍走原厂 HAL。",
+          "changelogUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/tag/v1.4.6-277-ed8afd5",
+          "size": 8033450,
+          "sha256": "cf89fca876fc8ee7258afc3476e638c63f14041ed6d58c77623bedb1c074ddd3",
+          "timestamp": 1796310128000,
           "assets": [
             {
-              "name": "OhMyKeymint-1.4.6-276-b71c83e-release.zip",
-              "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-276-b71c83e/OhMyKeymint-1.4.6-276-b71c83e-release.zip",
-              "size": 8030605,
-              "sha256": "f3ce29c0d793101d8ac66591d8e1eca27966cdcd15ce3e47f9101fbc16f8c165"
+              "name": "OhMyKeymint-1.4.6-277-ed8afd5-release.zip",
+              "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-277-ed8afd5/OhMyKeymint-1.4.6-277-ed8afd5-release.zip",
+              "size": 8033450,
+              "sha256": "cf89fca876fc8ee7258afc3476e638c63f14041ed6d58c77623bedb1c074ddd3"
             }
           ]
         }
@@ -1274,7 +1274,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6530,
+      "stars": 6531,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
