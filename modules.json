@@ -916,7 +916,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4278,
+      "stars": 4279,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -984,7 +984,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 510,
+      "stars": 511,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1376,7 +1376,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 155,
+      "stars": 156,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13438,
+      "stars": 13439,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
