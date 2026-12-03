@@ -288,7 +288,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 518,
+      "stars": 519,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -323,7 +323,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 518,
+      "stars": 519,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -808,26 +808,26 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 974,
+      "stars": 975,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
         {
-          "version": "1.4.6 (275-e5e06b5-release)",
+          "version": "1.4.6 (276-b71c83e-release)",
           "prerelease": false,
-          "versionCode": 275,
-          "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-275-e5e06b5/OhMyKeymint-1.4.6-275-e5e06b5-release.zip",
-          "changelog": "修复 ColorOS 17 系统导致的一些问题，并新增 SOTER 调用次数显示。\n\n- 密钥证明：AAID 改由 injector 在 keystore2 进程内解析后随请求传给 KeyMint，修复 ColorOS 17 / Android 17 上生成带 attestation challenge 的密钥报 SYSTEM_ERROR 的问题；获取失败时改为返回可重试的 GET_ATTESTATION_APPLICATION_ID_FAILED。\n- 诊断：Binder 服务查找失败不再被折叠成 NameNotFound，日志保留真实原因。\n- 隐藏 StrongBox：「重启设备」由软重启改为整机重启，Magisk 环境下也能正常执行。\n- 应用页：每个应用行显示 SOTER 调用次数（HAL / 服务两条路径，按调用方 UID 累计，跨 keymint 重启保留）。\n- 应用页：「自动添加新应用包名」从更多菜单移到列表顶部，改为常驻开关。\n- 其它：修正 KEY_ID 改为有符号 64 位后遗留的过期单测，并按新版 clippy 调整上游遗留写法。\n\n安装：Magisk / KernelSU / APatch 直接刷入本 zip，重启生效。arm64-v8a。",
-          "changelogUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/tag/v1.4.6-275-e5e06b5",
-          "size": 8029154,
-          "sha256": "1b32fed7208a7dda89687e6f5e4ee2c6d521b18b4718c4dc52b804c70516daa3",
-          "timestamp": 1796283191000,
+          "versionCode": 276,
+          "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-276-b71c83e/OhMyKeymint-1.4.6-276-b71c83e-release.zip",
+          "changelog": "修复已知问题",
+          "changelogUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/tag/v1.4.6-276-b71c83e",
+          "size": 8030605,
+          "sha256": "f3ce29c0d793101d8ac66591d8e1eca27966cdcd15ce3e47f9101fbc16f8c165",
+          "timestamp": 1796305698000,
           "assets": [
             {
-              "name": "OhMyKeymint-1.4.6-275-e5e06b5-release.zip",
-              "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-275-e5e06b5/OhMyKeymint-1.4.6-275-e5e06b5-release.zip",
-              "size": 8029154,
-              "sha256": "1b32fed7208a7dda89687e6f5e4ee2c6d521b18b4718c4dc52b804c70516daa3"
+              "name": "OhMyKeymint-1.4.6-276-b71c83e-release.zip",
+              "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-276-b71c83e/OhMyKeymint-1.4.6-276-b71c83e-release.zip",
+              "size": 8030605,
+              "sha256": "f3ce29c0d793101d8ac66591d8e1eca27966cdcd15ce3e47f9101fbc16f8c165"
             }
           ]
         }
@@ -1406,7 +1406,7 @@
       "name": "VDBackup",
       "author": "VD171",
       "description": "Full app and data backup & restore.",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/VD171__VD-Backup.png",
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
@@ -1415,51 +1415,51 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.21",
+          "version": "v1.22",
           "prerelease": false,
-          "versionCode": 102100,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-arm64-v8a-full.zip",
-          "changelog": "Fixes:\n\n- The scheduled-job form no longer resets the Destination field to \"local\" after you save a job: the destination you picked stays selected. The job was always stored with the destination you chose, and the saved job in the list showed it; only the form's display was reverting. ([#50](https://github.com/VD171/VD-Backup/issues/50))\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.21",
-          "size": 61013195,
-          "sha256": "93c302625e91aebbe02573b4690cfe4855b6ffa47ed8d80e13e3037dc24de5c7",
-          "timestamp": 1796148584000,
+          "versionCode": 102200,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-arm64-v8a-full.zip",
+          "changelog": "New:\n\n- Restore an app as a system app. The restore dialog can now mount a backed-up APK under `/system` instead of installing it, so the app becomes a real system app at the next reboot and its data is applied then. The Backups tab also gains a **Mounted system apps** list that shows every app mounted as a system app, lets you unmount one, and checks whether each is actually hidden in HMA-OSS; mounting an app also suggests hiding it with HMA-OSS and its mount path with SUSFS.\n\nImproved:\n\n- The folder, file and destination pickers are now a real file browser: navigate your storage and pick a file or a folder (whichever the field expects), or create a new folder in place, instead of typing a path.\n\n- When an app is already mounted as a system app, mounting it again now asks for confirmation before it replaces the existing mount, instead of overwriting it silently.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.22",
+          "size": 61087862,
+          "sha256": "ae0fefdb46850669e7b54248e8b802343ce10e493ac8cd4c50739f1aa8668590",
+          "timestamp": 1796306317000,
           "assets": [
             {
-              "name": "VD-Backup-v1.21-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-arm64-v8a-full.zip",
-              "size": 61013195,
-              "sha256": "93c302625e91aebbe02573b4690cfe4855b6ffa47ed8d80e13e3037dc24de5c7"
+              "name": "VD-Backup-v1.22-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-arm64-v8a-full.zip",
+              "size": 61087862,
+              "sha256": "ae0fefdb46850669e7b54248e8b802343ce10e493ac8cd4c50739f1aa8668590"
             },
             {
-              "name": "VD-Backup-v1.21-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-armeabi-v7a-full.zip",
-              "size": 61779534,
-              "sha256": "de5b21f1f8bd855d8749dd508e5412f0dfe9c1f5ca339e4f07d74172341e8289"
+              "name": "VD-Backup-v1.22-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-armeabi-v7a-full.zip",
+              "size": 61855834,
+              "sha256": "0fc9a3f0cdc8b92cad67cb9e1eeb9980369f8a633848f84ce7bc991695bf813d"
             },
             {
-              "name": "VD-Backup-v1.21-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-universal-full.zip",
-              "size": 267131996,
-              "sha256": "d6e2c98be0670c3477314453879a6d3130df535aafa04ae6283f3902149a5208"
+              "name": "VD-Backup-v1.22-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-universal-full.zip",
+              "size": 267246092,
+              "sha256": "03d401b042e5ba55d1c1cd1ecd583fe5182176c86fe2a1afbeed36d2e2074074"
             },
             {
-              "name": "VD-Backup-v1.21-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-universal-lite.zip",
-              "size": 65468631,
-              "sha256": "5ef14c7b5f1926b12fab328d78dc34e932f0f4cdb12a125daea6db25985fc65b"
+              "name": "VD-Backup-v1.22-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-universal-lite.zip",
+              "size": 65582704,
+              "sha256": "538b166b89685bc9a406e16c1b169648ec4259c8e0c3ba698e60183aee40be42"
             },
             {
-              "name": "VD-Backup-v1.21-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-x86-full.zip",
-              "size": 74856194,
-              "sha256": "2a115c06dbc10a53e70bf4d4cde721788785a772ebd59be69d53ccb533ec4ec8"
+              "name": "VD-Backup-v1.22-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-x86-full.zip",
+              "size": 74933122,
+              "sha256": "18817fb37e1706e06bb376d0b7c52d843f272e615755505bba19208e5608551a"
             },
             {
-              "name": "VD-Backup-v1.21-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.21/VD-Backup-v1.21-x86_64-full.zip",
-              "size": 72792123,
-              "sha256": "7b82a0f5396bd26ef0274a26aa683ffae3d59a17e0962c12447c0c4a8e69ad05"
+              "name": "VD-Backup-v1.22-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-x86_64-full.zip",
+              "size": 72866368,
+              "sha256": "dfb8b8a371f24b62f0d53d79d0ac658857fe54550ac79d86012b91ed6d8c750c"
             }
           ]
         }
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13435,
+      "stars": 13438,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
