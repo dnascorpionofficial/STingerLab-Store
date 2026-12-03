@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 460,
+      "stars": 462,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4408,
+      "stars": 4409,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4201,
+      "stars": 4202,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
