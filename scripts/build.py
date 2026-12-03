@@ -15,7 +15,7 @@ sys.stdout.reconfigure(line_buffering=True)
 
 API = "https://api.github.com"
 RAW = "https://raw.githubusercontent.com"
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
+TOKEN = os.environ.get("API_TOKEN", "")
 STORE_NAME = os.environ.get("STORE_NAME", "STingerLab Store")
 STORE_REPO = os.environ.get("GITHUB_REPOSITORY", "dnascorpionofficial/STingerLab-Store")
 

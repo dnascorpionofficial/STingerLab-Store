@@ -28,7 +28,7 @@ jobs:
 
       - name: Build modules.json
         env:
-          GITHUB_TOKEN: ${{ secrets.API_TOKEN || secrets.GITHUB_TOKEN }}
+          API_TOKEN: ${{ secrets.API_TOKEN || secrets.GITHUB_TOKEN }}
           TOKEN_SOURCE: ${{ secrets.API_TOKEN != '' && 'secret' || 'default' }}
           COMMIT_MSG_FILE: ${{ runner.temp }}/commit_msg.txt
           ADD: ${{ inputs.add }}
