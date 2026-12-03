@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4400,
+      "stars": 4401,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -808,7 +808,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 973,
+      "stars": 974,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -1470,7 +1470,7 @@
       "name": "VDInstaller",
       "author": "VD171",
       "description": "Frictionless root sideload installer: single, batch and split APKs (xapk/apkm/apks), Play Protect verifier toggle, Play install-source spoof. KernelSU/APatch/Magisk WebUI.",
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/VD171__VD-Installer.png",
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
@@ -1479,21 +1479,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.05.1",
+          "version": "v1.06",
           "prerelease": false,
-          "versionCode": 100501,
-          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05.1/VD-Installer-v1.05.1-universal.zip",
-          "changelog": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.05...v1.05.1\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.05.1",
-          "size": 4062645,
-          "sha256": "4dc10d745e43980c253fd2388ed6317f3feaadcb3b154ce3c2cb4c061e5a2022",
-          "timestamp": 1796147387000,
+          "versionCode": 100600,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.06/VD-Installer-v1.06-universal.zip",
+          "changelog": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.05.1...v1.06\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.06",
+          "size": 4095082,
+          "sha256": "06079f4a4f16712ca3ae25d53ad7231f8639b52ed320be9c273847aa5e02e6ce",
+          "timestamp": 1796297270000,
           "assets": [
             {
-              "name": "VD-Installer-v1.05.1-universal.zip",
-              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.05.1/VD-Installer-v1.05.1-universal.zip",
-              "size": 4062645,
-              "sha256": "4dc10d745e43980c253fd2388ed6317f3feaadcb3b154ce3c2cb4c061e5a2022"
+              "name": "VD-Installer-v1.06-universal.zip",
+              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.06/VD-Installer-v1.06-universal.zip",
+              "size": 4095082,
+              "sha256": "06079f4a4f16712ca3ae25d53ad7231f8639b52ed320be9c273847aa5e02e6ce"
             }
           ]
         }
