@@ -813,21 +813,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.4.6 (277-ed8afd5-release)",
+          "version": "1.4.6 (278-dbf2f6a-release)",
           "prerelease": false,
-          "versionCode": 277,
-          "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-277-ed8afd5/OhMyKeymint-1.4.6-277-ed8afd5-release.zip",
-          "changelog": "修复 SOTER 在重启后首次扫描时未接管本地身份的问题。\n\n- 开机后主动拉起 SOTER host（deviceidle 白名单 + start-service，必要时经 su 域），客户端首次调用前 payload 已注入。\n- 未注入完成前使用更短的轮询间隔，注入完成后恢复常态，避免常驻开销。\n- Binder 线程首个无 scope 事务中的 hasAsk/hasAuth 查询按请求携带的调用方 uid 本地应答，其余事务仍走原厂 HAL。",
-          "changelogUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/tag/v1.4.6-277-ed8afd5",
-          "size": 8033450,
-          "sha256": "cf89fca876fc8ee7258afc3476e638c63f14041ed6d58c77623bedb1c074ddd3",
-          "timestamp": 1796310128000,
+          "versionCode": 278,
+          "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-278-dbf2f6a/OhMyKeymint-1.4.6-278-dbf2f6a-release.zip",
+          "changelog": "修复部分香港APP添加后无法打开，出现闪退的问题",
+          "changelogUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/tag/v1.4.6-278-dbf2f6a",
+          "size": 8033968,
+          "sha256": "a5a39e18ed3a533b355455d72d2b076ad3f8a47fc2aaedc7cfb4bb9426e7133d",
+          "timestamp": 1796368182000,
           "assets": [
             {
-              "name": "OhMyKeymint-1.4.6-277-ed8afd5-release.zip",
-              "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-277-ed8afd5/OhMyKeymint-1.4.6-277-ed8afd5-release.zip",
-              "size": 8033450,
-              "sha256": "cf89fca876fc8ee7258afc3476e638c63f14041ed6d58c77623bedb1c074ddd3"
+              "name": "OhMyKeymint-1.4.6-278-dbf2f6a-release.zip",
+              "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-278-dbf2f6a/OhMyKeymint-1.4.6-278-dbf2f6a-release.zip",
+              "size": 8033968,
+              "sha256": "a5a39e18ed3a533b355455d72d2b076ad3f8a47fc2aaedc7cfb4bb9426e7133d"
             }
           ]
         }
@@ -1132,7 +1132,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2830,
+      "stars": 2831,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1410,7 +1410,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 109,
+      "stars": 110,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13450,
+      "stars": 13451,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
