@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4420,
+      "stars": 4421,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1474,7 +1474,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 32,
+      "stars": 33,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
@@ -1548,7 +1548,7 @@
       "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 129,
+      "stars": 128,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
