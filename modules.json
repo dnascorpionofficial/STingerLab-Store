@@ -112,7 +112,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1586,
+      "stars": 1587,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -1166,7 +1166,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2870,
+      "stars": 2871,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
