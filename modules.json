@@ -813,21 +813,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.4.6 (278-dbf2f6a-release)",
+          "version": "1.4.6 (279-928b8b6-release)",
           "prerelease": false,
-          "versionCode": 278,
-          "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-278-dbf2f6a/OhMyKeymint-1.4.6-278-dbf2f6a-release.zip",
-          "changelog": "修复部分香港APP添加后无法打开，出现闪退的问题",
-          "changelogUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/tag/v1.4.6-278-dbf2f6a",
-          "size": 8033968,
-          "sha256": "a5a39e18ed3a533b355455d72d2b076ad3f8a47fc2aaedc7cfb4bb9426e7133d",
-          "timestamp": 1796368182000,
+          "versionCode": 279,
+          "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-279-928b8b6/OhMyKeymint-1.4.6-279-928b8b6-release.zip",
+          "changelog": "修复部分香港APP添加后无法打开，出现闪退的问题。\n\n- 接管前用系统 KeyMint 建立的密钥仍然可用：按别名定位的请求在 OMK 没有对应密钥时保留 Keystore2 的应答，不再以 `KEY_NOT_FOUND` 覆盖；接管后新建的密钥仍由 OMK 提供。\n- 补充说明：App 自己提供的认证密钥（attestation key）若是在接管前由系统侧创建，OMK 无法为其签名，需要重建该密钥（清除该 App 的密钥材料或重装）后即可正常认证。",
+          "changelogUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/tag/v1.4.6-279-928b8b6",
+          "size": 8033969,
+          "sha256": "47a8d28afd50783c7abc2aba1aa922ff57e2fb5b050b474a29357d3b951d6561",
+          "timestamp": 1796370180000,
           "assets": [
             {
-              "name": "OhMyKeymint-1.4.6-278-dbf2f6a-release.zip",
-              "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-278-dbf2f6a/OhMyKeymint-1.4.6-278-dbf2f6a-release.zip",
-              "size": 8033968,
-              "sha256": "a5a39e18ed3a533b355455d72d2b076ad3f8a47fc2aaedc7cfb4bb9426e7133d"
+              "name": "OhMyKeymint-1.4.6-279-928b8b6-release.zip",
+              "zipUrl": "https://github.com/ITxiao6666/OhMyKeymint/releases/download/v1.4.6-279-928b8b6/OhMyKeymint-1.4.6-279-928b8b6-release.zip",
+              "size": 8033969,
+              "sha256": "47a8d28afd50783c7abc2aba1aa922ff57e2fb5b050b474a29357d3b951d6561"
             }
           ]
         }
@@ -1274,7 +1274,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6534,
+      "stars": 6535,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
