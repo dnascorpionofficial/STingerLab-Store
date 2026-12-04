@@ -392,7 +392,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 308,
+      "stars": 309,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4410,
+      "stars": 4411,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -500,7 +500,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1910,
+      "stars": 1911,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 542,
+      "stars": 543,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "webui": true,
       "versions": [
@@ -808,7 +808,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 983,
+      "stars": 984,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
