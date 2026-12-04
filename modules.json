@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 465,
+      "stars": 464,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -426,7 +426,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4422,
+      "stars": 4424,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -574,7 +574,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 654,
+      "stars": 655,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -781,7 +781,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 484,
+      "stars": 483,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -923,7 +923,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4284,
+      "stars": 4285,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1173,7 +1173,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2872,
+      "stars": 2873,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1515,7 +1515,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13458,
+      "stars": 13457,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
