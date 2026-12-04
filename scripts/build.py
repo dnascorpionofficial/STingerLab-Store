@@ -695,12 +695,6 @@ def write_modules(modules):
         f.write("\n")
 
 
-def fetch_avatar(url):
-    with request(url + ("&" if "?" in url else "?") + "s=128") as r:
-        ext = AVATAR_EXTS.get(r.headers.get_content_type())
-        return (ext, r.read()) if ext else None
-
-
 def write_contributors():
     path = f"{CONTRIB_DIR}/contribution.json"
     try:
@@ -720,22 +714,22 @@ def write_contributors():
         key = "profile__" + login
         name = have.get(key, "")
         try:
-            icon = fetch_avatar(c["avatar_url"])
+            with request(c["avatar_url"] + "&s=128") as r:
+                ext = AVATAR_EXTS.get(r.headers.get_content_type())
+                data = r.read()
         except Exception:
-            icon = None
-        if icon:
-            name = key + icon[0]
+            ext = None
+        if ext:
+            name = key + ext
             with open(os.path.join(CONTRIB_ICONS, name), "wb") as f:
-                f.write(icon[1])
+                f.write(data)
         else:
             missed.append(login)
         keep.add(name)
         url = f"{RAW}/{STORE_REPO}/HEAD/{CONTRIB_ICONS}/{name}" if name else ""
         entries.append({"login": login, "contributions": count, "icon": url})
-        if login not in old:
-            changes.append(f"{login}: {count}")
-        elif old[login] != count:
-            changes.append(f"{login}: {old[login]} \u2192 {count}")
+        if old.get(login) != count:
+            changes.append(f"{login}: {old[login]} \u2192 {count}" if login in old else f"{login}: {count}")
     current = {c["login"] for c in people}
     changes += [f"{login}: removed" for login in old if login not in current]
     for stale in set(have.values()) - keep:
