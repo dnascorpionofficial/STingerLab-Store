@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 462,
+      "stars": 463,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -426,7 +426,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7751,
+      "stars": 7752,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -706,7 +706,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 788,
+      "stars": 789,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 481,
+      "stars": 482,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4279,
+      "stars": 4278,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13441,
+      "stars": 13442,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
