@@ -392,7 +392,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 310,
+      "stars": 311,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4413,
+      "stars": 4415,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -808,7 +808,7 @@
       "homepage": "https://github.com/ITxiao6666/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 986,
+      "stars": 987,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -882,7 +882,7 @@
       "homepage": "https://github.com/OnyxZygisk/OnyxZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 173,
+      "stars": 174,
       "repo": "OnyxZygisk/OnyxZygisk",
       "webui": true,
       "versions": [
@@ -1206,7 +1206,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 378,
+      "stars": 379,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "webui": true,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13450,
+      "stars": 13451,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
