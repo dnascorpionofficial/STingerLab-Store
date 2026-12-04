@@ -172,6 +172,40 @@
       ]
     },
     {
+      "id": "oh_my_keymint",
+      "name": "CustomMyKeymint",
+      "author": "James Clef,ITxiao6666",
+      "description": "Custom keystore implementation for Android Keystore Spoofer",
+      "icon": "",
+      "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
+      "license": "",
+      "category": "Integrity",
+      "stars": 994,
+      "repo": "ITxiao6666/OhMyKeymint",
+      "webui": true,
+      "versions": [
+        {
+          "version": "1.4.6 (286-f7abd55-release)",
+          "prerelease": false,
+          "versionCode": 286,
+          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-286-f7abd55/CustomMyKeymint-1.4.6-286-f7abd55-release.zip",
+          "changelog": "新增认证密钥自助修复，首页证书状态支持过期检测。",
+          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-286-f7abd55",
+          "size": 8040689,
+          "sha256": "109b0caf3d5e9d237800f96cfc6f56b28ec99e6188ecae1a6e956b3e4d48afbd",
+          "timestamp": 1796409285000,
+          "assets": [
+            {
+              "name": "CustomMyKeymint-1.4.6-286-f7abd55-release.zip",
+              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-286-f7abd55/CustomMyKeymint-1.4.6-286-f7abd55-release.zip",
+              "size": 8040689,
+              "sha256": "109b0caf3d5e9d237800f96cfc6f56b28ec99e6188ecae1a6e956b3e4d48afbd"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "deadhand",
       "name": "deadhand (panic wipe)",
       "author": "VD171 (fork of nedorazrab0/abootloop)",
@@ -426,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4426,
+      "stars": 4428,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -801,40 +835,6 @@
               "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.6-fix/NyaZygisk-v2.6-408-release.zip",
               "size": 1776109,
               "sha256": "1953070ec0a3788bc0b0671486c2f0e516bde245792f8ba503cbe50fee717c89"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "oh_my_keymint",
-      "name": "Oh My Keymint",
-      "author": "James Clef,ITxiao6666",
-      "description": "Custom keystore implementation for Android Keystore Spoofer",
-      "icon": "",
-      "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
-      "license": "",
-      "category": "Integrity",
-      "stars": 994,
-      "repo": "ITxiao6666/OhMyKeymint",
-      "webui": true,
-      "versions": [
-        {
-          "version": "1.4.6 (280-d90920b-release)",
-          "prerelease": false,
-          "versionCode": 280,
-          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-280-d90920b/OhMyKeymint-1.4.6-280-d90920b-release.zip",
-          "changelog": "重排「签发 RKP Keybox」界面，并新增删除已签发结果。\n\n- 面板按「接口 / 签名请求 / 已签发证书」分区，卡片留白加大、内容区可滚动，窄屏不再被裁切。\n- 每条已签发结果新增「删除」按钮，二次确认后只清理本机 `data/rkp-artifacts` 下的暂存结果，当前 Keybox 不受影响。",
-          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-280-d90920b",
-          "size": 8036035,
-          "sha256": "72c714e1606f58ae16a39f641cb5765356764596bbe4a570a14d2e7b5206bfa0",
-          "timestamp": 1796375447000,
-          "assets": [
-            {
-              "name": "OhMyKeymint-1.4.6-280-d90920b-release.zip",
-              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-280-d90920b/OhMyKeymint-1.4.6-280-d90920b-release.zip",
-              "size": 8036035,
-              "sha256": "72c714e1606f58ae16a39f641cb5765356764596bbe4a570a14d2e7b5206bfa0"
             }
           ]
         }
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6537,
+      "stars": 6538,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
