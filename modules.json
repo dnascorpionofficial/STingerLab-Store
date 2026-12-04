@@ -214,7 +214,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 944,
+      "stars": 945,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4418,
+      "stars": 4419,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1308,7 +1308,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1603,
+      "stars": 1604,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13454,
+      "stars": 13455,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
