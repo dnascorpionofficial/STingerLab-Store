@@ -1595,21 +1595,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v2.22.3.33 (511-d386f5e-release)",
+          "version": "v2.22.4 (513-f426ade-release)",
           "prerelease": false,
-          "versionCode": 511,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.3.33/ZNNext-v2.22.3.33-511-d386f5e-release.zip",
-          "changelog": "## What's Changed\n* refactor: isolate hook backends into standalone plugins and harden runtime by @Anatdx in https://github.com/VeryBaaad/ZNNext/pull/249\n* chore(deps): bump loader/src/external/frida-gum/src from `45e176d` to `ae59e46` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/255\n* chore(deps): bump loader/src/external/libarchive from `dd64c2f` to `0e45d68` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/253\n* chore(deps): bump loader/src/external/yukiplt/src from `a811e6c` to `192e931` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/252\n* chore(deps): bump @m3e/web from 2.13.7 to 2.13.8 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/251\n* chore(deps): bump clap from 4.6.9 to 4.6.10 in /daemon in the crates group by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/242\n* chore(deps): bump konsta from 5.5.0 to 5.6.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/246\n* chore(deps-dev): bump vite from 8.3.8 to 8.4.0 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/241\n* chore(deps): bump loader/src/external/xz-embedded/src from `33fde91` to `52f2742` by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/221\n* chore(deps-dev): bump @types/node from 26.6.6 to 26.6.11 in /webui by @dependabot[bot] in https://github.com/VeryBaaad/ZNNext/pull/240\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.2.2...v2.22.3.33",
-          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.22.3.33",
-          "size": 13232138,
-          "sha256": "29b502f27cae537a2e75698931bbb5f816be7119cd85208c714e5f09c454fc1f",
-          "timestamp": 1796393613000,
+          "versionCode": 513,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
+          "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.3.33...v2.22.4",
+          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.22.4",
+          "size": 13296599,
+          "sha256": "9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446",
+          "timestamp": 1796405601000,
           "assets": [
             {
-              "name": "ZNNext-v2.22.3.33-511-d386f5e-release.zip",
-              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.3.33/ZNNext-v2.22.3.33-511-d386f5e-release.zip",
-              "size": 13232138,
-              "sha256": "29b502f27cae537a2e75698931bbb5f816be7119cd85208c714e5f09c454fc1f"
+              "name": "ZNNext-v2.22.4-513-f426ade-release.zip",
+              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
+              "size": 13296599,
+              "sha256": "9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446"
             }
           ]
         }
