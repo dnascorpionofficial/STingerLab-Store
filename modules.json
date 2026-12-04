@@ -1058,7 +1058,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4203,
+      "stars": 4204,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1508,7 +1508,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13449,
+      "stars": 13450,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
