@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4446,
+      "stars": 4447,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -809,7 +809,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2696,
+      "stars": 2697,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/OnyxZygisk/OnyxZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 174,
+      "stars": 175,
       "repo": "OnyxZygisk/OnyxZygisk",
       "webui": true,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13464,
+      "stars": 13465,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
