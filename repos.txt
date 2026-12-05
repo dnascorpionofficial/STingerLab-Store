@@ -1,95 +1,97 @@
-1. chenxiaolong/BCR
+1. Infiniti151/acc-with-webui
 
-2. Pixel-Props/BetterKnownInstalled
+2. Shuos118/ADB-Disabler
 
-3. bindhosts/bindhosts | Adblocker
+3. chenxiaolong/BCR
 
-4. rrr333nnn333/BRENE | SuSFS
+4. Pixel-Props/BetterKnownInstalled
 
-5. AlirezaParsi/COPG | Spoofs
+5. bindhosts/bindhosts | Adblocker
 
-6. VD171/COPG-VD | Spoofs
+6. rrr333nnn333/BRENE | SuSFS
 
-7. VD171/deadhand | Security
+7. AlirezaParsi/COPG | Spoofs
 
-8. Seyud/device_faker | Spoofs
+8. VD171/COPG-VD | Spoofs
 
-9. flipphoneguy/DirtySepolicy_Bypass | RootHide
+9. VD171/deadhand | Security
 
-10. eltavine/Duck-ToolBox | Integrity
+10. Seyud/device_faker | Spoofs
 
-11. Rem01Gaming/encore | Gaming
+11. flipphoneguy/DirtySepolicy_Bypass | RootHide
 
-12. aerath-stuff/fgetpriority
+12. eltavine/Duck-ToolBox | Integrity
 
-13. frknkrc44/HMA-OSS | RootHide
+13. Rem01Gaming/encore | Gaming
 
-14. KernelSU-Next/KPatch-Next-Module
+14. aerath-stuff/fgetpriority
 
-15. silvzr/LSP-IrenaX | LSPosed
+15. frknkrc44/HMA-OSS | RootHide
 
-16. Hybrid-Mount/meta-hybrid_mount | MetaModule
+16. KernelSU-Next/KPatch-Next-Module
 
-17. Tools-cx-app/meta-magic_mount-rs | MetaModule
+17. silvzr/LSP-IrenaX | LSPosed
 
-18. JingMatrix/NeoZygisk | Zygisk
+18. vincentng295/Magic_V2Ray
 
-19. maxsteeel/nomount | MetaModule
+19. Hybrid-Mount/meta-hybrid_mount | MetaModule
 
-20. LyraVoid/NoShot
+20. Tools-cx-app/meta-magic_mount-rs | MetaModule
 
-21. HSSkyBoy/NyaZygisk | Zygisk
+21. JingMatrix/NeoZygisk | Zygisk
 
-22. ITxiao6666/OhMyKeymint | Integrity
+22. maxsteeel/nomount | MetaModule
 
-23. qwq233/OhMyKeymint | Integrity
+23. LyraVoid/NoShot
 
-24. OnyxZygisk/OnyxZygisk | Zygisk
+24. HSSkyBoy/NyaZygisk | Zygisk
 
-25. KOWX712/PlayIntegrityFix | Integrity
+25. ITxiao6666/OhMyKeymint | Integrity
 
-26. osm0sis/PlayIntegrityFork | Integrity
+26. qwq233/OhMyKeymint | Integrity
 
-27. ZG089/Re-Malwack | Adblocker
+27. OnyxZygisk/OnyxZygisk | Zygisk
 
-28. ThePedroo/ReLSPosed | LSPosed
+28. KOWX712/PlayIntegrityFix | Integrity
 
-29. j-hc/revanced-magisk-module
+29. osm0sis/PlayIntegrityFork | Integrity
 
-30. PerformanC/ReZygisk | Zygisk
+30. ZG089/Re-Malwack | Adblocker
 
-31. inforcqb/susfs4ksu-for-lkm | SuSFS
+31. ThePedroo/ReLSPosed | LSPosed
 
-32. sidex15/susfs4ksu-module | SuSFS
+32. j-hc/revanced-magisk-module
 
-33. JingMatrix/TEESimulator | Integrity
+33. PerformanC/ReZygisk | Zygisk
 
-34. PerformanC/Treat-Wheel-Zygisk | RootHide
+34. inforcqb/susfs4ksu-for-lkm | SuSFS
 
-35. KOWX712/Tricky-Addon-Update-Target-List
+35. sidex15/susfs4ksu-module | SuSFS
 
-36. 5ec1cff/TrickyStore | Integrity
+36. JingMatrix/TEESimulator | Integrity
 
-37. beakthoven/TrickyStoreOSS | Integrity
+37. PerformanC/Treat-Wheel-Zygisk | RootHide
 
-38. VD171/VD-Backup | Backup
+38. KOWX712/Tricky-Addon-Update-Target-List
 
-39. VD171/VD-dropbear | SSH
+39. 5ec1cff/TrickyStore | Integrity
 
-40. VD171/VD-Google | Google
+40. beakthoven/TrickyStoreOSS | Integrity
 
-41. VD171/VD-Installer | Installer
+41. VD171/VD-Backup | Backup
 
-42. JingMatrix/Vector | LSPosed
+42. VD171/VD-dropbear | SSH
 
-43. VeryBaaad/ZNNext
+43. VD171/VD-Google | Google
 
-44. j-hc/zygisk-detach
+44. VD171/VD-Installer | Installer
 
-45. LSPosed/ZygiskNext | Zygisk
+45. JingMatrix/Vector | LSPosed
 
-https://github.com/Shuos118/ADB-Disabler
-https://github.com/Infiniti151/acc-with-webui
-https://github.com/vincentng295/Magic_V2Ray
-https://github.com/Rouyashiki/YukiZygisk
+46. Rouyashiki/YukiZygisk
 
+47. VeryBaaad/ZNNext
+
+48. j-hc/zygisk-detach
+
+49. LSPosed/ZygiskNext | Zygisk

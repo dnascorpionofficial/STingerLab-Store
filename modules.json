@@ -36,6 +36,74 @@
       ]
     },
     {
+      "id": "adbdisabler",
+      "name": "ADB Disabler",
+      "author": "Shuoh118",
+      "description": "Blocks adb,dev options,OEM unlock at boot",
+      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/Shuos118__ADB-Disabler.png",
+      "homepage": "https://github.com/Shuos118/ADB-Disabler",
+      "license": "GPL-3.0",
+      "category": "",
+      "stars": 3,
+      "repo": "Shuos118/ADB-Disabler",
+      "webui": true,
+      "versions": [
+        {
+          "version": "1.1.2",
+          "prerelease": false,
+          "versionCode": 10102,
+          "zipUrl": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.2/ADB-Disabler-1.1.2.zip",
+          "changelog": "### ADB Disabler\n## 本次更新日志\n\n- 更新module.yaml\n\n开机后关闭 adb 开发者选项和 OEM 解锁\n\n## 安装\n\n下载 `ADB-Disabler-1.1.2.zip`，在管理器里刷入，重启。\n\n- Magisk 20.4+\n- KernelSU 0.9.0+\n- APatch 10.7+\n\n## 关闭项\n\n| 项目 | 时机 |\n|---|---|\n| adb 开关 | 开机完成后 |\n| adbd 进程 | 开机完成后 |\n| 开发者选项 | 开机完成后 |\n| ro.debuggable | post-fs-data |\n| ro.adb.secure | post-fs-data |\n| OEM 解锁 | post-fs-data |\n| USB 组合 | post-fs-data |",
+          "changelogUrl": "https://github.com/Shuos118/ADB-Disabler/releases/tag/1.1.2",
+          "size": 187302,
+          "sha256": "afdf1866a8385251a2e1db981f4b69d1ae6bb8532ae8797a184d000473524c86",
+          "timestamp": 1796445434000,
+          "assets": [
+            {
+              "name": "ADB-Disabler-1.1.2.zip",
+              "zipUrl": "https://github.com/Shuos118/ADB-Disabler/releases/download/1.1.2/ADB-Disabler-1.1.2.zip",
+              "size": 187302,
+              "sha256": "afdf1866a8385251a2e1db981f4b69d1ae6bb8532ae8797a184d000473524c86"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acc",
+      "name": "Advanced Charging Controller (ACC) with WebUI",
+      "author": "VR25, Infiniti151",
+      "description": "Extend your battery's service life by controlling charging current, temperature, and voltage.",
+      "icon": "",
+      "homepage": "https://github.com/Infiniti151/acc-with-webui",
+      "license": "GPL-3.0",
+      "category": "",
+      "stars": 16,
+      "repo": "Infiniti151/acc-with-webui",
+      "webui": false,
+      "versions": [
+        {
+          "version": "v1.7.0 (ACC: dev-2025-06-06)",
+          "prerelease": false,
+          "versionCode": 10700,
+          "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.7.0/acc-with-webui_v1.7.0_10700.zip",
+          "changelog": "### v1.7.0 (10700) - 2026-12-03\n`ACC: dev-2025-06-06`\n\nWebUI 🎛️ ->\n- Added `Temperature Thresholds` section to control charging as per battery temps.\n- Added `Backup & Restore` section to export and import custom configs.\n- Added indicators for 🟢 `resume_temp`, 🟡 `max_temp` (pause), and 🔴 `shutdown_temp` in module description.\n- Added a PID badge in `Daemon` to show the PID of the `accd` process.\n- Added a `Process Info Modal` that shows details of the `accd` process. It opens on clicking the PID badge.\n- Added per-section reset buttons that restore only that section's defaults.\n- Added Ukrainian translations.\n- Added French translations.\n- `Idle Apps` list now uses the new `pm` package API (`kernelsu` v3.3.0), with a fallback to the older API on root managers that don't support it yet.\n- Renamed `Charging Thresholds` to `Capacity Thresholds` to remove ambiguity.\n- Fixed the `Manual Override` description to accurately explain that manual switches are locked and when ACC falls back to automatic detection.\n- Fixed switch names in the `Working Switches` dropdown breaking mid-word.\n- Fixed `Apply Manual` staying enabled after the switch was already applied, and a switch typed with a trailing -- and no space not being locked.\n- Fixed layout issues with long translations: toolbars, selectors and toggles no longer overflow their cards, and section header icons no longer shrink when a title wraps.\n- Fixed a brief dark flash when opening the `Logs` viewer.\n- Fixed `Logs` export sometimes failing due to low `exec` timeout.\n- Fixed daemon process detection and cgroup assignment to target only the main daemon process, reducing the time required to start or restart the daemon via the Action button/WebUI.\n- Fixed delayed UI updates during daemon start/stop operations.\n- Fixed premature daemon status badge color flashing on daemon status change.\n- Fixed premature `Daemon` buttons re-enabling on daemon status change.\n- Fixed unwanted long-press highlighting of `Idle Apps Modal` items in *WebUI X: Portable (WXP)* while preserving selected item styling.\n- Reduced module zip size by 31% through the exclusion of unused README files.\n- Updated npm dependencies.",
+          "changelogUrl": "https://github.com/Infiniti151/acc-with-webui/releases/tag/v1.7.0",
+          "size": 391550,
+          "sha256": "cbeb9a7d2605f181ddebc8027d488da0cc465f409886ffa9a8eba7a5ba1ef019",
+          "timestamp": 1796300601000,
+          "assets": [
+            {
+              "name": "acc-with-webui_v1.7.0_10700.zip",
+              "zipUrl": "https://github.com/Infiniti151/acc-with-webui/releases/download/v1.7.0/acc-with-webui_v1.7.0_10700.zip",
+              "size": 391550,
+              "sha256": "cbeb9a7d2605f181ddebc8027d488da0cc465f409886ffa9a8eba7a5ba1ef019"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "com.chiller3.bcr",
       "name": "BCR",
       "author": "chenxiaolong",
@@ -652,6 +720,40 @@
               "zipUrl": "https://github.com/Tools-cx-app/meta-magic_mount-rs/releases/download/v4.2.0/magic_mount_rs-4.2.0-980-x86_64.zip",
               "size": 1798927,
               "sha256": "376af07a82cc7dfffaf09dda2f27a6841df28cf475c3795e20a0e85572fdd22d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magic_v2ray",
+      "name": "Magic V2Ray",
+      "author": "HuskyDG @vincentng295",
+      "description": "Installer stub: tap Action to download and install the Magic V2Ray app, which then installs the module.",
+      "icon": "",
+      "homepage": "https://github.com/vincentng295/Magic_V2Ray",
+      "license": "GPL-3.0",
+      "category": "",
+      "stars": 81,
+      "repo": "vincentng295/Magic_V2Ray",
+      "webui": false,
+      "versions": [
+        {
+          "version": "v5.2",
+          "prerelease": false,
+          "versionCode": 221,
+          "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.2/magic_v2ray-v5.2-stub.zip",
+          "changelog": "# Magic V2Ray v5.2 Release Notes\n\n## Security\n\n- **Random loopback endpoint for non-root SOCKS5.** The SOCKS5 inbound no longer listens on a fixed, predictable address and port. Magic V2Ray now picks a random loopback address (in `127.16.0.0/12`) and port (1024-65535), saves it, and uses it every time the engine starts. Other apps on the device can no longer find the proxy by scanning well-known local ports, which closes off local port scanning as a way to detect or reach the SOCKS5 inbound.\n- The hotspot bridge and the Provider browser use the randomized endpoint automatically.\n- **New Traffic Settings controls** let you view the current endpoint or rotate it to a new random one whenever you want.\n\n## New\n\n- **Always-on VPN support.** Magic V2Ray is now registered with Android as an always-on VPN provider. When Android starts the service (for example after a reboot), it automatically starts the saved VpnService configuration.\n- Settings now show the always-on VPN status and link to Android's VPN settings. Labels are localized.\n\n## Improvements\n\n- The `hosts` configuration now accepts Xray matcher keys (`domain`, `full`, `keyword`, `geosite` and `ext`). These entries are no longer silently dropped during validation.\n\n---\n\n[Click here for older release notes](https://github.com/vincentng295/Magic_V2Ray/releases)",
+          "changelogUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/tag/v5.2",
+          "size": 3447,
+          "sha256": "6932565b061dbbb37dae1a86f3a591297cf2b3ff3c1ec9ae18c2b6f501207f8d",
+          "timestamp": 1796046605000,
+          "assets": [
+            {
+              "name": "magic_v2ray-v5.2-stub.zip",
+              "zipUrl": "https://github.com/vincentng295/Magic_V2Ray/releases/download/v5.2/magic_v2ray-v5.2-stub.zip",
+              "size": 3447,
+              "sha256": "6932565b061dbbb37dae1a86f3a591297cf2b3ff3c1ec9ae18c2b6f501207f8d"
             }
           ]
         }
@@ -1576,6 +1678,40 @@
               "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221133/youtube-morphe-module-v21.35.448-all.zip",
               "size": 245248944,
               "sha256": "8e2c4f3ca09ceffc561ff397edd5975613294947e770f06aeac3b84e1d0ec9ca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yukizygisk",
+      "name": "YukiZygisk",
+      "author": "Rouyashiki Developers",
+      "description": "Standalone kernel-level Zygisk",
+      "icon": "https://raw.githubusercontent.com/dnascorpionofficial/STingerLab-Store/HEAD/icons/Rouyashiki__YukiZygisk.png",
+      "homepage": "https://github.com/Rouyashiki/YukiZygisk",
+      "license": "Apache-2.0",
+      "category": "",
+      "stars": 179,
+      "repo": "Rouyashiki/YukiZygisk",
+      "webui": true,
+      "versions": [
+        {
+          "version": "v0.5.0-10171",
+          "prerelease": false,
+          "versionCode": 10171,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47242059708/YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10171`\n- Version code: `10171`\n- Ref: `main`\n- Commit: `8e192f952eca1f5ba8150bdc492f1a1e1e155433`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47242059708",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-47242059708",
+          "size": 3763767,
+          "sha256": "35013a84e581480e6b3836b2d8818814e9da07003a89e2a5461e6c55c80c70f7",
+          "timestamp": 1796347737000,
+          "assets": [
+            {
+              "name": "YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47242059708/YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
+              "size": 3763767,
+              "sha256": "35013a84e581480e6b3836b2d8818814e9da07003a89e2a5461e6c55c80c70f7"
             }
           ]
         }
