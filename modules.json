@@ -322,7 +322,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 521,
+      "stars": 522,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -357,7 +357,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 521,
+      "stars": 522,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -426,7 +426,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 312,
+      "stars": 313,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -747,7 +747,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 791,
+      "stars": 792,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 815,
+      "stars": 816,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1515,7 +1515,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13459,
+      "stars": 13458,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
