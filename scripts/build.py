@@ -25,6 +25,11 @@ MAX_ASSETS = 24
 RANGE_WINDOW = 256 * 1024
 MAX_ICON_BYTES = 512 * 1024
 
+SKIPPED_FILE = "skipped.json"
+SKIPPED = set()
+SKIPPED_SEEN = {}
+READ_MEMO = {}
+
 ICON_DIR = "icons"
 ICON_EXTS = (".png", ".jpg", ".jpeg", ".webp")
 ICON_NAMES = [base + "icon" + ext for base in ("", "webroot/") for ext in ICON_EXTS]
@@ -55,7 +60,7 @@ TINY = {
 STATS = {
     "fast_bytes": 0, "fast_ok": 0, "fast_failed": [],
     "full_bytes": 0, "full_ok": 0, "full_failed": [],
-    "no_digest": [], "too_large": [],
+    "no_digest": [], "too_large": [], "skip_cached": 0,
 }
 
 
@@ -271,6 +276,40 @@ def known_sha(asset):
     return digest[7:] if digest.startswith("sha256:") else ""
 
 
+def load_skipped():
+    try:
+        with open(SKIPPED_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return []
+    return [e for e in data if isinstance(e, dict) and e.get("repo") and e.get("sha256")]
+
+
+def note_skip(repo, asset):
+    digest = known_sha(asset)
+    if digest:
+        SKIPPED_SEEN.setdefault(repo, {})[digest] = asset["name"]
+
+
+def cached_skip(repo, asset):
+    hit = (repo, known_sha(asset)) in SKIPPED
+    if hit:
+        note_skip(repo, asset)
+    return hit
+
+
+def save_skipped(old_rows, entries, ok_repos):
+    wanted = {repo for repo, _ in entries}
+    rows = [r for r in old_rows if r["repo"] in wanted and r["repo"] not in ok_repos]
+    for repo in ok_repos:
+        for digest, name in SKIPPED_SEEN.get(repo, {}).items():
+            rows.append({"repo": repo, "name": name, "sha256": digest})
+    rows.sort(key=lambda r: (r["repo"].lower(), r["sha256"]))
+    with open(SKIPPED_FILE, "w", encoding="utf-8") as f:
+        json.dump(rows, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
 def read_zip(archive):
     with zipfile.ZipFile(archive) as z:
         names = z.namelist()
@@ -320,7 +359,7 @@ def inspect_zip_full(asset):
         return unread(known)
 
 
-def inspect_zip(asset):
+def inspect_zip_uncached(asset):
     known = known_sha(asset)
     if known and asset.get("size", 0) > 0:
         try:
@@ -333,7 +372,17 @@ def inspect_zip(asset):
     return inspect_zip_full(asset)
 
 
-def select_module_zips(zips, inspect=inspect_zip):
+def inspect_zip(asset):
+    key = asset["browser_download_url"]
+    if key in READ_MEMO:
+        return READ_MEMO[key]
+    result = inspect_zip_uncached(asset)
+    if result[4] is not None:
+        READ_MEMO[key] = result
+    return result
+
+
+def select_module_zips(zips, repo, inspect=inspect_zip):
     zips = zips[:MAX_ASSETS]
     if len(zips) == 1:
         sha, props, icon, webui, _ = inspect(zips[0])
@@ -343,19 +392,17 @@ def select_module_zips(zips, inspect=inspect_zip):
         if NOT_A_MODULE.search(a["name"]):
             print("  skip (name)", a["name"])
             continue
+        if cached_skip(repo, a):
+            print("  skip (cached, no module.prop)", a["name"])
+            STATS["skip_cached"] += 1
+            continue
         sha, props, icon, webui, valid = inspect(a)
         if valid is False:
             print("  skip (no module.prop)", a["name"])
+            note_skip(repo, a)
             continue
         found.append((a, sha, props, icon, webui))
     return found
-
-
-def first_candidate(zips):
-    zips = zips[:MAX_ASSETS]
-    if len(zips) == 1:
-        return zips[0]
-    return next((a for a in zips if not NOT_A_MODULE.search(a["name"])), None)
 
 
 def release_zips(rel):
@@ -445,20 +492,23 @@ def latest(module):
     return versions[0]
 
 
-def reusable(old, zips):
+def reusable(old, zips, repo):
     if not old or "webui" not in old or not old.get("versions"):
         return None
     saved = old["versions"][0]
-    cand = first_candidate(zips)
+    cand = next((a for a in zips[:MAX_ASSETS] if a["browser_download_url"] == saved.get("zipUrl")), None)
     if not cand:
         return None
     digest = known_sha(cand)
-    if digest and saved.get("zipUrl") == cand["browser_download_url"] and saved.get("sha256") == digest:
-        known = {(x.get("zipUrl"), x.get("size")) for x in saved.get("assets", [])}
-        others = [a for a in zips[:MAX_ASSETS] if not NOT_A_MODULE.search(a["name"])]
-        if all((a["browser_download_url"], a.get("size", 0)) in known for a in others):
-            return cand, saved
-    return None
+    if not digest or saved.get("sha256") != digest:
+        return None
+    known = {(x.get("zipUrl"), x.get("size")) for x in saved.get("assets", [])}
+    for a in zips[:MAX_ASSETS]:
+        if NOT_A_MODULE.search(a["name"]) or (a["browser_download_url"], a.get("size", 0)) in known:
+            continue
+        if not cached_skip(repo, a):
+            return None
+    return cand, saved
 
 
 def build_module(repo, category, old, info, releases):
@@ -466,7 +516,7 @@ def build_module(repo, category, old, info, releases):
         zips = release_zips(rel)
         if not zips:
             continue
-        hit = reusable(old, zips)
+        hit = reusable(old, zips, repo)
         if hit:
             asset, saved = hit
             sha256, assets, icon, webui = saved["sha256"], saved["assets"], None, old["webui"]
@@ -474,7 +524,7 @@ def build_module(repo, category, old, info, releases):
             props["version"] = saved.get("version")
             props["versionCode"] = saved.get("versionCode")
             break
-        picked = select_module_zips(zips)
+        picked = select_module_zips(zips, repo)
         if picked:
             asset, sha256, props, icon, webui = picked[0]
             assets = [asset_entry(a, sha) for a, sha, _, _, _ in picked]
@@ -538,7 +588,7 @@ def split_module(repo, info, category, rel, group):
     return make_module(repo, info, category, props, icon_url, [version], webui, split=True)
 
 
-def reusable_split(olds, zips):
+def reusable_split(olds, zips, repo):
     if len(olds) < 2 or not all(o.get("split") and "webui" in o and o.get("versions") for o in olds):
         return False
     saved = {
@@ -553,6 +603,8 @@ def reusable_split(olds, zips):
         digest = known_sha(a)
         if not digest:
             return False
+        if cached_skip(repo, a):
+            continue
         current.add((a["browser_download_url"], a.get("size", 0), digest))
     return bool(current) and current == saved
 
@@ -587,11 +639,11 @@ def build_split(repo, category, info, releases, olds):
             continue
         if len(zips) < 2:
             return None
-        if len(olds) == 1 and not olds[0].get("split") and reusable(olds[0], zips):
+        if len(olds) == 1 and not olds[0].get("split") and reusable(olds[0], zips, repo):
             return None
-        if reusable_split(olds, zips):
+        if reusable_split(olds, zips, repo):
             return refresh_split(olds, rel, info, category)
-        picked = select_module_zips(zips)
+        picked = select_module_zips(zips, repo)
         if picked:
             break
     else:
@@ -867,6 +919,7 @@ def report_usage(start):
     lines.append(f"Total downloaded: {fmt_size(STATS['fast_bytes'] + STATS['full_bytes'])}")
     lines.append(f"Fast read: {STATS['fast_ok']} zips, {fmt_size(STATS['fast_bytes'])}")
     lines.append(f"Full download: {STATS['full_ok']} zips, {fmt_size(STATS['full_bytes'])}")
+    lines.append(f"Skipped by cache (no module.prop): {plural(STATS['skip_cached'], 'zip')}")
     lines += listed("Fast read failed (fell back to full download)", STATS["fast_failed"])
     lines += listed("Full download failed", STATS["full_failed"])
     lines += listed("Full download, no digest from GitHub", STATS["no_digest"])
@@ -885,17 +938,21 @@ def main():
         add_entries(to_add)
 
     old_store, previous, previous_by_repo = load_modules()
+    skipped_rows = load_skipped()
+    SKIPPED.update((r["repo"], r["sha256"]) for r in skipped_rows)
     start = report_limits()
     entries = write_entries(read_entries())
     prune_icons(entries)
     modules = []
     failed = []
+    ok_repos = set()
     for index, (repo, category) in enumerate(entries):
         if index:
             time.sleep(1 + random.uniform(0.1, 0.6))
         position = f"[{index + 1}/{len(entries)}]"
         try:
             built = build_repo(repo, category, previous_by_repo.get(repo, []))
+            ok_repos.add(repo)
         except Exception as e:
             print(f"{position} failed {repo}: {e}")
             failed.append((repo, e))
@@ -909,6 +966,7 @@ def main():
 
     modules.sort(key=lambda m: m["name"].lower())
     write_modules(modules)
+    save_skipped(skipped_rows, entries, ok_repos)
     people = write_contributors()
     report_usage(start)
     message_file = os.environ.get("COMMIT_MSG_FILE")
