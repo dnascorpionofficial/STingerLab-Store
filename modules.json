@@ -248,7 +248,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1008,
+      "stars": 1010,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4436,
+      "stars": 4435,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1275,7 +1275,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2874,
+      "stars": 2873,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
