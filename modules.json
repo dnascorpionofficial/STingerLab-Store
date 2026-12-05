@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4205,
+      "stars": 4206,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1604,
+      "stars": 1603,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
