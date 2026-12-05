@@ -390,7 +390,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 523,
+      "stars": 524,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -425,7 +425,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 523,
+      "stars": 524,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -1241,7 +1241,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2833,
+      "stars": 2834,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1275,7 +1275,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2873,
+      "stars": 2874,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1720,7 +1720,7 @@
     {
       "id": "zygisknextsu",
       "name": "ZNNext",
-      "author": "VeryBaaad",
+      "author": "Rouyashiki Developers",
       "description": "Standalone Zygisk Next module loader.",
       "icon": "",
       "homepage": "https://github.com/Rouyashiki/ZNNext",
@@ -1731,21 +1731,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v2.22.4 (513-f426ade-release)",
+          "version": "v2.22.4.1 (517-a9d0650-release)",
           "prerelease": false,
-          "versionCode": 513,
-          "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
-          "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.3.33...v2.22.4",
-          "changelogUrl": "https://github.com/Rouyashiki/ZNNext/releases/tag/v2.22.4",
-          "size": 13296599,
-          "sha256": "9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446",
-          "timestamp": 1796405601000,
+          "versionCode": 517,
+          "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.22.4.1/ZNNext-v2.22.4.1-517-a9d0650-release.zip",
+          "changelog": "## What's Changed\n* refactor: remove the KernelPatch exec observation module by @Anatdx in https://github.com/Rouyashiki/ZNNext/pull/256\n\n\n**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4...v2.22.4.1",
+          "changelogUrl": "https://github.com/Rouyashiki/ZNNext/releases/tag/v2.22.4.1",
+          "size": 13302902,
+          "sha256": "306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
+          "timestamp": 1796463311000,
           "assets": [
             {
-              "name": "ZNNext-v2.22.4-513-f426ade-release.zip",
-              "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
-              "size": 13296599,
-              "sha256": "9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446"
+              "name": "ZNNext-v2.22.4.1-517-a9d0650-release.zip",
+              "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.22.4.1/ZNNext-v2.22.4.1-517-a9d0650-release.zip",
+              "size": 13302902,
+              "sha256": "306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6"
             }
           ]
         }
