@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4437,
+      "stars": 4438,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -734,7 +734,7 @@
       "homepage": "https://github.com/vincentng295/Magic_V2Ray",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 82,
+      "stars": 81,
       "repo": "vincentng295/Magic_V2Ray",
       "webui": false,
       "versions": [
@@ -768,7 +768,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7754,
+      "stars": 7755,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 817,
+      "stars": 818,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 491,
+      "stars": 492,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1275,7 +1275,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2876,
+      "stars": 2874,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7754,
+      "stars": 7755,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
