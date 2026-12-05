@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 464,
+      "stars": 465,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 2994,
+      "stars": 2995,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1591,
+      "stars": 1592,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -248,7 +248,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1016,
+      "stars": 1018,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -602,7 +602,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 544,
+      "stars": 545,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "webui": true,
       "versions": [
