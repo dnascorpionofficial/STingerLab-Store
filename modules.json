@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4434,
+      "stars": 4435,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -917,7 +917,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 486,
+      "stars": 487,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1723,7 +1723,7 @@
       "author": "VeryBaaad",
       "description": "Standalone Zygisk Next module loader.",
       "icon": "",
-      "homepage": "https://github.com/VeryBaaad/ZNNext",
+      "homepage": "https://github.com/Rouyashiki/ZNNext",
       "license": "GPL-3.0",
       "category": "",
       "stars": 128,
@@ -1734,16 +1734,16 @@
           "version": "v2.22.4 (513-f426ade-release)",
           "prerelease": false,
           "versionCode": 513,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
+          "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
           "changelog": "**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.22.3.33...v2.22.4",
-          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.22.4",
+          "changelogUrl": "https://github.com/Rouyashiki/ZNNext/releases/tag/v2.22.4",
           "size": 13296599,
           "sha256": "9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446",
           "timestamp": 1796405601000,
           "assets": [
             {
               "name": "ZNNext-v2.22.4-513-f426ade-release.zip",
-              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
+              "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
               "size": 13296599,
               "sha256": "9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446"
             }
