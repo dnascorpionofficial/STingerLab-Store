@@ -253,21 +253,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.4.6 (286-f7abd55-release)",
+          "version": "1.4.6 (290-63f2201-release)",
           "prerelease": false,
-          "versionCode": 286,
-          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-286-f7abd55/CustomMyKeymint-1.4.6-286-f7abd55-release.zip",
-          "changelog": "新增认证密钥自助修复，首页证书状态支持过期检测。",
-          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-286-f7abd55",
-          "size": 8040689,
-          "sha256": "109b0caf3d5e9d237800f96cfc6f56b28ec99e6188ecae1a6e956b3e4d48afbd",
-          "timestamp": 1796409285000,
+          "versionCode": 290,
+          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-290-63f2201/CustomMyKeymint-1.4.6-290-63f2201-release.zip",
+          "changelog": "修复两处已知检测。",
+          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-290-63f2201",
+          "size": 8041131,
+          "sha256": "28d47eb840040684c5a9568894f4a2dd7d11f7731758ea2ec6e5f614848c5d95",
+          "timestamp": 1796496475000,
           "assets": [
             {
-              "name": "CustomMyKeymint-1.4.6-286-f7abd55-release.zip",
-              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-286-f7abd55/CustomMyKeymint-1.4.6-286-f7abd55-release.zip",
-              "size": 8040689,
-              "sha256": "109b0caf3d5e9d237800f96cfc6f56b28ec99e6188ecae1a6e956b3e4d48afbd"
+              "name": "CustomMyKeymint-1.4.6-290-63f2201-release.zip",
+              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-290-63f2201/CustomMyKeymint-1.4.6-290-63f2201-release.zip",
+              "size": 8041131,
+              "sha256": "28d47eb840040684c5a9568894f4a2dd7d11f7731758ea2ec6e5f614848c5d95"
             }
           ]
         }
@@ -1275,7 +1275,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2875,
+      "stars": 2876,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13463,
+      "stars": 13464,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
