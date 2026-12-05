@@ -1451,7 +1451,7 @@
       "homepage": "https://github.com/VD171/VD-dropbear",
       "license": "Apache-2.0",
       "category": "SSH",
-      "stars": 28,
+      "stars": 29,
       "repo": "VD171/VD-dropbear",
       "webui": true,
       "versions": [
