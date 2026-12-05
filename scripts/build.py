@@ -54,7 +54,7 @@ SUBJECT_LIMIT = 72
 GROUP_LIMIT = 8
 TINY = {
     "Added": "add", "Updated": "upd", "Removed": "rm", "Stars": "stars",
-    "Icons": "icons", "Edited": "edit", "Store": "store", "Contributors": "contrib", "Failed": "fail",
+    "Icons": "icons", "Edited": "edit", "Skipped": "skip", "Store": "store", "Contributors": "contrib", "Failed": "fail",
 }
 
 STATS = {
@@ -282,7 +282,7 @@ def load_skipped():
             data = json.load(f)
     except (OSError, ValueError):
         return []
-    return [e for e in data if isinstance(e, dict) and e.get("repo") and e.get("sha256")]
+    return [e for e in data if isinstance(e, dict) and all(e.get(k) for k in ("repo", "name", "sha256"))]
 
 
 def note_skip(repo, asset):
@@ -308,6 +308,11 @@ def save_skipped(old_rows, entries, ok_repos):
     with open(SKIPPED_FILE, "w", encoding="utf-8") as f:
         json.dump(rows, f, indent=2, ensure_ascii=False)
         f.write("\n")
+    was = {(r["repo"], r["sha256"]): r for r in old_rows}
+    now = {(r["repo"], r["sha256"]): r for r in rows}
+    return [f"{r['repo']}: {r['name']}" for k, r in now.items() if k not in was] + [
+        f"{r['repo']}: {r['name']} (unskipped)" for k, r in was.items() if k not in now and r["repo"] in ok_repos
+    ]
 
 
 def read_zip(archive):
@@ -808,7 +813,7 @@ def describe_change(old_module, module):
     return "changed: " + ", ".join(changed) if changed else "unchanged"
 
 
-def build_message(previous, modules, old_store="", new_store="", failed=(), people=()):
+def build_message(previous, modules, old_store="", new_store="", failed=(), people=(), skips=()):
     current = {module_key(m): m for m in modules}
     added, updated, removed, stars, icons, edited = [], [], [], [], [], []
     for repo, m in current.items():
@@ -856,6 +861,7 @@ def build_message(previous, modules, old_store="", new_store="", failed=(), peop
         (plural(len(stars), "Star Count") + " Changed", "Stars", stars),
         (plural(len(icons), "Icon") + " Changed", "Icons", icons),
         (plural(len(edited), "Module") + " Edited", "Edited", edited),
+        (plural(len(skips), "Zip") + " Skipped", "Skipped", list(skips)),
         ("Store Renamed", "Store", store),
         (plural(len(people), "Contributor") + " Updated", "Contributors", list(people)),
         (plural(len(fails), "Build") + " Failed", "Failed", fails),
@@ -966,13 +972,13 @@ def main():
 
     modules.sort(key=lambda m: m["name"].lower())
     write_modules(modules)
-    save_skipped(skipped_rows, entries, ok_repos)
+    skips = save_skipped(skipped_rows, entries, ok_repos)
     people = write_contributors()
     report_usage(start)
     message_file = os.environ.get("COMMIT_MSG_FILE")
     if message_file:
         with open(message_file, "w", encoding="utf-8") as f:
-            f.write(build_message(previous, modules, old_store, STORE_NAME, failed, people) + "\n")
+            f.write(build_message(previous, modules, old_store, STORE_NAME, failed, people, skips) + "\n")
 
 
 if __name__ == "__main__":
