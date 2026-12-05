@@ -248,7 +248,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1014,
+      "stars": 1013,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -809,7 +809,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2695,
+      "stars": 2696,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 792,
+      "stars": 793,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1417,7 +1417,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1603,
+      "stars": 1604,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
