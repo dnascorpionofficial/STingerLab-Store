@@ -390,7 +390,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 522,
+      "stars": 523,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -425,7 +425,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 522,
+      "stars": 523,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4435,
+      "stars": 4436,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1746,6 +1746,40 @@
               "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.22.4/ZNNext-v2.22.4-513-f426ade-release.zip",
               "size": 13296599,
               "sha256": "9d643bba1278e393733bf1ba45f0fc598d1322903c679f4fb1802171eff65446"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zygisk_fusehide",
+      "name": "Zygisk - FuseHide",
+      "author": "XiaoTong",
+      "description": "Hide /sdcard paths per-UID in the MediaProvider FUSE daemon via Zygisk",
+      "icon": "",
+      "homepage": "https://github.com/XiaoTong6666/FuseHide",
+      "license": "Apache-2.0",
+      "category": "",
+      "stars": 529,
+      "repo": "XiaoTong6666/FuseHide",
+      "webui": false,
+      "versions": [
+        {
+          "version": "1.237 (237-98610d4-release)",
+          "prerelease": false,
+          "versionCode": 237,
+          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v237/FuseHide-1.237_237-98610d4-release.zip",
+          "changelog": "# FuseHide 1.237\n\n- **Version:** `1.237`\n- **VersionCode:** `237`\n- **Commit:** [`98610d4`](https://github.com/XiaoTong6666/FuseHide/commit/98610d4e0ec6737693ee8eb4051e07ecd48dffa6)\n- **Build time:** `6m 47s`\n\n## Assets\n\n- `FuseHide_v237.apk`\n- `FuseHide_Debug_v237.apk`\n- `FuseHide-1.237_237-98610d4-release.zip`\n\n## SHA256\n\n- Release: `6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd`\n- Debug: `13ae96a7729b44ad579e9853a06370c335da9a0cad31af4dda746efc2c88fa68`\n- Zygisk release: `6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd`\n\n## Message\n\n```text\nfix(zygisk): restrict static archive symbol exports, Meow\n\n```",
+          "changelogUrl": "https://github.com/XiaoTong6666/FuseHide/releases/tag/v237",
+          "size": 7432730,
+          "sha256": "6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd",
+          "timestamp": 1796235087000,
+          "assets": [
+            {
+              "name": "FuseHide-1.237_237-98610d4-release.zip",
+              "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v237/FuseHide-1.237_237-98610d4-release.zip",
+              "size": 7432730,
+              "sha256": "6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd"
             }
           ]
         }
