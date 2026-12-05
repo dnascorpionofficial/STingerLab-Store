@@ -568,7 +568,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1916,
+      "stars": 1917,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -1025,7 +1025,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4286,
+      "stars": 4287,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 492,
+      "stars": 493,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1241,7 +1241,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2833,
+      "stars": 2834,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13461,
+      "stars": 13462,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1726,7 +1726,7 @@
       "homepage": "https://github.com/Rouyashiki/ZNNext",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 128,
+      "stars": 129,
       "repo": "VeryBaaad/ZNNext",
       "webui": true,
       "versions": [
@@ -1828,7 +1828,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2235,
+      "stars": 2236,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
