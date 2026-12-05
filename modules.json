@@ -460,7 +460,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4429,
+      "stars": 4430,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1624,7 +1624,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1072,
+      "stars": 1073,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
