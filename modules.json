@@ -460,7 +460,7 @@
       "homepage": "https://github.com/Rem01Gaming/encore",
       "license": "Apache-2.0",
       "category": "Gaming",
-      "stars": 541,
+      "stars": 542,
       "repo": "Rem01Gaming/encore",
       "webui": true,
       "versions": [
@@ -1241,7 +1241,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2834,
+      "stars": 2833,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1731,21 +1731,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v2.22.4.1 (517-a9d0650-release)",
+          "version": "v2.23.0 (519-aee2166-release)",
           "prerelease": false,
-          "versionCode": 517,
-          "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.22.4.1/ZNNext-v2.22.4.1-517-a9d0650-release.zip",
-          "changelog": "## What's Changed\n* refactor: remove the KernelPatch exec observation module by @Anatdx in https://github.com/Rouyashiki/ZNNext/pull/256\n\n\n**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4...v2.22.4.1",
-          "changelogUrl": "https://github.com/Rouyashiki/ZNNext/releases/tag/v2.22.4.1",
-          "size": 13302902,
-          "sha256": "306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6",
-          "timestamp": 1796463311000,
+          "versionCode": 519,
+          "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip",
+          "changelog": "**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4.1...v2.23.0",
+          "changelogUrl": "https://github.com/Rouyashiki/ZNNext/releases/tag/v2.23.0",
+          "size": 13393684,
+          "sha256": "3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b",
+          "timestamp": 1796464645000,
           "assets": [
             {
-              "name": "ZNNext-v2.22.4.1-517-a9d0650-release.zip",
-              "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.22.4.1/ZNNext-v2.22.4.1-517-a9d0650-release.zip",
-              "size": 13302902,
-              "sha256": "306cef79901ebc7181e71e1eca5084f93e41a9c242e0aa3b13fd3ed3ed8542f6"
+              "name": "ZNNext-v2.23.0-519-aee2166-release.zip",
+              "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip",
+              "size": 13393684,
+              "sha256": "3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b"
             }
           ]
         }
