@@ -87,3 +87,9 @@
 44. j-hc/zygisk-detach
 
 45. LSPosed/ZygiskNext | Zygisk
+
+https://github.com/Shuos118/ADB-Disabler
+https://github.com/Infiniti151/acc-with-webui
+https://github.com/vincentng295/Magic_V2Ray
+https://github.com/Rouyashiki/YukiZygisk
+
