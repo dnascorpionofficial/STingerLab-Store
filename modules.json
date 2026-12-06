@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4450,
+      "stars": 4451,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1025,7 +1025,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4286,
+      "stars": 4287,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1167,7 +1167,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4208,
+      "stars": 4209,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1417,7 +1417,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1604,
+      "stars": 1605,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13470,
+      "stars": 13471,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1828,7 +1828,7 @@
       "homepage": "https://github.com/j-hc/zygisk-detach",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 2236,
+      "stars": 2237,
       "repo": "j-hc/zygisk-detach",
       "webui": true,
       "versions": [
