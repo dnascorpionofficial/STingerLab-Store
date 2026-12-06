@@ -676,7 +676,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 657,
+      "stars": 658,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 796,
+      "stars": 797,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 827,
+      "stars": 828,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13472,
+      "stars": 13473,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1760,7 +1760,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 533,
+      "stars": 534,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
