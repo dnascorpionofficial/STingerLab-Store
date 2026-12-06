@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4449,
+      "stars": 4450,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -809,7 +809,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2698,
+      "stars": 2699,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 825,
+      "stars": 826,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1167,7 +1167,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4207,
+      "stars": 4208,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
