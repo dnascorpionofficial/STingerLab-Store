@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1591,
+      "stars": 1590,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -248,7 +248,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1023,
+      "stars": 1025,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -1059,7 +1059,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4761,
+      "stars": 4760,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
