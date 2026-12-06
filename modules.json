@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 828,
+      "stars": 829,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1241,7 +1241,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2834,
+      "stars": 2835,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13472,
+      "stars": 13473,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
