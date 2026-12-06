@@ -146,7 +146,7 @@
       "homepage": "https://github.com/Pixel-Props/BetterKnownInstalled",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 601,
+      "stars": 602,
       "repo": "Pixel-Props/BetterKnownInstalled",
       "webui": false,
       "versions": [
@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4448,
+      "stars": 4449,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -809,7 +809,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2697,
+      "stars": 2698,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1167,7 +1167,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4206,
+      "stars": 4207,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13466,
+      "stars": 13467,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1794,7 +1794,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1073,
+      "stars": 1074,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
