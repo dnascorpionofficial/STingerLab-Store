@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 836,
+      "stars": 837,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1519,7 +1519,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 115,
+      "stars": 116,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13480,
+      "stars": 13481,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
