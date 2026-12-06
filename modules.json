@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4458,
+      "stars": 4459,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -917,7 +917,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 490,
+      "stars": 491,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
