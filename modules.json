@@ -214,7 +214,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 188,
+      "stars": 189,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13474,
+      "stars": 13475,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
