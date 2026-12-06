@@ -78,7 +78,7 @@
       "homepage": "https://github.com/Infiniti151/acc-with-webui",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 16,
+      "stars": 17,
       "repo": "Infiniti151/acc-with-webui",
       "webui": false,
       "versions": [
@@ -248,7 +248,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1034,
+      "stars": 1035,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -1093,7 +1093,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 512,
+      "stars": 513,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1519,7 +1519,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 113,
+      "stars": 114,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1692,7 +1692,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 181,
+      "stars": 182,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
