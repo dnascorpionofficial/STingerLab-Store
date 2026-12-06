@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4459,
+      "stars": 4460,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -809,7 +809,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2700,
+      "stars": 2701,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -917,7 +917,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 491,
+      "stars": 492,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1059,7 +1059,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4761,
+      "stars": 4762,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 497,
+      "stars": 498,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13476,
+      "stars": 13478,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1692,7 +1692,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 182,
+      "stars": 183,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
