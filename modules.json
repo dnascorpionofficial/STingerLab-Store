@@ -214,7 +214,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 186,
+      "stars": 187,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -1059,7 +1059,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4760,
+      "stars": 4761,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
