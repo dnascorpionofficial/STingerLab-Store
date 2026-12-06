@@ -768,7 +768,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7756,
+      "stars": 7757,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
@@ -922,21 +922,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v2.6 (408-0ab3401-release)",
+          "version": "v2.7 (437-3ef92be-release)",
           "prerelease": false,
-          "versionCode": 408,
-          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.6-fix/NyaZygisk-v2.6-408-release.zip",
-          "changelog": "Changes since v2.6:\n\n### Soft Reboot & Install Hardening\n\n* **Fix inherited `ZYGISK_ENABLED` across soft reboot (#80):** ignore `ZYGISK_ENABLED=1` inherited from the root manager app under KernelSU/APatch so `post-fs-data.sh`, `post-mount.sh`, `service.sh`, and `hotinstall.sh` no longer exit prematurely.\n* **Fix soft-reboot monitor teardown & startup races (#80):** unlink the `init_monitor` control socket immediately on exit, retry `PTRACE_SEIZE` briefly across teardown, eliminate monitor startup/signal races, and add path-scoped `SIGTERM`/`SIGKILL` fallback in `emulated-soft-reboot.sh`.\n* **Require reboot on normal installs/updates:** limit hot-install (`MODULE_HOT_INSTALL_REQUEST`) strictly to fresh temp-root (`KSU_LATE_LOAD=1`) installs so in-place upgrades cleanly load the new `libzygisk.so` alongside the new daemon after reboot.\n\n### Build & WebUI\n\n* **Smaller release ZIP (~1.82 MB):** shrink `zygiskd` with Rust `build-std` and immediate-abort panic, pass C++ release linker flags properly to `lld`, and drop unused `libbytehook.so`.\n* **WebUI & cleanup:** display OPlus ROM as ColorOS instead of OxygenOS and drop legacy work directory migration code.",
-          "changelogUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/tag/v2.6-fix",
-          "size": 1776109,
-          "sha256": "1953070ec0a3788bc0b0671486c2f0e516bde245792f8ba503cbe50fee717c89",
-          "timestamp": 1795339677000,
+          "versionCode": 437,
+          "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7/NyaZygisk-v2.7-437-release.zip",
+          "changelog": "Changes since v2.6:\n\n### Init Lifecycle Bridge & Native Service Injection\n\n* **Resident PLT/GOT `init` lifecycle bridge (`init_agent=1`, default on):** replaces persistent PID 1 `ptrace` attachment with a lightweight resident bridge (`libsys_bridge.so`, depending only on `libc.so`) across `arm64-v8a`, `armeabi-v7a`, `x86_64`, and `riscv64` that patches ELF GOT/PLT relocation slots (`exec*` and `wait*`) without modifying `libc.so` `.text` pages. Streams lifecycle events over a credential-authenticated abstract `u:r:init:s0` UNIX datagram socket (zero custom SELinux types), keeping PID 1 untraced (`TracerPid: 0`) during normal operation while catching Zygote, `hyos_spawner`, and native service restarts, with bounded 2-tick `ZygoteRecovery` and automatic `ptrace` fallback when `init` is statically linked or `init_agent=0`.\n* **On-demand `zn_modules.txt` native service injection (`artd`, lazy HALs, system daemons):** supports `name=` and `path=` targets (including canonical APEX symlink resolution) for non-Zygote `init`-spawned services in both bridge and `ptrace` modes, delivering `system_file`-labeled module FDs and pre-brokered ZN companion sockets in a single `SCM_RIGHTS` bootstrap hand-off without requiring `/data/system_de/nyazygisk`, `cp64.sock`, or `memfd` access from restricted domains.\n\n### Zygisk Next (ZN), HyperOS & Trace Hiding\n\n* **Neutral `memfd` labels & `hyos_spawner` trace scrubbing:** replaces identifiable `memfd` names with neutral labels, scrubs linker, `libc`, and `/proc/self/maps` traces inside `hyos_spawner`, and restores spawner specialization hooks in forked HyperOS app children.\n* **PLT hook engine hardening & memory savings:** switches the `bhook` submodule to `HSSkyBoy/bhook` (16 KB page alignment, static-only build), updates YukiPLT and LSPlt, defers PLT stub slab allocation until multi-module chaining is needed, preserves PLT backend ownership across single-to-multi-hook upgrades, hardens COW page discard, and rolls back partial `hook_entry` PLT hooks cleanly on failure.\n* **Isolated cached mount namespaces:** unshares `CLONE_NEWNS` with `MS_SLAVE | MS_REC` for both `Root` and `Clean` cached mount namespaces with synchronous `CacheMountNamespace` acknowledgement, preventing Zygote unmounts from stripping Magisk binaries or propagating across `MS_SHARED` mounts, with safe per-app `Clean` `setns` fallback on older Android releases.\n\n### Daemon, Boot Stages & Stability\n\n* **Event-driven config & fast boot IPC:** watches `config.prop`, `packages.list`, and `magisk.db` via `inotify` with in-memory caching and a 32-thread worker pool in `zygiskd`, eliminating per-UID `pm` / `magisk --sqlite` subprocess bottlenecks and boot IPC timeouts.\n* **Native C++ boot stages & standalone BusyBox script runner (#81):** migrates shell stage scripts into native `stage` subcommands, prefers root-bundled standalone `busybox sh` (`ASH_STANDALONE=1`) when fanning out module scripts (fixing `unshare --propagation slave` for modules such as LSPosed under Magisk and manual `late-load`), and aligns 64-bit ELF segments to 16 KB pages.\n* **Soft-reboot, install & rearm race fixes (#80):** ignores inherited `ZYGISK_ENABLED=1` from manager apps under KernelSU/APatch, hardens soft-reboot teardown and `monitor.lock` ownership, limits hot-install strictly to fresh temp-root (`KSU_LATE_LOAD=1`) installs, skips redundant `service` rearms on KSU/APatch, requires bare untraced Zygotes before refreshing module/companion snapshots, and never sends `SIGCONT` to externally traced processes.\n\n### WebUI & Build\n\n* **Redesigned 3-tab Material Slate WebUI:** overhauls the offline WebUI (`Overview`, `App exclusion`, `Settings`) with `Bridge` / `Tracing` monitor status, `init_agent` switch, live `/proc/<pid>/stat` tick tracking and `[hidden]` fix (#86) for accurate pending-restart badges, ColorOS ROM detection, one-tap diagnostic summary copy, and English / Traditional Chinese / Simplified Chinese localization.\n* **Smaller release package:** shrinks `zygiskd` via Rust `build-std` + immediate-abort panic, tightens C++ `lld` release linker flags, and drops unused `proc-maps` and `libbytehook.so` dependencies.",
+          "changelogUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/tag/v2.7",
+          "size": 2035880,
+          "sha256": "36b97d6691cd49a835b8ebaf04446c50406d5b6d5e1b7df410a5428344dfe704",
+          "timestamp": 1796567246000,
           "assets": [
             {
-              "name": "NyaZygisk-v2.6-408-release.zip",
-              "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.6-fix/NyaZygisk-v2.6-408-release.zip",
-              "size": 1776109,
-              "sha256": "1953070ec0a3788bc0b0671486c2f0e516bde245792f8ba503cbe50fee717c89"
+              "name": "NyaZygisk-v2.7-437-release.zip",
+              "zipUrl": "https://github.com/HSSkyBoy/NyaZygisk/releases/download/v2.7/NyaZygisk-v2.7-437-release.zip",
+              "size": 2035880,
+              "sha256": "36b97d6691cd49a835b8ebaf04446c50406d5b6d5e1b7df410a5428344dfe704"
             }
           ]
         }
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7756,
+      "stars": 7757,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
