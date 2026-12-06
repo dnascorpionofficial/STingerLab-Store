@@ -248,7 +248,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1030,
+      "stars": 1032,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -460,7 +460,7 @@
       "homepage": "https://github.com/Rem01Gaming/encore",
       "license": "Apache-2.0",
       "category": "Gaming",
-      "stars": 543,
+      "stars": 544,
       "repo": "Rem01Gaming/encore",
       "webui": true,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 658,
+      "stars": 659,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 831,
+      "stars": 832,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1697,21 +1697,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.5.0-10171",
+          "version": "v0.5.0-10172",
           "prerelease": false,
-          "versionCode": 10171,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47242059708/YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10171`\n- Version code: `10171`\n- Ref: `main`\n- Commit: `8e192f952eca1f5ba8150bdc492f1a1e1e155433`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47242059708",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-47242059708",
-          "size": 3763767,
-          "sha256": "35013a84e581480e6b3836b2d8818814e9da07003a89e2a5461e6c55c80c70f7",
-          "timestamp": 1796347737000,
+          "versionCode": 10172,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47640771072/YukiZygisk-v0.5.0-10172-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.0-10172`\n- Version code: `10172`\n- Ref: `main`\n- Commit: `e639b92bfd7286a3f0b139fd5fa08d6018352fa8`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47640771072",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-47640771072",
+          "size": 3802394,
+          "sha256": "dae734c93452922167d1266b01c0ccd81928f8b51da45d36ae0e1c14d76cf713",
+          "timestamp": 1796554604000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47242059708/YukiZygisk-v0.5.0-10171-all-kmi-arm64-v8a.zip",
-              "size": 3763767,
-              "sha256": "35013a84e581480e6b3836b2d8818814e9da07003a89e2a5461e6c55c80c70f7"
+              "name": "YukiZygisk-v0.5.0-10172-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47640771072/YukiZygisk-v0.5.0-10172-all-kmi-arm64-v8a.zip",
+              "size": 3802394,
+              "sha256": "dae734c93452922167d1266b01c0ccd81928f8b51da45d36ae0e1c14d76cf713"
             }
           ]
         }
