@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7,
+      "stars": 9,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -1247,7 +1247,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 506,
+      "stars": 507,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
