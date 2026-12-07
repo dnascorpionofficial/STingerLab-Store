@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13480,
+      "stars": 13481,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1794,7 +1794,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1074,
+      "stars": 1075,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
