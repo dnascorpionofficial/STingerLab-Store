@@ -253,21 +253,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "1.4.6 (290-63f2201-release)",
+          "version": "1.4.6 (291-4cd0ff6-release)",
           "prerelease": false,
-          "versionCode": 290,
-          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-290-63f2201/CustomMyKeymint-1.4.6-290-63f2201-release.zip",
-          "changelog": "修复两处已知检测。",
-          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-290-63f2201",
-          "size": 8041131,
-          "sha256": "28d47eb840040684c5a9568894f4a2dd7d11f7731758ea2ec6e5f614848c5d95",
-          "timestamp": 1796496475000,
+          "versionCode": 291,
+          "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-291-4cd0ff6/CustomMyKeymint-1.4.6-291-4cd0ff6-release.zip",
+          "changelog": "增强soter功能伪装，优化soter实现方式",
+          "changelogUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/tag/v1.4.6-291-4cd0ff6",
+          "size": 8114779,
+          "sha256": "42adb313ae53d8597274bcba599f36acca90188261ba1cb94ef420b6cb8d8613",
+          "timestamp": 1796629279000,
           "assets": [
             {
-              "name": "CustomMyKeymint-1.4.6-290-63f2201-release.zip",
-              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-290-63f2201/CustomMyKeymint-1.4.6-290-63f2201-release.zip",
-              "size": 8041131,
-              "sha256": "28d47eb840040684c5a9568894f4a2dd7d11f7731758ea2ec6e5f614848c5d95"
+              "name": "CustomMyKeymint-1.4.6-291-4cd0ff6-release.zip",
+              "zipUrl": "https://github.com/ITxiao6666/CustomMyKeymint/releases/download/v1.4.6-291-4cd0ff6/CustomMyKeymint-1.4.6-291-4cd0ff6-release.zip",
+              "size": 8114779,
+              "sha256": "42adb313ae53d8597274bcba599f36acca90188261ba1cb94ef420b6cb8d8613"
             }
           ]
         }
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13487,
+      "stars": 13488,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
