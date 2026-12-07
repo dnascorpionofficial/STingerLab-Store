@@ -849,7 +849,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 801,
+      "stars": 802,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1383,7 +1383,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6540,
+      "stars": 6542,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1519,7 +1519,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 116,
+      "stars": 117,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13490,
+      "stars": 13491,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1760,7 +1760,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 537,
+      "stars": 540,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
