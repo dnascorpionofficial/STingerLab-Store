@@ -214,7 +214,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 189,
+      "stars": 190,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 845,
+      "stars": 846,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1451,7 +1451,7 @@
       "homepage": "https://github.com/VD171/VD-dropbear",
       "license": "Apache-2.0",
       "category": "SSH",
-      "stars": 29,
+      "stars": 30,
       "repo": "VD171/VD-dropbear",
       "webui": true,
       "versions": [
@@ -1485,7 +1485,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 158,
+      "stars": 159,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -1519,7 +1519,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 117,
+      "stars": 118,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1765,21 +1765,21 @@
       "webui": false,
       "versions": [
         {
-          "version": "1.237 (237-98610d4-release)",
+          "version": "1.238 (238-349f5c6-release)",
           "prerelease": false,
-          "versionCode": 237,
-          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v237/FuseHide-1.237_237-98610d4-release.zip",
-          "changelog": "# FuseHide 1.237\n\n- **Version:** `1.237`\n- **VersionCode:** `237`\n- **Commit:** [`98610d4`](https://github.com/XiaoTong6666/FuseHide/commit/98610d4e0ec6737693ee8eb4051e07ecd48dffa6)\n- **Build time:** `6m 47s`\n\n## Assets\n\n- `FuseHide_v237.apk`\n- `FuseHide_Debug_v237.apk`\n- `FuseHide-1.237_237-98610d4-release.zip`\n\n## SHA256\n\n- Release: `6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd`\n- Debug: `13ae96a7729b44ad579e9853a06370c335da9a0cad31af4dda746efc2c88fa68`\n- Zygisk release: `6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd`\n\n## Message\n\n```text\nfix(zygisk): restrict static archive symbol exports, Meow\n\n```",
-          "changelogUrl": "https://github.com/XiaoTong6666/FuseHide/releases/tag/v237",
+          "versionCode": 238,
+          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v238/FuseHide-1.238_238-349f5c6-release.zip",
+          "changelog": "# FuseHide 1.238\n\n- **Version:** `1.238`\n- **VersionCode:** `238`\n- **Commit:** [`349f5c6`](https://github.com/XiaoTong6666/FuseHide/commit/349f5c65eef80f455de5a01913b6fd0c913d7ce7)\n- **Build time:** `5m 04s`\n\n## Assets\n\n- `FuseHide_v238.apk`\n- `FuseHide_Debug_v238.apk`\n- `FuseHide-1.238_238-349f5c6-release.zip`\n\n## SHA256\n\n- Release: `35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c`\n- Debug: `0a4dcbbf56a23c2354f3062b59c033cc4b338e32cac601b4e9c5acff96c4505a`\n- Zygisk release: `35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c`\n\n## Message\n\n```text\nfix(fuse): correct snapshot caching, reply lifetimes and directory ordering, Meow\n\n```",
+          "changelogUrl": "https://github.com/XiaoTong6666/FuseHide/releases/tag/v238",
           "size": 7432730,
-          "sha256": "6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd",
-          "timestamp": 1796235087000,
+          "sha256": "35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c",
+          "timestamp": 1796644080000,
           "assets": [
             {
-              "name": "FuseHide-1.237_237-98610d4-release.zip",
-              "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v237/FuseHide-1.237_237-98610d4-release.zip",
+              "name": "FuseHide-1.238_238-349f5c6-release.zip",
+              "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v238/FuseHide-1.238_238-349f5c6-release.zip",
               "size": 7432730,
-              "sha256": "6c9f8098177f828e6dd177d8724a7e870a032d98f9b92a20acacd9e9057321fd"
+              "sha256": "35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c"
             }
           ]
         }
