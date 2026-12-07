@@ -248,7 +248,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1037,
+      "stars": 1038,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -390,7 +390,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 531,
+      "stars": 532,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -425,7 +425,7 @@
       "homepage": "https://github.com/eltavine/Duck-ToolBox",
       "license": "MIT",
       "category": "Integrity",
-      "stars": 531,
+      "stars": 532,
       "repo": "eltavine/Duck-ToolBox",
       "webui": true,
       "split": true,
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/Tools-cx-app/meta-magic_mount-rs",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 664,
+      "stars": 665,
       "repo": "Tools-cx-app/meta-magic_mount-rs",
       "webui": true,
       "versions": [
@@ -809,7 +809,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2704,
+      "stars": 2703,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -917,7 +917,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 492,
+      "stars": 493,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 839,
+      "stars": 840,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1275,7 +1275,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2880,
+      "stars": 2881,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
