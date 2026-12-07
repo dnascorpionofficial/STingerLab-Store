@@ -494,7 +494,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 325,
+      "stars": 326,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -1519,56 +1519,56 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 119,
+      "stars": 120,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
         {
-          "version": "v1.22.1",
+          "version": "v1.23",
           "prerelease": false,
-          "versionCode": 102201,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-arm64-v8a-full.zip",
-          "changelog": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.22.1",
-          "size": 61089194,
-          "sha256": "792bfdb41f9a84e3a89b10bdbc4df81893901dcda731862ae9669f58018c13c6",
-          "timestamp": 1796657281000,
+          "versionCode": 102300,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-arm64-v8a-full.zip",
+          "changelog": "New:\n\n- Retention can prune manual backups too. A new opt-in setting applies the \"keep last N\" limit to backups you start by hand, not only scheduled ones, so manual backups no longer pile up over time.\n\nImproved:\n\n- The app opens and moves around faster. The Apps and Backups tabs now read from a lightweight backup index instead of scanning every stored backup, the installed-apps list is cached between views, and file reads go through the raw storage mount, so startup and tab switches are noticeably quicker.\n\n- Full backups now compress on every CPU core, so a backup finishes faster.\n\n- Error messages that used to fall back to a generic code are now translated in all 22 languages.\n\nFixed:\n\n- A retention limit of 0 no longer deletes every backup, including the one just created. Retention always keeps at least one backup now, and the value cannot be set below 1.\n\n- An app kept only as a Mirror no longer shows a false \"Updated\" badge.\n\nHardened:\n\n- The install-source editor validates the installer package name before it touches the system package database, so a malformed value can no longer corrupt the edit.\n\n- The package-verifier control uses the modern consent setting and restores or removes it exactly, leaving no legacy flag behind.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.23",
+          "size": 61111844,
+          "sha256": "8cbefb890d197eab2bf59d7203b92f86c588a251f1a2f396189323142f66426b",
+          "timestamp": 1796674673000,
           "assets": [
             {
-              "name": "VD-Backup-v1.22.1-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-arm64-v8a-full.zip",
-              "size": 61089194,
-              "sha256": "792bfdb41f9a84e3a89b10bdbc4df81893901dcda731862ae9669f58018c13c6"
+              "name": "VD-Backup-v1.23-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-arm64-v8a-full.zip",
+              "size": 61111844,
+              "sha256": "8cbefb890d197eab2bf59d7203b92f86c588a251f1a2f396189323142f66426b"
             },
             {
-              "name": "VD-Backup-v1.22.1-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-armeabi-v7a-full.zip",
-              "size": 61858293,
-              "sha256": "848123565eae864433099c778d9453be127025b3dd678898d33b547ff8491690"
+              "name": "VD-Backup-v1.23-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-armeabi-v7a-full.zip",
+              "size": 61880928,
+              "sha256": "47c2d3cc4667b78d5b7af584c274639677652510376fcd125e41f54e9ed7eba1"
             },
             {
-              "name": "VD-Backup-v1.22.1-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-full.zip",
-              "size": 267253032,
-              "sha256": "b57f2c2f3473a31bdb7408fa42008c8a998901a4c43a47d2f36d9b1438e3dc8a"
+              "name": "VD-Backup-v1.23-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-universal-full.zip",
+              "size": 267275674,
+              "sha256": "749a8764e3a1540a89a143c7dcd84c31c2fa9a2ee33489939ee1d4aa1766009a"
             },
             {
-              "name": "VD-Backup-v1.22.1-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-lite.zip",
-              "size": 65589663,
-              "sha256": "772be904c575d528e62833d942e09b18d8a519c6f026324fda00f5d08b63ad85"
+              "name": "VD-Backup-v1.23-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-universal-lite.zip",
+              "size": 65612301,
+              "sha256": "4a861bc3ac5dd6ddd83cc29b1c954a923b3e6fec2ae6b081c37280e1314620af"
             },
             {
-              "name": "VD-Backup-v1.22.1-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-x86-full.zip",
-              "size": 74934803,
-              "sha256": "79583b1b8bc5e83c28655ec1e30745cbc8eb82116d7c6c8530d69edb8cff12e9"
+              "name": "VD-Backup-v1.23-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-x86-full.zip",
+              "size": 74957452,
+              "sha256": "a6f7acdb809cd4c8e01975cec8b5ffde57ab5b3703e3c5c0e15cb17af5a5dd5a"
             },
             {
-              "name": "VD-Backup-v1.22.1-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-x86_64-full.zip",
-              "size": 72867555,
-              "sha256": "10eef4a60f6548995542a2e13ac6e6d677329a4936ae2e61ee924354b49e54c4"
+              "name": "VD-Backup-v1.23-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.23/VD-Backup-v1.23-x86_64-full.zip",
+              "size": 72890220,
+              "sha256": "3d2a41d8b8acb6bd012c6fa24960dad8ec502ef26bed98e4462230998a3a2c66"
             }
           ]
         }
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13495,
+      "stars": 13496,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
