@@ -316,7 +316,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 952,
+      "stars": 953,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4468,
+      "stars": 4469,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -917,7 +917,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 493,
+      "stars": 494,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1167,7 +1167,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4209,
+      "stars": 4210,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
