@@ -206,6 +206,46 @@
       ]
     },
     {
+      "id": "zygisk_vector",
+      "name": "Cofflon",
+      "author": "JingMatrix, matsuzaka-yuki",
+      "description": "A modern Xposed-compatible ART hooking framework, with a COUI-style manager, per-app module scopes and a built-in module store. (Android 8.1 ~ 17)",
+      "icon": "",
+      "homepage": "https://github.com/LyraVoid/Cofflon",
+      "license": "GPL-3.0",
+      "category": "",
+      "stars": 5,
+      "repo": "LyraVoid/Cofflon",
+      "webui": false,
+      "versions": [
+        {
+          "version": "v2.3.1 (3155-09ecb3e1-LyraVoid-Cofflon)",
+          "prerelease": false,
+          "versionCode": 3155,
+          "zipUrl": "https://github.com/LyraVoid/Cofflon/releases/download/v2.3.1/Cofflon-v2.3.1-3155-Debug.zip",
+          "changelog": "# 🎉 Cofflon 2.3.1 🎉\n\nCofflon 2.3.1 puts the module list in line with the rest of the manager: the large title now scrolls away, and a module that is not running looks like one.\n\n### 📋 The module list\n*   Scrolling collapses the title the way every other page does, and the search field stays where it was.\n*   A module that is off reads as secondary throughout — icon, name, version and summary — so the row itself answers \"is this running\" without reading the switch.\n*   Every ordering keeps running modules first; the sort you pick decides the order inside each group.\n*   Incompatible modules and ones that failed to load stay in the error colour, so \"off\" and \"broken\" do not look alike.\n\n---\n\n*Please report what breaks, with the debug build that shows it.*",
+          "changelogUrl": "https://github.com/LyraVoid/Cofflon/releases/tag/v2.3.1",
+          "size": 30377781,
+          "sha256": "6ec9091ec9445949cd479babe78f14e84c45399a6d2e6d25de2236ae7a86c271",
+          "timestamp": 1796678384000,
+          "assets": [
+            {
+              "name": "Cofflon-v2.3.1-3155-Debug.zip",
+              "zipUrl": "https://github.com/LyraVoid/Cofflon/releases/download/v2.3.1/Cofflon-v2.3.1-3155-Debug.zip",
+              "size": 30377781,
+              "sha256": "6ec9091ec9445949cd479babe78f14e84c45399a6d2e6d25de2236ae7a86c271"
+            },
+            {
+              "name": "Cofflon-v2.3.1-3155-Release.zip",
+              "zipUrl": "https://github.com/LyraVoid/Cofflon/releases/download/v2.3.1/Cofflon-v2.3.1-3155-Release.zip",
+              "size": 7306823,
+              "sha256": "9bd05900d7100fe98ddaeec86c07040e82ec25189e13b577b07d0e52391e3866"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "COPG-VD",
       "name": "COPG-VD",
       "author": "fork by VD171",
