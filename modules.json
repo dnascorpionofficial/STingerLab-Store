@@ -849,7 +849,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 800,
+      "stars": 801,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 501,
+      "stars": 502,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1241,7 +1241,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2833,
+      "stars": 2834,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
