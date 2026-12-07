@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 847,
+      "stars": 848,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1588,21 +1588,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.07",
+          "version": "v1.08",
           "prerelease": false,
-          "versionCode": 100700,
-          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.07/VD-Installer-v1.07-universal.zip",
-          "changelog": "- The Play Protect verifier view now spots a leftover setting from an earlier change and offers to restore the stock default, your choice and never automatic.\n- A detached install reattaches its progress card when you reopen the WebUI, instead of showing an empty one.\n- Backgrounded installs are more resilient: they survive low memory, always clean up their staging, and take a cross-tool lock so two tools never clash while mounting a system app.\n- Setting or clearing a package's install source now targets that exact package, never a lookalike name.\n- All 22 languages updated for the new strings.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.07",
-          "size": 4101372,
-          "sha256": "06a8d85c176e90d872bd941cfad440ab7170ad3b16308d9cc6db4ee217c2d5c2",
-          "timestamp": 1796672357000,
+          "versionCode": 100800,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.08/VD-Installer-v1.08-universal.zip",
+          "changelog": "- The flashless self-update now runs on boot as intended. An earlier build left the boot check inert because it never set the update engine environment, so updates only applied from the Updates tab. The boot path self-updates the fleet again.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.08",
+          "size": 4101783,
+          "sha256": "5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9",
+          "timestamp": 1796675251000,
           "assets": [
             {
-              "name": "VD-Installer-v1.07-universal.zip",
-              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.07/VD-Installer-v1.07-universal.zip",
-              "size": 4101372,
-              "sha256": "06a8d85c176e90d872bd941cfad440ab7170ad3b16308d9cc6db4ee217c2d5c2"
+              "name": "VD-Installer-v1.08-universal.zip",
+              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.08/VD-Installer-v1.08-universal.zip",
+              "size": 4101783,
+              "sha256": "5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9"
             }
           ]
         }
