@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4471,
+      "stars": 4472,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -951,7 +951,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 846,
+      "stars": 847,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1167,7 +1167,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4210,
+      "stars": 4211,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1524,51 +1524,51 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.22",
+          "version": "v1.22.1",
           "prerelease": false,
-          "versionCode": 102200,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-arm64-v8a-full.zip",
-          "changelog": "New:\n\n- Restore an app as a system app. The restore dialog can now mount a backed-up APK under `/system` instead of installing it, so the app becomes a real system app at the next reboot and its data is applied then. The Backups tab also gains a **Mounted system apps** list that shows every app mounted as a system app, lets you unmount one, and checks whether each is actually hidden in HMA-OSS; mounting an app also suggests hiding it with HMA-OSS and its mount path with SUSFS.\n\nImproved:\n\n- The folder, file and destination pickers are now a real file browser: navigate your storage and pick a file or a folder (whichever the field expects), or create a new folder in place, instead of typing a path.\n\n- When an app is already mounted as a system app, mounting it again now asks for confirmation before it replaces the existing mount, instead of overwriting it silently.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.22",
-          "size": 61087862,
-          "sha256": "ae0fefdb46850669e7b54248e8b802343ce10e493ac8cd4c50739f1aa8668590",
-          "timestamp": 1796306317000,
+          "versionCode": 102201,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-arm64-v8a-full.zip",
+          "changelog": "Automated refresh of the bundled, pre-compiled upstream tools (Termux + ABX) to their latest versions. Source and SHA-256 of every binary are in bin/<abi>/PROVENANCE.json; see docs/BINARIES.md.",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.22.1",
+          "size": 61089194,
+          "sha256": "792bfdb41f9a84e3a89b10bdbc4df81893901dcda731862ae9669f58018c13c6",
+          "timestamp": 1796657281000,
           "assets": [
             {
-              "name": "VD-Backup-v1.22-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-arm64-v8a-full.zip",
-              "size": 61087862,
-              "sha256": "ae0fefdb46850669e7b54248e8b802343ce10e493ac8cd4c50739f1aa8668590"
+              "name": "VD-Backup-v1.22.1-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-arm64-v8a-full.zip",
+              "size": 61089194,
+              "sha256": "792bfdb41f9a84e3a89b10bdbc4df81893901dcda731862ae9669f58018c13c6"
             },
             {
-              "name": "VD-Backup-v1.22-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-armeabi-v7a-full.zip",
-              "size": 61855834,
-              "sha256": "0fc9a3f0cdc8b92cad67cb9e1eeb9980369f8a633848f84ce7bc991695bf813d"
+              "name": "VD-Backup-v1.22.1-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-armeabi-v7a-full.zip",
+              "size": 61858293,
+              "sha256": "848123565eae864433099c778d9453be127025b3dd678898d33b547ff8491690"
             },
             {
-              "name": "VD-Backup-v1.22-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-universal-full.zip",
-              "size": 267246092,
-              "sha256": "03d401b042e5ba55d1c1cd1ecd583fe5182176c86fe2a1afbeed36d2e2074074"
+              "name": "VD-Backup-v1.22.1-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-full.zip",
+              "size": 267253032,
+              "sha256": "b57f2c2f3473a31bdb7408fa42008c8a998901a4c43a47d2f36d9b1438e3dc8a"
             },
             {
-              "name": "VD-Backup-v1.22-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-universal-lite.zip",
-              "size": 65582704,
-              "sha256": "538b166b89685bc9a406e16c1b169648ec4259c8e0c3ba698e60183aee40be42"
+              "name": "VD-Backup-v1.22.1-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-universal-lite.zip",
+              "size": 65589663,
+              "sha256": "772be904c575d528e62833d942e09b18d8a519c6f026324fda00f5d08b63ad85"
             },
             {
-              "name": "VD-Backup-v1.22-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-x86-full.zip",
-              "size": 74933122,
-              "sha256": "18817fb37e1706e06bb376d0b7c52d843f272e615755505bba19208e5608551a"
+              "name": "VD-Backup-v1.22.1-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-x86-full.zip",
+              "size": 74934803,
+              "sha256": "79583b1b8bc5e83c28655ec1e30745cbc8eb82116d7c6c8530d69edb8cff12e9"
             },
             {
-              "name": "VD-Backup-v1.22-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22/VD-Backup-v1.22-x86_64-full.zip",
-              "size": 72866368,
-              "sha256": "dfb8b8a371f24b62f0d53d79d0ac658857fe54550ac79d86012b91ed6d8c750c"
+              "name": "VD-Backup-v1.22.1-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.22.1/VD-Backup-v1.22.1-x86_64-full.zip",
+              "size": 72867555,
+              "sha256": "10eef4a60f6548995542a2e13ac6e6d677329a4936ae2e61ee924354b49e54c4"
             }
           ]
         }
@@ -1617,7 +1617,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13495,
+      "stars": 13496,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1760,7 +1760,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 541,
+      "stars": 542,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
