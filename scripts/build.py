@@ -755,7 +755,7 @@ def write_modules(modules):
 def write_contributors():
     path = f"{CONTRIB_DIR}/contribution.json"
     try:
-        people = [c for c in get_json(f"{API}/repos/{CONTRIB_REPO}/contributors?per_page=100") if c.get("type") == "User"]
+        people = sorted((c for c in get_json(f"{API}/repos/{CONTRIB_REPO}/contributors?per_page=100") if c.get("type") == "User"), key=lambda c: -c["contributions"])
     except Exception as e:
         report([f"Contributors skipped: {one_line(e)}"])
         return []
