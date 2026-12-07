@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4474,
+      "stars": 4475,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -602,7 +602,7 @@
       "homepage": "https://github.com/KernelSU-Next/KPatch-Next-Module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 546,
+      "stars": 547,
       "repo": "KernelSU-Next/KPatch-Next-Module",
       "webui": true,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 803,
+      "stars": 804,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1588,21 +1588,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.06",
+          "version": "v1.07",
           "prerelease": false,
-          "versionCode": 100600,
-          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.06/VD-Installer-v1.06-universal.zip",
-          "changelog": "**Full Changelog**: https://github.com/VD171/VD-Installer/compare/v1.05.1...v1.06\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.06",
-          "size": 4095082,
-          "sha256": "06079f4a4f16712ca3ae25d53ad7231f8639b52ed320be9c273847aa5e02e6ce",
-          "timestamp": 1796297270000,
+          "versionCode": 100700,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.07/VD-Installer-v1.07-universal.zip",
+          "changelog": "- The Play Protect verifier view now spots a leftover setting from an earlier change and offers to restore the stock default, your choice and never automatic.\n- A detached install reattaches its progress card when you reopen the WebUI, instead of showing an empty one.\n- Backgrounded installs are more resilient: they survive low memory, always clean up their staging, and take a cross-tool lock so two tools never clash while mounting a system app.\n- Setting or clearing a package's install source now targets that exact package, never a lookalike name.\n- All 22 languages updated for the new strings.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.07",
+          "size": 4101372,
+          "sha256": "06a8d85c176e90d872bd941cfad440ab7170ad3b16308d9cc6db4ee217c2d5c2",
+          "timestamp": 1796672357000,
           "assets": [
             {
-              "name": "VD-Installer-v1.06-universal.zip",
-              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.06/VD-Installer-v1.06-universal.zip",
-              "size": 4095082,
-              "sha256": "06079f4a4f16712ca3ae25d53ad7231f8639b52ed320be9c273847aa5e02e6ce"
+              "name": "VD-Installer-v1.07-universal.zip",
+              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.07/VD-Installer-v1.07-universal.zip",
+              "size": 4101372,
+              "sha256": "06a8d85c176e90d872bd941cfad440ab7170ad3b16308d9cc6db4ee217c2d5c2"
             }
           ]
         }
