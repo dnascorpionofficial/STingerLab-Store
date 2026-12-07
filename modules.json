@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 465,
+      "stars": 466,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -528,7 +528,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4467,
+      "stars": 4468,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 502,
+      "stars": 503,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
