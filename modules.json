@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13501,
+      "stars": 13502,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1805,21 +1805,21 @@
       "webui": false,
       "versions": [
         {
-          "version": "1.238 (238-349f5c6-release)",
+          "version": "1.239 (239-89c1e48-release)",
           "prerelease": false,
-          "versionCode": 238,
-          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v238/FuseHide-1.238_238-349f5c6-release.zip",
-          "changelog": "# FuseHide 1.238\n\n- **Version:** `1.238`\n- **VersionCode:** `238`\n- **Commit:** [`349f5c6`](https://github.com/XiaoTong6666/FuseHide/commit/349f5c65eef80f455de5a01913b6fd0c913d7ce7)\n- **Build time:** `5m 04s`\n\n## Assets\n\n- `FuseHide_v238.apk`\n- `FuseHide_Debug_v238.apk`\n- `FuseHide-1.238_238-349f5c6-release.zip`\n\n## SHA256\n\n- Release: `35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c`\n- Debug: `0a4dcbbf56a23c2354f3062b59c033cc4b338e32cac601b4e9c5acff96c4505a`\n- Zygisk release: `35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c`\n\n## Message\n\n```text\nfix(fuse): correct snapshot caching, reply lifetimes and directory ordering, Meow\n\n```",
-          "changelogUrl": "https://github.com/XiaoTong6666/FuseHide/releases/tag/v238",
+          "versionCode": 239,
+          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v239/FuseHide-1.239_239-89c1e48-release.zip",
+          "changelog": "# FuseHide 1.239\n\n- **Version:** `1.239`\n- **VersionCode:** `239`\n- **Commit:** [`89c1e48`](https://github.com/XiaoTong6666/FuseHide/commit/89c1e486b4443282f5c2e6233a92f441fb536202)\n- **Build time:** `5m 16s`\n\n## Assets\n\n- `FuseHide_v239.apk`\n- `FuseHide_Debug_v239.apk`\n- `FuseHide-1.239_239-89c1e48-release.zip`\n\n## SHA256\n\n- Release: `c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4`\n- Debug: `9e7845a6f950b29cdcf10dfec0057739de6cb6d9b6b34744d2fbd051aace34fe`\n- Zygisk release: `c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4`\n\n## Message\n\n```text\nRevert \"fix(fuse): correct snapshot caching, reply lifetimes and directory ordering, Meow\"\n\nThis reverts commit 349f5c65eef80f455de5a01913b6fd0c913d7ce7.\n\n```",
+          "changelogUrl": "https://github.com/XiaoTong6666/FuseHide/releases/tag/v239",
           "size": 7432730,
-          "sha256": "35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c",
-          "timestamp": 1796644080000,
+          "sha256": "c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4",
+          "timestamp": 1796713538000,
           "assets": [
             {
-              "name": "FuseHide-1.238_238-349f5c6-release.zip",
-              "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v238/FuseHide-1.238_238-349f5c6-release.zip",
+              "name": "FuseHide-1.239_239-89c1e48-release.zip",
+              "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v239/FuseHide-1.239_239-89c1e48-release.zip",
               "size": 7432730,
-              "sha256": "35b726d6d9ec1c088c232aae2139e4cc780fb2c1c12a3a63cebf73c808f5fb2c"
+              "sha256": "c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4"
             }
           ]
         }
