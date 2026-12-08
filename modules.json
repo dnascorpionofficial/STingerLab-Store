@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4213,
+      "stars": 4214,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1247,7 +1247,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 511,
+      "stars": 512,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
