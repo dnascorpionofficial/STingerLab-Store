@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 2996,
+      "stars": 2995,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 35,
+      "stars": 36,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 329,
+      "stars": 330,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -774,7 +774,7 @@
       "homepage": "https://github.com/vincentng295/Magic_V2Ray",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 90,
+      "stars": 91,
       "repo": "vincentng295/Magic_V2Ray",
       "webui": false,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 499,
+      "stars": 500,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 851,
+      "stars": 852,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13509,
+      "stars": 13510,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
