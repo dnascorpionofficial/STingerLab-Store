@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 16,
+      "stars": 18,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4213,
+      "stars": 4214,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
