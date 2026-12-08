@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2887,
+      "stars": 2888,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13505,
+      "stars": 13506,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
