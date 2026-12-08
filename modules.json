@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 38,
+      "stars": 39,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 502,
+      "stars": 503,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
