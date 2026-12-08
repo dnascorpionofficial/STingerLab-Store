@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 807,
+      "stars": 809,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4760,
+      "stars": 4761,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
