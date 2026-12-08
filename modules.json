@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2889,
+      "stars": 2890,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1530,21 +1530,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.16.1",
+          "version": "v1.16.2",
           "prerelease": false,
-          "versionCode": 20,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip",
-          "changelog": "- Maintenance release: no functional changes.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.1",
-          "size": 4812447,
-          "sha256": "a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7",
-          "timestamp": 1795971578000,
+          "versionCode": 101602,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip",
+          "changelog": "- The diagnostics export now reports the real \"fresh in the last 30 days\" capability-cache count instead of always showing the total.\n- Clearing the Wallet security check now keeps the file's original owner and permissions, so it works reliably on stricter ROMs.\n- Reading your data is faster: each database is copied once per refresh instead of once per query.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.2",
+          "size": 4812700,
+          "sha256": "6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
+          "timestamp": 1796762358000,
           "assets": [
             {
-              "name": "VDGoogle-WebUI-v1.16.1.zip",
-              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.1/VDGoogle-WebUI-v1.16.1.zip",
-              "size": 4812447,
-              "sha256": "a85e5c58d8a45fe74c234a9bdee222a9dc0e5d87a3dfb1cecc85b8d47e736de7"
+              "name": "VDGoogle-WebUI-v1.16.2.zip",
+              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip",
+              "size": 4812700,
+              "sha256": "6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4"
             }
           ]
         }
