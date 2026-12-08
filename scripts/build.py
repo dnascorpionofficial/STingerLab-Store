@@ -44,6 +44,7 @@ NAME_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 NUMBER = re.compile(r"^\s*\d+[.)]\s+")
 NOT_A_MODULE = re.compile(r"(^|[-_.\s])(source|sources|src|symbols?|mapping|samples?)([-_.\s]|$)", re.I)
 ARM64 = re.compile(r"arm64|aarch64", re.I)
+DEBUG = re.compile(r"debug", re.I)
 
 MODULE_KEYS = (
     "id", "name", "author", "description", "icon", "homepage", "license",
@@ -387,6 +388,15 @@ def inspect_zip(asset):
     return result
 
 
+def is_debug(name):
+    return bool(DEBUG.search(name))
+
+
+def debug_last(assets):
+    flags = [is_debug(a.get("name", "")) for a in assets]
+    return flags == sorted(flags)
+
+
 def select_module_zips(zips, repo, inspect=inspect_zip):
     zips = zips[:MAX_ASSETS]
     if len(zips) == 1:
@@ -407,7 +417,7 @@ def select_module_zips(zips, repo, inspect=inspect_zip):
             note_skip(repo, a)
             continue
         found.append((a, sha, props, icon, webui))
-    return found
+    return sorted(found, key=lambda item: is_debug(item[0]["name"]))
 
 
 def release_zips(rel):
@@ -501,6 +511,8 @@ def reusable(old, zips, repo):
     if not old or "webui" not in old or not old.get("versions"):
         return None
     saved = old["versions"][0]
+    if not debug_last(saved.get("assets", [])):
+        return None
     cand = next((a for a in zips[:MAX_ASSETS] if a["browser_download_url"] == saved.get("zipUrl")), None)
     if not cand:
         return None
@@ -594,7 +606,10 @@ def split_module(repo, info, category, rel, group):
 
 
 def reusable_split(olds, zips, repo):
-    if len(olds) < 2 or not all(o.get("split") and "webui" in o and o.get("versions") for o in olds):
+    if len(olds) < 2 or not all(
+        o.get("split") and "webui" in o and o.get("versions") and debug_last(o["versions"][0].get("assets", []))
+        for o in olds
+    ):
         return False
     saved = {
         (a.get("zipUrl"), a.get("size", 0), a.get("sha256"))
