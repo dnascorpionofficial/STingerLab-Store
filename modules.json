@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1050,
+      "stars": 1051,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -1133,7 +1133,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 515,
+      "stars": 516,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4214,
+      "stars": 4213,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1247,7 +1247,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 509,
+      "stars": 510,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
