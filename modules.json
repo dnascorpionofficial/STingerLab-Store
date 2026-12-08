@@ -222,24 +222,24 @@
           "version": "v2.3.1 (3155-09ecb3e1-LyraVoid-Cofflon)",
           "prerelease": false,
           "versionCode": 3155,
-          "zipUrl": "https://github.com/LyraVoid/Cofflon/releases/download/v2.3.1/Cofflon-v2.3.1-3155-Debug.zip",
+          "zipUrl": "https://github.com/LyraVoid/Cofflon/releases/download/v2.3.1/Cofflon-v2.3.1-3155-Release.zip",
           "changelog": "# 🎉 Cofflon 2.3.1 🎉\n\nCofflon 2.3.1 puts the module list in line with the rest of the manager: the large title now scrolls away, and a module that is not running looks like one.\n\n### 📋 The module list\n*   Scrolling collapses the title the way every other page does, and the search field stays where it was.\n*   A module that is off reads as secondary throughout — icon, name, version and summary — so the row itself answers \"is this running\" without reading the switch.\n*   Every ordering keeps running modules first; the sort you pick decides the order inside each group.\n*   Incompatible modules and ones that failed to load stay in the error colour, so \"off\" and \"broken\" do not look alike.\n\n---\n\n*Please report what breaks, with the debug build that shows it.*",
           "changelogUrl": "https://github.com/LyraVoid/Cofflon/releases/tag/v2.3.1",
-          "size": 30377781,
-          "sha256": "6ec9091ec9445949cd479babe78f14e84c45399a6d2e6d25de2236ae7a86c271",
+          "size": 7306823,
+          "sha256": "9bd05900d7100fe98ddaeec86c07040e82ec25189e13b577b07d0e52391e3866",
           "timestamp": 1796678384000,
           "assets": [
-            {
-              "name": "Cofflon-v2.3.1-3155-Debug.zip",
-              "zipUrl": "https://github.com/LyraVoid/Cofflon/releases/download/v2.3.1/Cofflon-v2.3.1-3155-Debug.zip",
-              "size": 30377781,
-              "sha256": "6ec9091ec9445949cd479babe78f14e84c45399a6d2e6d25de2236ae7a86c271"
-            },
             {
               "name": "Cofflon-v2.3.1-3155-Release.zip",
               "zipUrl": "https://github.com/LyraVoid/Cofflon/releases/download/v2.3.1/Cofflon-v2.3.1-3155-Release.zip",
               "size": 7306823,
               "sha256": "9bd05900d7100fe98ddaeec86c07040e82ec25189e13b577b07d0e52391e3866"
+            },
+            {
+              "name": "Cofflon-v2.3.1-3155-Debug.zip",
+              "zipUrl": "https://github.com/LyraVoid/Cofflon/releases/download/v2.3.1/Cofflon-v2.3.1-3155-Debug.zip",
+              "size": 30377781,
+              "sha256": "6ec9091ec9445949cd479babe78f14e84c45399a6d2e6d25de2236ae7a86c271"
             }
           ]
         }
@@ -398,24 +398,24 @@
           "version": "v3.0.0",
           "prerelease": false,
           "versionCode": 30000,
-          "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v3.0.0/dirtysepbypass-debug.zip",
+          "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v3.0.0/dirtysepbypass.zip",
           "changelog": "## What's New\n\nFully defeats DirtySepolicy v2.2, which rewrote its detection to bypass libselinux entirely and query the kernel's SELinux filesystem directly.\n\n### New interception layer\n\n- **`/sys/fs/selinux/access`** — intercepts write+read to mask framework allow rules from kernel access vector decisions, and rewrites `seqno` to 1 to defeat the new `avdSeqNo` policy-reload detection\n- **`/sys/fs/selinux/status`** — patches `sequence` and `policyload` fields to clean-boot values (kernel-version-aware: < 6.10 vs >= 6.10)\n- **`read` + `pread64` hooks** — new hooks to intercept and modify kernel responses in-flight\n- **Numeric resolution via sysfs** — resolves class/perm IDs by reading `/sys/fs/selinux/class/` directly, no longer depends on libselinux symbols\n\n### Robustness\n\n- Handles fd reuse when `close()` bypasses PLT hooks (common on some Android versions)\n- Covers additional selinuxfs query files (`create`, `member`, `relabel`, `user`, `validatetrans`) that could be used for future context-existence probing\n- Matches `/proc/*/attr/*` broadly (covers `thread-self`, explicit PIDs, all attr files)\n- Supports both `/sys/fs/selinux/` and legacy `/selinux/` mount points\n- Libselinux API hooks retained as defense-in-depth for older detectors\n\n### Install\n\nFlash `dirtysepbypass.zip` via Magisk app or:\n```sh\nsu -c \"magisk --install-module /sdcard/dirtysepbypass.zip\"\nsu -c reboot\n```",
           "changelogUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/tag/v3.0.0",
-          "size": 12369,
-          "sha256": "b970ff7a46227fad84659309f80d82a79ca5fd187a14019acaa6d00944cc43a5",
+          "size": 11133,
+          "sha256": "0b026e67178c5202dedbf9ee23d3aa039471e131ed1c7cf6d7b2a8b3faa19ca1",
           "timestamp": 1780191328000,
           "assets": [
-            {
-              "name": "dirtysepbypass-debug.zip",
-              "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v3.0.0/dirtysepbypass-debug.zip",
-              "size": 12369,
-              "sha256": "b970ff7a46227fad84659309f80d82a79ca5fd187a14019acaa6d00944cc43a5"
-            },
             {
               "name": "dirtysepbypass.zip",
               "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v3.0.0/dirtysepbypass.zip",
               "size": 11133,
               "sha256": "0b026e67178c5202dedbf9ee23d3aa039471e131ed1c7cf6d7b2a8b3faa19ca1"
+            },
+            {
+              "name": "dirtysepbypass-debug.zip",
+              "zipUrl": "https://github.com/flipphoneguy/DirtySepolicy_Bypass/releases/download/v3.0.0/dirtysepbypass-debug.zip",
+              "size": 12369,
+              "sha256": "b970ff7a46227fad84659309f80d82a79ca5fd187a14019acaa6d00944cc43a5"
             }
           ]
         }
@@ -576,24 +576,24 @@
           "version": "oss-177",
           "prerelease": false,
           "versionCode": 7304660,
-          "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-debug.zip",
+          "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
           "changelog": "Publish oss-177 release (#183) with Crowdin updates (#188)\n\nChangelog:\n\n- Fix Android 17 QPR3 Beta 4 support\n- Check and fix issues in whole project\n- Add extra settings per-app (you don't need to create settings templates for any app-specific settings anymore, such as android_id)\n- Apply reworks on in-app icons\n- Improve logging performance a bit\n- Cleanup whole project for unused resources\n- Other fixes, improvements and new bugs (?)\n\n---------\n\nCo-Authored-By: ymuuuu <168992349+ymuuuu@users.noreply.github.com>\nCo-authored-by: 由风 <youfeng11@outlook.com>\nCo-authored-by: Dev4Mod <wellingtonmods@gmail.com>",
           "changelogUrl": "https://github.com/frknkrc44/HMA-OSS/releases/tag/oss-177",
-          "size": 10425736,
-          "sha256": "0303d37a7cd02dcbe18e90e72843851a885f9ac9a1bd470434957c03df839120",
+          "size": 2597526,
+          "sha256": "fad6d3224398f09ad2fbbd52ee5328b9b38fc6ad65d751cb6a8e8acfec1fd770",
           "timestamp": 1795034400000,
           "assets": [
-            {
-              "name": "HMA-OSS-ZYGISK-oss-177-debug.zip",
-              "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-debug.zip",
-              "size": 10425736,
-              "sha256": "0303d37a7cd02dcbe18e90e72843851a885f9ac9a1bd470434957c03df839120"
-            },
             {
               "name": "HMA-OSS-ZYGISK-oss-177-release.zip",
               "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
               "size": 2597526,
               "sha256": "fad6d3224398f09ad2fbbd52ee5328b9b38fc6ad65d751cb6a8e8acfec1fd770"
+            },
+            {
+              "name": "HMA-OSS-ZYGISK-oss-177-debug.zip",
+              "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-debug.zip",
+              "size": 10425736,
+              "sha256": "0303d37a7cd02dcbe18e90e72843851a885f9ac9a1bd470434957c03df839120"
             }
           ]
         }
@@ -684,24 +684,24 @@
           "version": "v2.0.1 (7371)",
           "prerelease": false,
           "versionCode": 7371,
-          "zipUrl": "https://github.com/silvzr/LSP-IrenaX/releases/download/v2.0.1/LSPosed-v2.0.1-7371-IrenaX-debug.zip",
+          "zipUrl": "https://github.com/silvzr/LSP-IrenaX/releases/download/v2.0.1/LSPosed-v2.0.1-7371-IrenaX-release.zip",
           "changelog": "This marks the first release of this fork, so I'll do a small recap of its features and differences compared to [Ireina LSPosed](https://github.com/re-zero001/LSPosed-Irena).\n\nFirst of all, it includes all the hiding related mechanisms of the archived [ReLSPosed](https://github.com/ThePedroo/ReLSPosed), which are still perfectly working to this day and ensure no leakage given that your root enviroment is up to date (or you could be affected by detections such as having a [dirty sepolicy](https://github.com/LSPosed/DirtySepolicy)).\n\nAs the second most important thing there's the recently added (see #5) support for API 101 while keeping API 100 compatibility, an exclusive of this fork that ensures EOL modules will continue to work while also making possible to use the newest ones. This also reflects the version number, which from now on will mirror the latest API supported plus API 100 (that's why it doesn't reflect the 2.0.0 versioning from upstream).\n\nFinally there are many QoL features, both taken from other forks and coded by myself, which are all listed in the commit history, have fun finding them!\n\nI also want to thank all the contributors for their help, without them this fork would be meaningless. If you're still reading this know that PRs are absolutely appreciated, feel free to submit them if you find something to be added or improved.\n\n## What's Changed\n* Try to fix Android 17 support by @frknkrc44 in https://github.com/silvzr/LSP-IrenaX/pull/1\n* Replace LSPlt with PLTI by @ThePedroo in https://github.com/silvzr/LSP-IrenaX/pull/2\n* Improve ELF base lookup by @ThePedroo in https://github.com/silvzr/LSP-IrenaX/pull/3\n* Adds support for modules built against libxposed API  101 and keep compatibility for API 100 modules by @dazui-py in https://github.com/silvzr/LSP-IrenaX/pull/5\n\n## New Contributors\n* @frknkrc44 made their first contribution in https://github.com/silvzr/LSP-IrenaX/pull/1\n* @ThePedroo made their first contribution in https://github.com/silvzr/LSP-IrenaX/pull/2\n* @dazui-py made their first contribution in https://github.com/silvzr/LSP-IrenaX/pull/5\n\n**Full Changelog**: https://github.com/silvzr/LSP-IrenaX/commits/v2.0.1",
           "changelogUrl": "https://github.com/silvzr/LSP-IrenaX/releases/tag/v2.0.1",
-          "size": 14346210,
-          "sha256": "65d81354cc0030562deec016cf34cc67645f839a182fe4c27eb386acb36383f7",
+          "size": 3932472,
+          "sha256": "99e7aaf54dda0e6fa746c55613483a80620174f255dd05e102713778a9966d2f",
           "timestamp": 1788626994000,
           "assets": [
-            {
-              "name": "LSPosed-v2.0.1-7371-IrenaX-debug.zip",
-              "zipUrl": "https://github.com/silvzr/LSP-IrenaX/releases/download/v2.0.1/LSPosed-v2.0.1-7371-IrenaX-debug.zip",
-              "size": 14346210,
-              "sha256": "65d81354cc0030562deec016cf34cc67645f839a182fe4c27eb386acb36383f7"
-            },
             {
               "name": "LSPosed-v2.0.1-7371-IrenaX-release.zip",
               "zipUrl": "https://github.com/silvzr/LSP-IrenaX/releases/download/v2.0.1/LSPosed-v2.0.1-7371-IrenaX-release.zip",
               "size": 3932472,
               "sha256": "99e7aaf54dda0e6fa746c55613483a80620174f255dd05e102713778a9966d2f"
+            },
+            {
+              "name": "LSPosed-v2.0.1-7371-IrenaX-debug.zip",
+              "zipUrl": "https://github.com/silvzr/LSP-IrenaX/releases/download/v2.0.1/LSPosed-v2.0.1-7371-IrenaX-debug.zip",
+              "size": 14346210,
+              "sha256": "65d81354cc0030562deec016cf34cc67645f839a182fe4c27eb386acb36383f7"
             }
           ]
         }
@@ -854,27 +854,27 @@
       "webui": false,
       "versions": [
         {
-          "version": "v2.4 (289-08080ef-debug)",
+          "version": "v2.4 (289-08080ef-release)",
           "prerelease": false,
           "versionCode": 289,
-          "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-debug.zip",
+          "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-release.zip",
           "changelog": "## 🚀 v2.4 - Android 17 & Device Compatibility 🚀\n\nThis release adds Android 17 support and resolves injection failures across a range of device, kernel, and emulator configurations.\n\n### 📱 Android 17\n*   **Zygote Signatures**: Added the reworked app-specialize signatures for Android 17 (`useFifoUi`, and `cgroupUid` on QPR2) and GrapheneOS 17 (relocated `extraLongArgs`); outdated signatures previously left app processes uninjected. Unresolved signatures are now logged rather than skipped silently.\n*   **ProtectedData Symbols**: Added a fallback for the `ProtectedData` (de-)constructor symbols absent on the Android 17 preview.\n\n### 🖥 Device & Kernel Compatibility\n*   **ARMv9 BTI**: Cleared the stale `PSTATE.BTYPE` before remote calls, fixing a SIGILL on `dlopen` via ptrace on BTI-enabled hardware such as the Pixel 10 Pro XL.\n*   **Nested Zygote Startup**: Added hierarchical tracing through stub processes for `init → stub_zygote → zygote` boot chains, such as some VR headsets.\n*   **Emulators**: Updated the SELinux policy to permit reading the mount namespace, fixing root-process namespace updates under AVD (qemu) emulators.\n*   **Stack Guard Pages**: Skipped non-readable guard pages when scanning the main stack, fixing a SIGSEGV during system server fork on kernels that report the guard page inside the stack region.\n\n### 🔒 Root & Mounting\n*   **KernelSU Unmount**: Disabled KernelSU's in-kernel `kernel_umount`; NeoZygisk now performs module unmounting itself.\n*   **Isolated Processes**: Skipped module loading and process-flag retrieval for isolated processes when the daemon is unreachable.",
           "changelogUrl": "https://github.com/JingMatrix/NeoZygisk/releases/tag/v2.4",
-          "size": 4550312,
-          "sha256": "7003d07321c910de8d2e7bb7aff745498598c53292a3dff1489ac20336c10b4c",
+          "size": 2401208,
+          "sha256": "93a1425c67bb89f58a0dcb9fc823ec93f6472214f221e667a70b67c6a6e061a1",
           "timestamp": 1786215827000,
           "assets": [
-            {
-              "name": "NeoZygisk-v2.4-289-debug.zip",
-              "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-debug.zip",
-              "size": 4550312,
-              "sha256": "7003d07321c910de8d2e7bb7aff745498598c53292a3dff1489ac20336c10b4c"
-            },
             {
               "name": "NeoZygisk-v2.4-289-release.zip",
               "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-release.zip",
               "size": 2401208,
               "sha256": "93a1425c67bb89f58a0dcb9fc823ec93f6472214f221e667a70b67c6a6e061a1"
+            },
+            {
+              "name": "NeoZygisk-v2.4-289-debug.zip",
+              "zipUrl": "https://github.com/JingMatrix/NeoZygisk/releases/download/v2.4/NeoZygisk-v2.4-289-debug.zip",
+              "size": 4550312,
+              "sha256": "7003d07321c910de8d2e7bb7aff745498598c53292a3dff1489ac20336c10b4c"
             }
           ]
         }
@@ -999,24 +999,24 @@
           "version": "1.3.0-7742865",
           "prerelease": false,
           "versionCode": 182,
-          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-debug-arm64-v8a-1.3.0-7742865.zip",
+          "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-release-arm64-v8a-1.3.0-7742865.zip",
           "changelog": "## What's changed\n\nThis release migrates OMK and the injector from `rsbinder` to Android's native Binder runtime. Binder objects, Parcels, and private Unix-socket RPC now use the device's Binder libraries, with shared interfaces generated by the official Android SDK Rust AIDL backend. Android 13 or above is now required.\n\nKeystore interception now runs through native Binder callbacks and generated AIDL dispatchers. The ioctl hook redirects validated local receivers and tracks transaction lifetimes, replacing the previous manual Parcel parsing, reply rewriting, and operation-publication machinery. Caller UID, PID, and SELinux identity, transaction flags, interface metadata, and one-way calls follow the native dispatch path, with version-specific handling for older framework layouts and KeyMint parameter decoding.\n\nLive security-level handles now follow the current caller filter and per-method intercept settings, returning to System when interception is disabled or the caller is no longer selected. Existing OMK operations remain bound to the RPC session that created them. RPC connection recovery now runs in the background and publishes the main, auth-token, and lifecycle connections together. Ordinary requests remain on System while connections are unavailable or confirmed stale, and OMK routing resumes after recovery. Calls already dispatched to OMK preserve its business errors and actual Binder failures without synthetic middleware error codes.\n\nAuthentication tokens now retain their original System MAC when received and cached. Before an OMK operation uses a token, System KeyMint verifies the MAC and OMK translates it for its own KeyMint. Successful translation is cached per operation for subsequent AAD, update, and finish calls, and translation failures trigger operation cleanup. The existing `force_skip_system_biometric_hat_verification` switch remains the explicit MAC-verification bypass.\n\nSystem HAT verification now supports KeyMint devices exposed through `android.security.compat`, explicitly requests SHA-256 for HMAC verifier operations, and preserves authentication failures instead of collapsing them into a generic system error. Cached verifier keys are regenerated only when invalid or requiring an upgrade.\n\nPayload fd handoff and remote-call cleanup were tightened, dependencies were updated, and builds now require Android SDK Build Tools 37.0.0 for AIDL generation.\n\n## Attestation\n\n- https://github.com/qwq233/OhMyKeymint/attestations/70519211\n\n**Full Changelog**: https://github.com/qwq233/OhMyKeymint/compare/1.2.6-9069c6c...1.3.0-7742865",
           "changelogUrl": "https://github.com/qwq233/OhMyKeymint/releases/tag/1.3.0-7742865",
-          "size": 10500050,
-          "sha256": "22ce52f30d81bf4eb79a9db8f1c67ab05a7ec07cee0632ef1061e345b297e461",
+          "size": 4511524,
+          "sha256": "8991387df497c2b0feb1a61f101d1cfc5513a859c54633358a45ef65a642d8c8",
           "timestamp": 1795339529000,
           "assets": [
-            {
-              "name": "OhMyKeymint-debug-arm64-v8a-1.3.0-7742865.zip",
-              "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-debug-arm64-v8a-1.3.0-7742865.zip",
-              "size": 10500050,
-              "sha256": "22ce52f30d81bf4eb79a9db8f1c67ab05a7ec07cee0632ef1061e345b297e461"
-            },
             {
               "name": "OhMyKeymint-release-arm64-v8a-1.3.0-7742865.zip",
               "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-release-arm64-v8a-1.3.0-7742865.zip",
               "size": 4511524,
               "sha256": "8991387df497c2b0feb1a61f101d1cfc5513a859c54633358a45ef65a642d8c8"
+            },
+            {
+              "name": "OhMyKeymint-debug-arm64-v8a-1.3.0-7742865.zip",
+              "zipUrl": "https://github.com/qwq233/OhMyKeymint/releases/download/1.3.0-7742865/OhMyKeymint-debug-arm64-v8a-1.3.0-7742865.zip",
+              "size": 10500050,
+              "sha256": "22ce52f30d81bf4eb79a9db8f1c67ab05a7ec07cee0632ef1061e345b297e461"
             }
           ]
         }
@@ -1175,24 +1175,24 @@
           "version": "v1.0.2 (7211)",
           "prerelease": false,
           "versionCode": 7211,
-          "zipUrl": "https://github.com/ThePedroo/ReLSPosed/releases/download/v1.0.2/ReLSPosed-v1.0.2-7211-zygisk-debug.zip",
+          "zipUrl": "https://github.com/ThePedroo/ReLSPosed/releases/download/v1.0.2/ReLSPosed-v1.0.2-7211-zygisk-release.zip",
           "changelog": "# ReLSPosed\n\n- This module includes hardened code for dex2oat and injection related code.\n\n# Added\n\n- https://github.com/ThePedroo/ReLSPosed/commit/c01a09d5118f41ee8caca5ab0ce54ea9de74f750 Injection hardening\n- https://github.com/ThePedroo/ReLSPosed/commit/d1571e5c2e8cc1c3cabb8e7cdea21a621f6c3545 Missing callers to deoptimize\n- https://github.com/ThePedroo/ReLSPosed/commit/bee493b543a892b63bc4cf3aad5464ec755b7008 Injection hardening toggle\n- https://github.com/ThePedroo/ReLSPosed/commit/fd06f02251f2f905035b6d51f3dbf5a37bbb8f93 \"Use recommended targets\" button\n- https://github.com/ThePedroo/ReLSPosed/commit/6646dfc1970f986ced8e0fb7d114ebc88922f292 KernelSU with `ioctl` supercall support\n- https://github.com/ThePedroo/ReLSPosed/commit/aa363dc330beb5f389e702dc8d731c385bf0876a `updateJson`\n- https://github.com/ThePedroo/ReLSPosed/commit/c04afe83018faa53a1126b90e446c37b9861e0fd `dl_iterate_phdr` fallback for finding libs\n- https://github.com/ThePedroo/ReLSPosed/commit/9cf8e30f00d559f5448dddb0f96698fd6e047f9c Android 10 support in dex2oat hardening\n- https://github.com/ThePedroo/ReLSPosed/commit/1dcbf527efa15c96a2e1f323a7b34631c860d3b2 `atexit` detection bypass\n\n# Updated\n\n- https://github.com/ThePedroo/ReLSPosed/commit/8b5c3c6c6fd4b8c8beae339046e376c34f59e7e9 Links in MD files\n- https://github.com/ThePedroo/ReLSPosed/commit/7700eafdf0059f7d2e5e993abeeb6392cc0c9b27 libxposed, sepolicy\n- https://github.com/ThePedroo/ReLSPosed/commit/aa363dc330beb5f389e702dc8d731c385bf0876a Project's name in the codebase\n\n# Improved\n\n- https://github.com/ThePedroo/ReLSPosed/commit/219d2df0f1be6748cc81ae8585569264626d3939 Parse KSU allowlist\n\n# Fixed\n\n- https://github.com/ThePedroo/ReLSPosed/commit/219d2df0f1be6748cc81ae8585569264626d3939 `getDenylist` function\n- https://github.com/ThePedroo/ReLSPosed/commit/ee13fb18ef567b8cff06570150e0fe0e1df7fcc2 Manager not opening if `com.android.shell` is in denylist\n- https://github.com/ThePedroo/ReLSPosed/commit/6b980fd6113141f08deb5541207584f8a6c60741 dex2oat fail on system apps due to injection hardening\n- https://github.com/ThePedroo/ReLSPosed/commit/43acc1f4dee3fd91c2562dc45ee7b428cb76163f JNI memory leak in `legacy_callbacks`\n- https://github.com/ThePedroo/ReLSPosed/commit/0f7bbe6f0aea369a3041616ebe2f4ee749c35171 Invoke `dexopt` command-line\n- https://github.com/ThePedroo/ReLSPosed/commit/0f5859ecb7db9c35ad28388debc31b0725d8406e Database migration and initialization\n\n> [!IMPORTANT]\n> This module works better when used with [ReZygisk](https://github.com/PerformanC/ReZygisk)",
           "changelogUrl": "https://github.com/ThePedroo/ReLSPosed/releases/tag/v1.0.2",
-          "size": 15766046,
-          "sha256": "3fead69922dd106b0ecb40e35bc67259b0d5abf57fefc2cd9ce638b3591b509d",
+          "size": 6849209,
+          "sha256": "3ac0b9b4c9fd617fa2ba33ef756b79c69ded3bda042f4c9835b9ae1514617e06",
           "timestamp": 1769107549000,
           "assets": [
-            {
-              "name": "ReLSPosed-v1.0.2-7211-zygisk-debug.zip",
-              "zipUrl": "https://github.com/ThePedroo/ReLSPosed/releases/download/v1.0.2/ReLSPosed-v1.0.2-7211-zygisk-debug.zip",
-              "size": 15766046,
-              "sha256": "3fead69922dd106b0ecb40e35bc67259b0d5abf57fefc2cd9ce638b3591b509d"
-            },
             {
               "name": "ReLSPosed-v1.0.2-7211-zygisk-release.zip",
               "zipUrl": "https://github.com/ThePedroo/ReLSPosed/releases/download/v1.0.2/ReLSPosed-v1.0.2-7211-zygisk-release.zip",
               "size": 6849209,
               "sha256": "3ac0b9b4c9fd617fa2ba33ef756b79c69ded3bda042f4c9835b9ae1514617e06"
+            },
+            {
+              "name": "ReLSPosed-v1.0.2-7211-zygisk-debug.zip",
+              "zipUrl": "https://github.com/ThePedroo/ReLSPosed/releases/download/v1.0.2/ReLSPosed-v1.0.2-7211-zygisk-debug.zip",
+              "size": 15766046,
+              "sha256": "3fead69922dd106b0ecb40e35bc67259b0d5abf57fefc2cd9ce638b3591b509d"
             }
           ]
         }
@@ -1212,27 +1212,27 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.0.0 (515-333d423-debug)",
+          "version": "v1.0.0 (515-333d423-release)",
           "prerelease": false,
           "versionCode": 515,
-          "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-debug.zip",
+          "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip",
           "changelog": "### Removed (breaking changes)\n\n- a549f0e5ae1e0f4bb946021ad4035cf9b871292f Magisk Alpha support\n- 333d423cde1a959958d9fce380bd017cf6c1cf64 Magisk Kitsune support\n\n### Removed\n\n- 41e83aec52bdf38fbb09128f522e04e97b1dac09 0e9307bfd6fe44d055a022b99ef3e9fec17a7d20 Rust traces\n- 2814aaf67fc3993394e5b3801a4cf9a2606b63a8 futile memory mapping renaming\n- 886e2f8396979781d82983f9536b76f75373d909 all `core`  logs on `release` builds\n- 8f70a1a451aaefbb92aa869f96a86c357d22b892 `mazoku` file\n- 61ece7ee4fe6bdfdd120772026891a69e40f1bf8 ccache from workflows\n- 7993278a5f9daec3edf9e676a4b14c68b2e5a584 outdated README translations\n- 2dfa221287059b649e89bfd6776dd249f72c0e16 unnecessary `unshare` hook\n- 872ba693a1ccf8d3680d7516d3bb7e241ea9bcb4 futile maps hiding\n- 6b929078bf7dbd731246da9688b1aa1a8826652d unnecessary `purge_unused_memory`\n- 13ef3c441b86e537bc66e083b3e34e57269f60cb dc2861918c87cce596a29b814a9138e12c23bcb0 logs from left overs of debugging\n- b477393bd6a2dbe1daf46d99973842b38276bc7c unnecessary `\\n` in ReZygiskd\n- ecef7e30d92f6a4945ea470d21595f537808998e unused `WebUILicense` string\n- b6e4f27add9cc0e94f13de5ff007311ef34b5590 outdated `es-MX` WebUI translation\n- faccedfc09341bdbe25e251b813b838ad024b4f6 trailing spaces and tabs\n\n### Fixed\n\n- 5da73dd053a57f220db1017bafda74e9c6915f7e `module.prop` not being umounted properly\n- 88f1b7fdb976d2d6ff7a04b5cfd85287bfe2d44a too permissive SELinux rules leading to Permission Loopholes\n- 5d0adacf4a0d62e88a5267ec2934c1aa3e819d38 companions not starting properly\n- d498a9ab0177eb9087e7eef3978a22640f6cfaa5 Trigger module's `service.sh` in parallel\n- 3d79939d7bb30841c5f85013dfab9515fd1a4145 not finding SoList related symbols with suffix\n- c37a5b1c8e0cfa00d3cec3875e42c0281c600462 missing `status32` exit check\n- 0930c8cca4e48859706488e157a8796a7d7467d3 Magisk ReZygiskd code not checking against umount list with process name\n- d6961603fae72e0f069c408772435c801f1db62d sanitization of fds in Zygote\n- 0d60dc0ec04ef3629f4b6e4bf5ac4c60c021859b sending data to closed fd\n- 16c4d62cd83eb37e442cb37fc3d91091fcef4ca7 `solist_drop_so_path` comment\n- 57cd28111922448b4c6c36292b12286d89028e2e missing 64-bit `machikado` in unsigned builds\n- 62481ca2b6b884a7693c3a3a7a074319f9519600 wrong logic for fd closing in `libzygisk.so`\n- d455117c49435542661b91fe3da81b810eec7f22 `libzygisk.so` injection when `libdl.so` in not in `/apex/...`\n- 6261466e44c0511f4336d2459e8256f938be1e96 Zygisk module loading\n- 70697be9a5230b3e254a9df68b8cba599dbbab90 kernelland bug for `ptrace_message` leak\n- c023da0fd6a2b5e5d0b50c440dc7e0e03f723f5b `Code of Conduct` URL in templates\n- ec705fb26093702ff6af7bb63bde9edc7ebd79ef removal of all PLT hooks unconditionally\n- 57f985292efbb750c3477f4f3a590766a1f0f322 dir fd leak in ReZygiskd\n- 4f35e06ac4aad582d13d9343e15e08293063c729 `gradle` building system warnings\n- c786790b0f031dede3cc432763562f71eeea97eb Trusted CI workflow in forks\n- cd4784376edeeedd663ecca88af19108271af834 out-of-bounds write in WSA in ReZygiskd\n- d111a2dfc52b1aa74d3bf6f1c6120598c855acb6 perfetto related `zygote64` crashes\n- f9a23a2882f96dc8ccbf3f386ce05f7ee4ca303d SoInfo code give up if `find_containing_library` exists\n- a0ab02cedc16da822a5b17e37ca8a8634d731094 maps futile hiding code never reached\n- a0ab02cedc16da822a5b17e37ca8a8634d731094 not dropping SoInfo of undlclosed modules\n- b7fe7b3dbed7d7f1220119e8260de189d5be920d 48238521dfbea98ed9c63cfa5a9e2fbb50f52c74 root related mounts being leaked\n- 6c05527ffa3f6a76dbb988bda4b20bbab656b4d8 Zygisk modules not being recognized in WSA\n- fa9adcf3b5efb0f11a1ff185a59494fdd3b12025 `FORCE_DENYLIST_UNMOUNT` behavior\n- 9a3b2f4a799b80d14719ed7804b6e8f91c8d40eb KernelSU variant detection\n- b6f02b39b3410ee744432c00f15c75125dc9dca8 KernelSU Next manager runtime switch recognition\n- 90da42a10b6ec3f0e7fdbb2db2dba2d20a0d29be passing invalid address to KernelSU in `reply_ok`\n- d54cac89a7a40669f998af2d19798bc6a1c871df missing `#include` in `misc.h`\n- 38cfbb25efa6707d419f85140273d1a76f305a59 `Permission Denied` in `setns` on `3.19`- systems\n- 510e8a2de4ebba222c4ebf619b0152c41d239650 not extracting 32-bit binaries in systems using Tango\n- bf3c73d72b99f2e9fc3ee7270adcb6fc00dd00a2 not extracting binaries in some devices\n- e0ce1473dda33bd0639a529ce8f9f7b614810e20 Zygote crash when umounting preloaded files\n- 08513b17e83de87dc97ca18b1a44ca9fa4cd76f4 many memory related bugs (memory leak, fp leak, unitialized access)\n- f9fcf1c2e7c8082d166a86de6ffaf68006243a0f remote `strlen` when injecting `libzygisk.so`\n- 70805bb3902d3715ff234a9486a0fc36dac57859 misinterpreted `status.json` for Zygote in the WebUI\n- 3688df645010abc1af09ea569fe118494bc83584 inconsistency in `pre/post app specialize` for manager process\n- f6b40743257f195b9c99179dae2194a9b4d06891`magisk_uid_should_umount` SQL query\n- 83806a57e968b8177ad6c194e8f736ede8cac298 `Issue` template `yaml`\n- 6b929078bf7dbd731246da9688b1aa1a8826652d path cleanup `memset` call\n- 046a659e02ae68bd16ee39c521209831dcdff137 root mount leak in isolated services with Magisk\n- 6bd436ad33eaf4f0f348120f2e2f42b2d2fd8edc preload on some systems\n- 5b28906f927604633cbfc94088f2cf0069e47a79 munmapping the wrong region\n- 5a50a8b126e1cfed0c3bb66d702536feb1ba2413 use of deprecated `-Ofast` compiling flag\n- ecc28ed343c2c8cfecaee997b4007176c51d968e not finding PDG (Page Data Guard) symbols in some ROMs\n- 5ae9f5ba556cb0e5dae4eda3b0748557842c8c9f `Unknown` tracing state in WebUI\n- b5bd3bf9ebf47813a0886f541265661a9c37e0e5 supported ABIs recognition with Tango\n- 766db554eec31f5dc6d09d49977f38ec57a5f5c8 wrong `response` size check\n- a9c744d8b6e80674835dbe42488417b339d79ccb WebUI syntax error due to `localStorage` implementation\n- 1767ae2e8f12360a3c9ddaa352ddabb7de2341f4 7102fcd3ac1d2fa78bb3d3a76f2ffb56292a2254 failing to inject `libzygisk.so`\n- 64dbaa23f0a90161aac753dda33a72f549aacda3 stack frame corruption\n- 26570a497456e71625f2295b57440141b6b0bc26 KSU `ioctl` recognition\n- 5679ae8992ffab29001b3dd67d1bad2c01373f3b not all `libzygisk.so` mappings being file-backed\n- 86f01a978947f95ae1a7d5d10f13c837412c7176 not closing `socket_fd` in error paths\n- c9127245b07f7c81f9444df4d2591a9e2770ec73 ReZygisk not recognizing KSU manager in Private Space\n- 9f640ac9a7ba61436e850db21128aea2afc930ec improper JSON formation for `state.json`\n- ff13ff3d9664c9c77fcb36b971cb62856364d17d mismatch between ReZygiskd and ReZygisk core module list\n- 97dbff43c5b8797053d39ce1e9354d795f0c9890 path string leak in stack\n- 606ae5073c3346dde7984518ad432635975b022d syscall number register in x64 and x86\n- 29bc1618112f3add8325429e04f3e15462d2fe7b warning to disable built-in Zygisk\n- 1dec22e5c4e696964b97bfbdadb1e8b20d38f1b0 `uninstall.sh` not being executed\n- f5e69b9cfd2f6b5382b3151b422b06f384f69293 missing `rezygisk.sh` and `uninstall.sh` in `machikado` formation\n- 709cb9d0f78f38767e455246e68d7eec20b1342d error `svg` in WebUI\n- 709cb9d0f78f38767e455246e68d7eec20b1342d not functioning color to red in WebUI\n- d834427c893e916d86324187414cb63722608d52 NULL deference in `monitor_stop_reason`\n- e6661d6081adb0f4a934fc15bb0cc6ec0cfc2601 module status not being cleared on boot\n- 19c6c5d26f254021fe2e19cf305837294c7adb3a memory, fd, and logic bugs\n- 28245090b91cd4bc1a9f99ce5d24ccd14fc8b68f building system\n- 28245090b91cd4bc1a9f99ce5d24ccd14fc8b68f Tango and Android 7.1 compatibility\n- bd92fb6d989499ff5322aed5f4352b392eedb8ee general bugs\n- 91d452379fa67046207315ea9e42cb2354e5120f using `exit 0` in `customize.sh`\n- 19bb64c64bf26839a56ded14e4585f873161e8c8 exempted fds not being added to `fds_to_ignore`\n\n### Updated\n\n- 2017140e0e708717a46b34e37f88e85cc8d07832 Zygisk API to v4\n- df0f2ce5a22eeca44cadd67ac12196bea02310dd c9c15bf120b5f8f207bf881e50ddea59a71c8e47 a7917e20feb9e475df04f1482f853a97635afed6 0c7a7560306706b25b9e11c3ff3fc3026325a234 LSPlt\n- 47f230d0c2f8c9ef9cb42e8b5447f580e123c053 19952e6d0376abb1bffc1f070e115f99b6bad076 954c3a9cc50670ccf23efe0639d90571a5dcb452 afe357cf6ae905857515d87eb27dcc25a31a6794 workflows\n\n[Full release notes](https://github.com/PerformanC/ReZygisk/releases/tag/v1.0.0)",
           "changelogUrl": "https://github.com/PerformanC/ReZygisk/releases/tag/v1.0.0",
-          "size": 724828,
-          "sha256": "95d6ee49076f6aeabc865736a773f441ce4df8b8830b783c3d50d360e43f2796",
+          "size": 506334,
+          "sha256": "7904649b8dcaf2b060c3432df4fee302aeb1258da199d2b425335e82d49510e6",
           "timestamp": 1778454538000,
           "assets": [
-            {
-              "name": "ReZygisk-v1.0.0-debug.zip",
-              "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-debug.zip",
-              "size": 724828,
-              "sha256": "95d6ee49076f6aeabc865736a773f441ce4df8b8830b783c3d50d360e43f2796"
-            },
             {
               "name": "ReZygisk-v1.0.0-release.zip",
               "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-release.zip",
               "size": 506334,
               "sha256": "7904649b8dcaf2b060c3432df4fee302aeb1258da199d2b425335e82d49510e6"
+            },
+            {
+              "name": "ReZygisk-v1.0.0-debug.zip",
+              "zipUrl": "https://github.com/PerformanC/ReZygisk/releases/download/v1.0.0/ReZygisk-v1.0.0-debug.zip",
+              "size": 724828,
+              "sha256": "95d6ee49076f6aeabc865736a773f441ce4df8b8830b783c3d50d360e43f2796"
             }
           ]
         }
@@ -1320,27 +1320,27 @@
       "webui": true,
       "versions": [
         {
-          "version": "v4.0 (77-83f75fc-debug)",
+          "version": "v4.0 (77-83f75fc-release)",
           "prerelease": true,
           "versionCode": 77,
-          "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Debug.zip",
+          "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
           "changelog": "**Add `late-load` mode and improved RKP keyboxes support (#327)**\n\nBuilt from [`83f75fc`](https://github.com/JingMatrix/TEESimulator/commit/83f75fceda18c771052a8066723881c8dab955b6) by [run 46510451155](https://github.com/JingMatrix/TEESimulator/actions/runs/46510451155).\n\nA canary — the current state of `dev`, tested by CI and nothing else, published as a\nprerelease so it can be downloaded (and flashed from the WebUI) without a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `…-Debug.zip` | Chasing a bug — far more logging. |\n| `…-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
           "changelogUrl": "https://github.com/JingMatrix/TEESimulator/releases/tag/canary-77",
-          "size": 36758319,
-          "sha256": "b9421395109a9eb276853b7aeecea5733546ab2e700f25ac000dfa50a0d2f411",
+          "size": 18262223,
+          "sha256": "797eb316c6a7e1495e96756b3a8f979d1b1e06fcaf3c911c1ef144a0f7fc578f",
           "timestamp": 1796072452000,
           "assets": [
-            {
-              "name": "TEESimulator-v4.0-77-83f75fc-Debug.zip",
-              "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Debug.zip",
-              "size": 36758319,
-              "sha256": "b9421395109a9eb276853b7aeecea5733546ab2e700f25ac000dfa50a0d2f411"
-            },
             {
               "name": "TEESimulator-v4.0-77-83f75fc-Release.zip",
               "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Release.zip",
               "size": 18262223,
               "sha256": "797eb316c6a7e1495e96756b3a8f979d1b1e06fcaf3c911c1ef144a0f7fc578f"
+            },
+            {
+              "name": "TEESimulator-v4.0-77-83f75fc-Debug.zip",
+              "zipUrl": "https://github.com/JingMatrix/TEESimulator/releases/download/canary-77/TEESimulator-v4.0-77-83f75fc-Debug.zip",
+              "size": 36758319,
+              "sha256": "b9421395109a9eb276853b7aeecea5733546ab2e700f25ac000dfa50a0d2f411"
             }
           ]
         }
@@ -1665,24 +1665,24 @@
           "version": "v2.2 (3120-7afa2b83-JingMatrix-Vector)",
           "prerelease": true,
           "versionCode": 3120,
-          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Debug.zip",
+          "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
           "changelog": "**Update dependencies and rebase LSPlant (#1111)**\n\nBuilt from [`7afa2b83`](https://github.com/JingMatrix/Vector/commit/7afa2b83a37c53403fb06b95045e5875344dd52c) by [run 46513092358](https://github.com/JingMatrix/Vector/actions/runs/46513092358).\n\nThis is a canary: the current state of `master`, tested by CI and nothing else. It is\npublished here rather than left as a workflow artifact so that it can be downloaded\nwithout a GitHub account.\n\n| Build | Use it when |\n| :-- | :-- |\n| `Vector-v2.2-3120-Debug.zip` | You are chasing a bug. Far more logging, and the build maintainers ask for in reports. |\n| `Vector-v2.2-3120-Release.zip` | You just want the newest code. |\n\nOnly the five most recent canaries are kept.",
           "changelogUrl": "https://github.com/JingMatrix/Vector/releases/tag/canary-3120",
-          "size": 35029906,
-          "sha256": "a736f49293b1cf7f1879115ba8c47adf27db27feddf8c923737ef2956b612e20",
+          "size": 7534147,
+          "sha256": "9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d",
           "timestamp": 1796073316000,
           "assets": [
-            {
-              "name": "Vector-v2.2-3120-Debug.zip",
-              "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Debug.zip",
-              "size": 35029906,
-              "sha256": "a736f49293b1cf7f1879115ba8c47adf27db27feddf8c923737ef2956b612e20"
-            },
             {
               "name": "Vector-v2.2-3120-Release.zip",
               "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Release.zip",
               "size": 7534147,
               "sha256": "9853d20e2a1c820a5516613933ef0999c9a6547806dc4f4294e3188a18e0601d"
+            },
+            {
+              "name": "Vector-v2.2-3120-Debug.zip",
+              "zipUrl": "https://github.com/JingMatrix/Vector/releases/download/canary-3120/Vector-v2.2-3120-Debug.zip",
+              "size": 35029906,
+              "sha256": "a736f49293b1cf7f1879115ba8c47adf27db27feddf8c923737ef2956b612e20"
             }
           ]
         }
