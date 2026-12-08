@@ -254,7 +254,7 @@
       "homepage": "https://github.com/VD171/COPG-VD",
       "license": "AGPL-3.0",
       "category": "Spoofs",
-      "stars": 190,
+      "stars": 191,
       "repo": "VD171/COPG-VD",
       "webui": true,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2704,
+      "stars": 2705,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1389,7 +1389,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3582,
+      "stars": 3583,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1737,21 +1737,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.5.1-10175",
+          "version": "v0.5.1-10176",
           "prerelease": false,
-          "versionCode": 10175,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47998444372/YukiZygisk-v0.5.1-10175-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10175`\n- Version code: `10175`\n- Ref: `main`\n- Commit: `cc471d70d171ac41ee3597e764d828f6cfe207aa`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/47998444372",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-47998444372",
-          "size": 4501498,
-          "sha256": "971f119c1cd591a3cfc0faa00c5790a63f059a040244ba44d6d3a2020aee6fcd",
-          "timestamp": 1796709789000,
+          "versionCode": 10176,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48011912533/YukiZygisk-v0.5.1-10176-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10176`\n- Version code: `10176`\n- Ref: `main`\n- Commit: `be576ed6b785ba35266b6c3e2fcdff2b641560e2`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48011912533",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-48011912533",
+          "size": 4525345,
+          "sha256": "8a571474f779daf7728e2ca785cf8f49aca332d82366f1f7f856a32d070c0659",
+          "timestamp": 1796715593000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.5.1-10175-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-47998444372/YukiZygisk-v0.5.1-10175-all-kmi-arm64-v8a.zip",
-              "size": 4501498,
-              "sha256": "971f119c1cd591a3cfc0faa00c5790a63f059a040244ba44d6d3a2020aee6fcd"
+              "name": "YukiZygisk-v0.5.1-10176-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48011912533/YukiZygisk-v0.5.1-10176-all-kmi-arm64-v8a.zip",
+              "size": 4525345,
+              "sha256": "8a571474f779daf7728e2ca785cf8f49aca332d82366f1f7f856a32d070c0659"
             }
           ]
         }
