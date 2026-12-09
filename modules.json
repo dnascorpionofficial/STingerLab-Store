@@ -1737,21 +1737,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.5.1-10181",
+          "version": "v0.6.0-10183",
           "prerelease": false,
-          "versionCode": 10181,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48243225537/YukiZygisk-v0.5.1-10181-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.5.1-10181`\n- Version code: `10181`\n- Ref: `main`\n- Commit: `ff504e411e6ffe940b54263ad28f1c1aab6088f5`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48243225537",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-48243225537",
-          "size": 4061481,
-          "sha256": "cef9506be0a6f6997930edc7b87f31a0ac9d31a4febd942dbbfc764d47050bec",
-          "timestamp": 1796797581000,
+          "versionCode": 10183,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48253670909/YukiZygisk-v0.6.0-10183-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.6.0-10183`\n- Version code: `10183`\n- Ref: `main`\n- Commit: `e7d2aad0696ec5637a2ebc78b1665e2a0bdb9ade`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48253670909",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-48253670909",
+          "size": 4061313,
+          "sha256": "68389d00181464ca7c9df02fb7dd6711afc72167682aeddf4a6bbb9b107a74d9",
+          "timestamp": 1796802180000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.5.1-10181-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48243225537/YukiZygisk-v0.5.1-10181-all-kmi-arm64-v8a.zip",
-              "size": 4061481,
-              "sha256": "cef9506be0a6f6997930edc7b87f31a0ac9d31a4febd942dbbfc764d47050bec"
+              "name": "YukiZygisk-v0.6.0-10183-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48253670909/YukiZygisk-v0.6.0-10183-all-kmi-arm64-v8a.zip",
+              "size": 4061313,
+              "sha256": "68389d00181464ca7c9df02fb7dd6711afc72167682aeddf4a6bbb9b107a74d9"
             }
           ]
         }
