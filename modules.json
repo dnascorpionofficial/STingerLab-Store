@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 40,
+      "stars": 41,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 331,
+      "stars": 332,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4489,
+      "stars": 4490,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1389,7 +1389,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3583,
+      "stars": 3584,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1628,21 +1628,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.08",
+          "version": "v1.09",
           "prerelease": false,
-          "versionCode": 100800,
-          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.08/VD-Installer-v1.08-universal.zip",
-          "changelog": "- The flashless self-update now runs on boot as intended. An earlier build left the boot check inert because it never set the update engine environment, so updates only applied from the Updates tab. The boot path self-updates the fleet again.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.08",
-          "size": 4101783,
-          "sha256": "5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9",
-          "timestamp": 1796675251000,
+          "versionCode": 100900,
+          "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.09/VD-Installer-v1.09-universal.zip",
+          "changelog": "- A backgrounded install no longer stalls if another operation is wedged. The cleanup step that checks whether a sibling operation is still running now gives up after a few seconds instead of waiting forever, so the busy marker and the wakelock are always released.\n- The Updates tab now follows the light and dark theme for its secondary text and its warning highlight, instead of fixed colors.\n- Documentation cross-links now resolve correctly on the web, they were missing the file extension.\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Installer/releases/tag/v1.09",
+          "size": 4102365,
+          "sha256": "be6152530aaffcf7cad71697b762bff0a3ed5d6718c82d282b651be6d0b2eb5b",
+          "timestamp": 1796793100000,
           "assets": [
             {
-              "name": "VD-Installer-v1.08-universal.zip",
-              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.08/VD-Installer-v1.08-universal.zip",
-              "size": 4101783,
-              "sha256": "5405a634ccaf14753c50b0fa183d76cdeb5d87ba7555410549cd9d56f8aec3a9"
+              "name": "VD-Installer-v1.09-universal.zip",
+              "zipUrl": "https://github.com/VD171/VD-Installer/releases/download/v1.09/VD-Installer-v1.09-universal.zip",
+              "size": 4102365,
+              "sha256": "be6152530aaffcf7cad71697b762bff0a3ed5d6718c82d282b651be6d0b2eb5b"
             }
           ]
         }
