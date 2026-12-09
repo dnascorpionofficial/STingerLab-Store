@@ -25,12 +25,14 @@ MAX_ASSETS = 24
 RANGE_WINDOW = 256 * 1024
 MAX_ICON_BYTES = 512 * 1024
 
-SKIPPED_FILE = "skipped.json"
+MODULES_DIR = "modules"
+MODULES_FILE = MODULES_DIR + "/modules.json"
+SKIPPED_FILE = MODULES_DIR + "/skipped.json"
 SKIPPED = set()
 SKIPPED_SEEN = {}
 READ_MEMO = {}
 
-ICON_DIR = "icons"
+ICON_DIR = MODULES_DIR + "/icons"
 ICON_EXTS = (".png", ".jpg", ".jpeg", ".webp")
 ICON_NAMES = [base + "icon" + ext for base in ("", "webroot/") for ext in ICON_EXTS]
 ICON_CHANGED = set()
@@ -701,7 +703,7 @@ def ensure_files():
     os.makedirs(ICON_DIR, exist_ok=True)
     if not os.path.isfile("repos.txt"):
         open("repos.txt", "w", encoding="utf-8").close()
-    if not os.path.isfile("modules.json"):
+    if not os.path.isfile(MODULES_FILE):
         write_modules([])
 
 
@@ -750,7 +752,7 @@ def add_entries(text):
 
 
 def load_modules():
-    with open("modules.json", encoding="utf-8") as f:
+    with open(MODULES_FILE, encoding="utf-8") as f:
         data = json.load(f)
     modules = data.get("modules", [])
     by_key = {module_key(m): m for m in modules}
@@ -762,7 +764,7 @@ def load_modules():
 
 def write_modules(modules):
     data = {"name": STORE_NAME, "modules": [ordered(m) for m in modules]}
-    with open("modules.json", "w", encoding="utf-8") as f:
+    with open(MODULES_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
         f.write("\n")
 
