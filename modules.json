@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2715,
+      "stars": 2716,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1247,7 +1247,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 517,
+      "stars": 518,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
