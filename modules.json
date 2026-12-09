@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2714,
+      "stars": 2715,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 853,
+      "stars": 854,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1623,7 +1623,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 37,
+      "stars": 38,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
