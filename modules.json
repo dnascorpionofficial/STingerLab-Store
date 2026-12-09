@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1593,
+      "stars": 1594,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4488,
+      "stars": 4489,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2890,
+      "stars": 2892,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13513,
+      "stars": 13514,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 544,
+      "stars": 545,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
