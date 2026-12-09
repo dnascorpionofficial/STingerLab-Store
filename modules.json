@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 469,
+      "stars": 470,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1057,
+      "stars": 1058,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -356,7 +356,7 @@
       "homepage": "https://github.com/Seyud/device_faker",
       "license": "GPL-3.0",
       "category": "Spoofs",
-      "stars": 958,
+      "stars": 957,
       "repo": "Seyud/device_faker",
       "webui": true,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4218,
+      "stars": 4217,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 161,
+      "stars": 162,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
