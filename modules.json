@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1593,
+      "stars": 1594,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -259,21 +259,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v6.20-vd",
+          "version": "v6.21-vd",
           "prerelease": false,
-          "versionCode": 602000,
-          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip",
-          "changelog": "- The VDLU self-updater moves to engine v9, in step with the rest of the fleet. An update check now always returns promptly with a clear state (up to date, busy, offline, or failed) instead of ever stalling on an empty response, and a per-ABI install trims to the files that ABI needs rather than refetching the whole package.\n- Security: the bundled build-provenance metadata no longer names specific test devices; it records only the tested architecture.\n- The upstream project's Apache-2.0 license text now ships as LICENSE-APACHE. COPG-VD forks the upstream COPG under the GNU AGPL-3.0-or-later, and the bundled upstream code keeps its original Apache-2.0 license.\n- Documentation: the WebUI's network behavior is now described accurately across the README, the docs and the About tab. The module runs on your device, and only its update features reach the internet, and only when you use them. No functionality changed.\n- Housekeeping: refreshed the bundled update widget and its translations, code comments and project metadata to the shared fleet conventions.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.20-vd",
-          "size": 898504,
-          "sha256": "7f5427db983aef5bbc205be9c861e1ee21b919a6e4ad5d4f5a9f72dd350453f4",
-          "timestamp": 1796168420000,
+          "versionCode": 602100,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.21-vd/COPG-VD-v6.21-vd.zip",
+          "changelog": "- The Android version spoof now applies reliably in the scoped modes (Play Store, whitelist, blacklist). Before, in those modes the version policy was read from a place the app process cannot reach, so the version fields were silently left unspoofed and the attempt could leave a detectable trace; the policy is now resolved once up front, in a context that can read it, and reused.\n- Coherence: in global mode the board-level first-API-level property is adjusted only when your device already exposes it, matching the many stock devices that do not (creating it where stock has none was itself a giveaway). The product-level first-API-level is still set as before.\n- The WebUI now saves configuration values that contain backslashes or other special characters without corrupting them on write.\n- The bundled example configuration shows process_overrides as an object, which is what the module reads (an array was silently ignored).\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.21-vd",
+          "size": 899197,
+          "sha256": "727a8231b63131c739da51b11a4376a112c6ba93a6d5db22c77d864110b6b65e",
+          "timestamp": 1796836579000,
           "assets": [
             {
-              "name": "COPG-VD-v6.20-vd.zip",
-              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.20-vd/COPG-VD-v6.20-vd.zip",
-              "size": 898504,
-              "sha256": "7f5427db983aef5bbc205be9c861e1ee21b919a6e4ad5d4f5a9f72dd350453f4"
+              "name": "COPG-VD-v6.21-vd.zip",
+              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.21-vd/COPG-VD-v6.21-vd.zip",
+              "size": 899197,
+              "sha256": "727a8231b63131c739da51b11a4376a112c6ba93a6d5db22c77d864110b6b65e"
             }
           ]
         }
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2839,
+      "stars": 2840,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1530,21 +1530,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.16.2",
+          "version": "v1.16.3",
           "prerelease": false,
-          "versionCode": 101602,
-          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip",
-          "changelog": "- The diagnostics export now reports the real \"fresh in the last 30 days\" capability-cache count instead of always showing the total.\n- Clearing the Wallet security check now keeps the file's original owner and permissions, so it works reliably on stricter ROMs.\n- Reading your data is faster: each database is copied once per refresh instead of once per query.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.2",
-          "size": 4812700,
-          "sha256": "6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4",
-          "timestamp": 1796762358000,
+          "versionCode": 101603,
+          "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.3/VDGoogle-WebUI-v1.16.3.zip",
+          "changelog": "- Fixed a regression in 1.16.2 where the app could fail to get root on some setups; root access is restored.\n\n\n---\n\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Google/releases/tag/v1.16.3",
+          "size": 4812702,
+          "sha256": "19b8f84879579116a79048bd73112f4a66e5cd8fd93dddf435d7d29fffd72f1d",
+          "timestamp": 1796836447000,
           "assets": [
             {
-              "name": "VDGoogle-WebUI-v1.16.2.zip",
-              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.2/VDGoogle-WebUI-v1.16.2.zip",
-              "size": 4812700,
-              "sha256": "6ce3970fbbd4f41235977f6953f3b65cdd6e431a92b25867e3eafe36fed53be4"
+              "name": "VDGoogle-WebUI-v1.16.3.zip",
+              "zipUrl": "https://github.com/VD171/VD-Google/releases/download/v1.16.3/VDGoogle-WebUI-v1.16.3.zip",
+              "size": 4812702,
+              "sha256": "19b8f84879579116a79048bd73112f4a66e5cd8fd93dddf435d7d29fffd72f1d"
             }
           ]
         }
