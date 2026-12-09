@@ -1623,7 +1623,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 38,
+      "stars": 39,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13523,
+      "stars": 13524,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 547,
+      "stars": 546,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
