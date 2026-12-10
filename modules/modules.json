@@ -10,7 +10,7 @@
       "homepage": "https://github.com/rrr333nnn333/BRENE",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 472,
+      "stars": 471,
       "repo": "rrr333nnn333/BRENE",
       "webui": true,
       "versions": [
@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 44,
+      "stars": 45,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 817,
+      "stars": 816,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 859,
+      "stars": 858,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4220,
+      "stars": 4219,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1355,7 +1355,7 @@
       "homepage": "https://github.com/PerformanC/Treat-Wheel-Zygisk",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 383,
+      "stars": 382,
       "repo": "PerformanC/Treat-Wheel-Zygisk",
       "webui": true,
       "versions": [
@@ -1389,7 +1389,7 @@
       "homepage": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 3585,
+      "stars": 3584,
       "repo": "KOWX712/Tricky-Addon-Update-Target-List",
       "webui": false,
       "versions": [
@@ -1732,7 +1732,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 195,
+      "stars": 196,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
