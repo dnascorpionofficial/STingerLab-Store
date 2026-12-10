@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 335,
+      "stars": 336,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -923,7 +923,7 @@
       "homepage": "https://github.com/LyraVoid/NoShot",
       "license": "AGPL-3.0",
       "category": "",
-      "stars": 34,
+      "stars": 35,
       "repo": "LyraVoid/NoShot",
       "webui": true,
       "versions": [
