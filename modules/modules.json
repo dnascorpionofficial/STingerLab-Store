@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4505,
+      "stars": 4507,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 858,
+      "stars": 859,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4301,
+      "stars": 4300,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1612,
+      "stars": 1611,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1805,21 +1805,21 @@
       "webui": false,
       "versions": [
         {
-          "version": "1.239 (239-89c1e48-release)",
+          "version": "1.240 (240-d642e7b-release)",
           "prerelease": false,
-          "versionCode": 239,
-          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v239/FuseHide-1.239_239-89c1e48-release.zip",
-          "changelog": "# FuseHide 1.239\n\n- **Version:** `1.239`\n- **VersionCode:** `239`\n- **Commit:** [`89c1e48`](https://github.com/XiaoTong6666/FuseHide/commit/89c1e486b4443282f5c2e6233a92f441fb536202)\n- **Build time:** `5m 16s`\n\n## Assets\n\n- `FuseHide_v239.apk`\n- `FuseHide_Debug_v239.apk`\n- `FuseHide-1.239_239-89c1e48-release.zip`\n\n## SHA256\n\n- Release: `c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4`\n- Debug: `9e7845a6f950b29cdcf10dfec0057739de6cb6d9b6b34744d2fbd051aace34fe`\n- Zygisk release: `c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4`\n\n## Message\n\n```text\nRevert \"fix(fuse): correct snapshot caching, reply lifetimes and directory ordering, Meow\"\n\nThis reverts commit 349f5c65eef80f455de5a01913b6fd0c913d7ce7.\n\n```",
-          "changelogUrl": "https://github.com/XiaoTong6666/FuseHide/releases/tag/v239",
+          "versionCode": 240,
+          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v240/FuseHide-1.240_240-d642e7b-release.zip",
+          "changelog": "# FuseHide 1.240\n\n- **Version:** `1.240`\n- **VersionCode:** `240`\n- **Commit:** [`d642e7b`](https://github.com/XiaoTong6666/FuseHide/commit/d642e7beb8d249b2025bd58aff7ad568dd338417)\n- **Build time:** `5m 07s`\n\n## Assets\n\n- `FuseHide_v240.apk`\n- `FuseHide_Debug_v240.apk`\n- `FuseHide-1.240_240-d642e7b-release.zip`\n\n## SHA256\n\n- Release: `0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c`\n- Debug: `b3575cc53106c87ba8ce1289d3acfd6a888cb6becd4c2c9761761a1348f257d5`\n- Zygisk release: `0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c`\n\n## Message\n\n```text\nfix(reply): avoid request access after terminal replies, Meow\n\n```",
+          "changelogUrl": "https://github.com/XiaoTong6666/FuseHide/releases/tag/v240",
           "size": 7432730,
-          "sha256": "c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4",
-          "timestamp": 1796713538000,
+          "sha256": "0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c",
+          "timestamp": 1796918713000,
           "assets": [
             {
-              "name": "FuseHide-1.239_239-89c1e48-release.zip",
-              "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v239/FuseHide-1.239_239-89c1e48-release.zip",
+              "name": "FuseHide-1.240_240-d642e7b-release.zip",
+              "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v240/FuseHide-1.240_240-d642e7b-release.zip",
               "size": 7432730,
-              "sha256": "c7a410d7f792fe98297db3cc446c9dcd1d4e10e2e13a67871931de1fadcc04d4"
+              "sha256": "0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c"
             }
           ]
         }
