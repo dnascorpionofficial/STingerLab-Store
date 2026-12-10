@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 338,
+      "stars": 339,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 508,
+      "stars": 509,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
