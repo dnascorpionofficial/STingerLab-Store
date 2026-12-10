@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1597,
+      "stars": 1598,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4767,
+      "stars": 4766,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
