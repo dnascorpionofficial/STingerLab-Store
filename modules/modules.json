@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4223,
+      "stars": 4222,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 551,
+      "stars": 552,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
