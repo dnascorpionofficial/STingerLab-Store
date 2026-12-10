@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4766,
+      "stars": 4765,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4220,
+      "stars": 4221,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2844,
+      "stars": 2843,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6551,
+      "stars": 6550,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 164,
+      "stars": 163,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
