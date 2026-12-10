@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4503,
+      "stars": 4504,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 816,
+      "stars": 817,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 508,
+      "stars": 509,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
