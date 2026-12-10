@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1063,
+      "stars": 1064,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -534,7 +534,7 @@
       "homepage": "https://github.com/aerath-stuff/fgetpriority",
       "license": "GPL-2.0",
       "category": "",
-      "stars": 334,
+      "stars": 335,
       "repo": "aerath-stuff/fgetpriority",
       "webui": false,
       "versions": [
@@ -608,7 +608,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1931,
+      "stars": 1932,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -1031,7 +1031,7 @@
       "homepage": "https://github.com/OnyxZygisk/OnyxZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 175,
+      "stars": 176,
       "repo": "OnyxZygisk/OnyxZygisk",
       "webui": true,
       "versions": [
@@ -1247,7 +1247,7 @@
       "homepage": "https://github.com/inforcqb/susfs4ksu-for-lkm",
       "license": "GPL-2.0",
       "category": "SuSFS",
-      "stars": 521,
+      "stars": 522,
       "repo": "inforcqb/susfs4ksu-for-lkm",
       "webui": false,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6551,
+      "stars": 6552,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1834,7 +1834,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1074,
+      "stars": 1075,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
