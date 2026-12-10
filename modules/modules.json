@@ -288,7 +288,7 @@
       "homepage": "https://github.com/ITxiao6666/CustomMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 1070,
+      "stars": 1071,
       "repo": "ITxiao6666/OhMyKeymint",
       "webui": true,
       "versions": [
@@ -327,21 +327,21 @@
       "webui": false,
       "versions": [
         {
-          "version": "v0.3.1",
+          "version": "v0.3.2",
           "prerelease": false,
-          "versionCode": 4,
-          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.1/deadhand-v0.3.1.zip",
-          "changelog": "###### v0.3.1\n\n- Fleet standardization pass: 21-language READMEs with a language switcher, a\n  full top banner and a See-also section, the canonical contact banner, and the\n  full contact-chain banner on every source file.\n- Release asset renamed to `deadhand-<version>.zip`.\n- No change to the wipe logic.\n\n###### v0.3.0\n\n- **Trigger changed to a hold-combo: HOLD Volume-Down + Volume-Up together for\n  HOLD_SECONDS (default 5s).** Release either key before the time is up to\n  cancel. A sustained two-button hold is far harder to hit by accident than a\n  tap count, and the hold itself is the change-your-mind window.\n- Detection now tracks the pressed state of both keys and measures the hold with\n  a `timeout getevent` clock (no events flow during a static hold, so a plain\n  event loop cannot time it). A release event within the window cancels.\n- Config: `WINDOW_MS`/`DEBOUNCE_MS`/`ABORT_SECONDS` replaced by `HOLD_SECONDS`.\n  Existing installs keep their config; `HOLD_SECONDS` defaults to 5 if absent.\n\n###### v0.2.0\n\n- Trigger changed from Power to Volume-Down (VOL-) 4x. On Android 12+ rapid\n  Power presses are grabbed by the OS Emergency SOS feature, so Power is\n  unreliable and unsafe as a trigger. Detection reads all input nodes instead of\n  guessing one.\n\n###### v0.1.0\n\n- First release of deadhand (fork of nedorazrab0/abootloop).\n- Trigger: 4x Power presses (rapid) within a configurable window.\n- Action: crypto-shred of the FBE/metadata/keystore keys + factory reset via BCB (recovery).\n- Safety rails: ships DISARMED (ARMED=0) and in SIMULATION (DRY_RUN=1);\n  abort window; debounce; single-instance daemon.\n- Action button arms/disarms and shows state + log.",
-          "changelogUrl": "https://github.com/VD171/deadhand/releases/tag/v0.3.1",
-          "size": 15161,
-          "sha256": "9ff8f01bb5ec43156a0858b63ac2e9aac3a7e8d2a4f63d7931d8e5d0c22cf89a",
-          "timestamp": 1795823737000,
+          "versionCode": 5,
+          "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.2/deadhand-v0.3.2.zip",
+          "changelog": "<!--\n  ======================================================================\n   DEADHAND  ::  panic wipe\n   Crypto-shred of the FBE keys + factory reset on a configurable key-hold gesture. Ships DISARMED and in DRY_RUN.\n\n   Copyright (C) 2026  VD171\n   SPDX-License-Identifier: MIT\n\n   Fork of nedorazrab0/abootloop (MIT). Free software under the MIT license;\n   see LICENSE. NO WARRANTY: use is entirely at your own risk.\n\n   Site           : https://vd171.ru\n   Site           : https://vd.priv8.ru\n   Site           : https://vd171.github.io/VD-Modules/\n   Source         : https://github.com/VD171/deadhand\n   GitHub         : @VD171 https://github.com/VD171\n   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/\n   Telegram       : @VD_Priv8 https://t.me/VD_Priv8\n   Channel        : @Priv8_VD https://t.me/Priv8_VD\n   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721\n   E-mail         : vd.priv8@pm.me\n  ======================================================================\n-->\n\n###### v0.3.2\n\n- fix(trigger): the hold-window gate now fires only on positive proof of a\n  full, uninterrupted hold, failing safe on any ambiguity.\n- Adds a catalog icon and the VD-Modules catalog to the contact chain, and\n  lands the See-also, banner and separator polish of the standardization pass.\n- No change to the crypto-shred or factory-reset logic.\n\n###### v0.3.1\n\n- Fleet standardization pass: 21-language READMEs with a language switcher, a\n  full top banner and a See-also section, the canonical contact banner, and the\n  full contact-chain banner on every source file.\n- Release asset renamed to `deadhand-<version>.zip`.\n- No change to the wipe logic.\n\n###### v0.3.0\n\n- **Trigger changed to a hold-combo: HOLD Volume-Down + Volume-Up together for\n  HOLD_SECONDS (default 5s).** Release either key before the time is up to\n  cancel. A sustained two-button hold is far harder to hit by accident than a\n  tap count, and the hold itself is the change-your-mind window.\n- Detection now tracks the pressed state of both keys and measures the hold with\n  a `timeout getevent` clock (no events flow during a static hold, so a plain\n  event loop cannot time it). A release event within the window cancels.\n- Config: `WINDOW_MS`/`DEBOUNCE_MS`/`ABORT_SECONDS` replaced by `HOLD_SECONDS`.\n  Existing installs keep their config. `HOLD_SECONDS` defaults to 5 if absent.\n\n###### v0.2.0\n\n- Trigger changed from Power to Volume-Down (VOL-) 4x. On Android 12+ rapid\n  Power presses are grabbed by the OS Emergency SOS feature, so Power is\n  unreliable and unsafe as a trigger. Detection reads all input nodes instead of\n  guessing one.\n\n###### v0.1.0\n\n- First release of deadhand (fork of nedorazrab0/abootloop).\n- Trigger: 4x Power presses (rapid) within a configurable window.\n- Action: crypto-shred of the FBE/metadata/keystore keys + factory reset via BCB (recovery).\n- Safety rails: ships DISARMED (ARMED=0) and in SIMULATION (DRY_RUN=1);\n  abort window, debounce, single-instance daemon.\n- Action button arms/disarms and shows state + log.",
+          "changelogUrl": "https://github.com/VD171/deadhand/releases/tag/v0.3.2",
+          "size": 107273,
+          "sha256": "d17e13a57f88f94801cfa1934babe46310aa8da615e399026f5208946719b93d",
+          "timestamp": 1796905475000,
           "assets": [
             {
-              "name": "deadhand-v0.3.1.zip",
-              "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.1/deadhand-v0.3.1.zip",
-              "size": 15161,
-              "sha256": "9ff8f01bb5ec43156a0858b63ac2e9aac3a7e8d2a4f63d7931d8e5d0c22cf89a"
+              "name": "deadhand-v0.3.2.zip",
+              "zipUrl": "https://github.com/VD171/deadhand/releases/download/v0.3.2/deadhand-v0.3.2.zip",
+              "size": 107273,
+              "sha256": "d17e13a57f88f94801cfa1934babe46310aa8da615e399026f5208946719b93d"
             }
           ]
         }
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2718,
+      "stars": 2719,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 815,
+      "stars": 816,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6554,
+      "stars": 6553,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1457,7 +1457,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1611,
+      "stars": 1612,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13529,
+      "stars": 13530,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
