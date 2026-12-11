@@ -259,21 +259,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v6.21-vd",
+          "version": "v6.22-vd",
           "prerelease": false,
-          "versionCode": 602100,
-          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.21-vd/COPG-VD-v6.21-vd.zip",
-          "changelog": "- The Android version spoof now applies reliably in the scoped modes (Play Store, whitelist, blacklist). Before, in those modes the version policy was read from a place the app process cannot reach, so the version fields were silently left unspoofed and the attempt could leave a detectable trace; the policy is now resolved once up front, in a context that can read it, and reused.\n- Coherence: in global mode the board-level first-API-level property is adjusted only when your device already exposes it, matching the many stock devices that do not (creating it where stock has none was itself a giveaway). The product-level first-API-level is still set as before.\n- The WebUI now saves configuration values that contain backslashes or other special characters without corrupting them on write.\n- The bundled example configuration shows process_overrides as an object, which is what the module reads (an array was silently ignored).\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.21-vd",
-          "size": 899197,
-          "sha256": "727a8231b63131c739da51b11a4376a112c6ba93a6d5db22c77d864110b6b65e",
-          "timestamp": 1796836579000,
+          "versionCode": 602200,
+          "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.22-vd/COPG-VD-v6.22-vd.zip",
+          "changelog": "- The fingerprint auto-update is now signed end to end. The feed publishes a detached signature for every resource, and the module verifies it before applying anything, refusing an unsigned or tampered profile (fail-closed). The feed has its own signing key, separate from the module-release key, so a compromise of one never forges the other.\n- The WebUI moves to the shared look used across the modules: a three-way theme (automatic, dark or light) that can follow your system, self-hosted fonts, and a cleaner, consistent interface.\n- The \"restart Play Services\" action now also restarts the Play Store, matching what saving your configuration already did, so a fresh integrity check sees the current profile everywhere.\n- Coherence: the verified-boot state and API-level properties are adjusted only when your device already exposes them, mirroring a stock device instead of adding values stock would not have.\n- The self-updater is sturdier: it no longer resumes an outdated or downgrade update after you reflash a newer build, even before the next reboot.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/COPG-VD/releases/tag/v6.22-vd",
+          "size": 906970,
+          "sha256": "415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009",
+          "timestamp": 1797027157000,
           "assets": [
             {
-              "name": "COPG-VD-v6.21-vd.zip",
-              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.21-vd/COPG-VD-v6.21-vd.zip",
-              "size": 899197,
-              "sha256": "727a8231b63131c739da51b11a4376a112c6ba93a6d5db22c77d864110b6b65e"
+              "name": "COPG-VD-v6.22-vd.zip",
+              "zipUrl": "https://github.com/VD171/COPG-VD/releases/download/v6.22-vd/COPG-VD-v6.22-vd.zip",
+              "size": 906970,
+              "sha256": "415d7e11cbdc459fb425899efba84a7998576c46de29c5ab2bedd986c60b3009"
             }
           ]
         }
@@ -322,7 +322,7 @@
       "homepage": "https://github.com/VD171/deadhand",
       "license": "MIT",
       "category": "Security",
-      "stars": 9,
+      "stars": 10,
       "repo": "VD171/deadhand",
       "webui": false,
       "versions": [
