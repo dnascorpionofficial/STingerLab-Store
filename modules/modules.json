@@ -563,7 +563,7 @@
       "id": "hma_oss_zygisk",
       "name": "HMA-OSS Zygisk",
       "author": "frknkrc44",
-      "description": "A Zygisk backend for HMA-OSS",
+      "description": "A Zygisk module to hide your app list, settings, package installers and some more.",
       "icon": "",
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
@@ -573,27 +573,27 @@
       "webui": false,
       "versions": [
         {
-          "version": "oss-177",
+          "version": "oss-179",
           "prerelease": false,
-          "versionCode": 7304660,
-          "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
-          "changelog": "Publish oss-177 release (#183) with Crowdin updates (#188)\n\nChangelog:\n\n- Fix Android 17 QPR3 Beta 4 support\n- Check and fix issues in whole project\n- Add extra settings per-app (you don't need to create settings templates for any app-specific settings anymore, such as android_id)\n- Apply reworks on in-app icons\n- Improve logging performance a bit\n- Cleanup whole project for unused resources\n- Other fixes, improvements and new bugs (?)\n\n---------\n\nCo-Authored-By: ymuuuu <168992349+ymuuuu@users.noreply.github.com>\nCo-authored-by: 由风 <youfeng11@outlook.com>\nCo-authored-by: Dev4Mod <wellingtonmods@gmail.com>",
-          "changelogUrl": "https://github.com/frknkrc44/HMA-OSS/releases/tag/oss-177",
-          "size": 2597526,
-          "sha256": "fad6d3224398f09ad2fbbd52ee5328b9b38fc6ad65d751cb6a8e8acfec1fd770",
-          "timestamp": 1795034400000,
+          "versionCode": 7304662,
+          "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-release.zip",
+          "changelog": "Prepare the new version (#197) with New Crowdin updates (#193)\n\nWe did so many things in this release, but here is a summary of them, and some behavior changes.\n\nBehavior changes:\n\n- Hiding apps from the Play Store now requires you to use the \"X additional apps invisible\" section to match the presets' behavior. A toggle may be added to ignore the risky apps protection in next releases.\n- This version will not cover the ADB detection through Broadcast events anymore, because it was futile. You should disable USB debugging while not using it, for your safety.\n\nHighlights:\n\n- Rewrite ContentProviderHook to fix all known detections\n- Fix race conditions for Android 12 or below\n- Fix crashes in some Android 12 ROMs\n- Refactor logging options (moved into a separate menu)\n- Fix some permissions related detections (it was a bug caused by Google, this addition patches an Android bug)\n- Add new hooks to cover more areas for potential package detections (more hooks may be added later)\n- Fix vold app data isolation issues for initial sdk < 29 devices (by @Zaptyp)\n- Add another search path for getArchivedPackage (by @ad4mts)\n- Update all dependencies\n- Other fixes, improvements and (maybe) new bugs\n\n---------\n\nCo-authored-by: Patryk <43276401+Zaptyp@users.noreply.github.com>\nCo-authored-by: Ayham <joe0hauk@gmail.com>",
+          "changelogUrl": "https://github.com/frknkrc44/HMA-OSS/releases/tag/oss-179",
+          "size": 2631968,
+          "sha256": "c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d",
+          "timestamp": 1796991550000,
           "assets": [
             {
-              "name": "HMA-OSS-ZYGISK-oss-177-release.zip",
-              "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-release.zip",
-              "size": 2597526,
-              "sha256": "fad6d3224398f09ad2fbbd52ee5328b9b38fc6ad65d751cb6a8e8acfec1fd770"
+              "name": "HMA-OSS-ZYGISK-oss-179-release.zip",
+              "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-release.zip",
+              "size": 2631968,
+              "sha256": "c7b99d668db58bb0acb51cbb01859b8c7736b978957d4dcad83bd177edb65e4d"
             },
             {
-              "name": "HMA-OSS-ZYGISK-oss-177-debug.zip",
-              "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-177/HMA-OSS-ZYGISK-oss-177-debug.zip",
-              "size": 10425736,
-              "sha256": "0303d37a7cd02dcbe18e90e72843851a885f9ac9a1bd470434957c03df839120"
+              "name": "HMA-OSS-ZYGISK-oss-179-debug.zip",
+              "zipUrl": "https://github.com/frknkrc44/HMA-OSS/releases/download/oss-179/HMA-OSS-ZYGISK-oss-179-debug.zip",
+              "size": 10571154,
+              "sha256": "eb5b034f6b0c743625d616f73169f703ec59f978cc43132af74cb3f927bcf775"
             }
           ]
         }
