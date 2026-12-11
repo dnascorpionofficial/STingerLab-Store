@@ -500,7 +500,7 @@
       "homepage": "https://github.com/Rem01Gaming/encore",
       "license": "Apache-2.0",
       "category": "Gaming",
-      "stars": 547,
+      "stars": 546,
       "repo": "Rem01Gaming/encore",
       "webui": true,
       "versions": [
@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2723,
+      "stars": 2722,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 520,
+      "stars": 521,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 863,
+      "stars": 861,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
@@ -1065,7 +1065,7 @@
       "homepage": "https://github.com/KOWX712/PlayIntegrityFix",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4305,
+      "stars": 4304,
       "repo": "KOWX712/PlayIntegrityFix",
       "webui": true,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4771,
+      "stars": 4770,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1167,7 +1167,7 @@
       "homepage": "https://github.com/ThePedroo/ReLSPosed",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 911,
+      "stars": 910,
       "repo": "ThePedroo/ReLSPosed",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4226,
+      "stars": 4225,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2844,
+      "stars": 2841,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1315,7 +1315,7 @@
       "homepage": "https://github.com/JingMatrix/TEESimulator",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 2895,
+      "stars": 2894,
       "repo": "JingMatrix/TEESimulator",
       "webui": true,
       "versions": [
@@ -1423,7 +1423,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6551,
+      "stars": 6550,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1805,21 +1805,21 @@
       "webui": false,
       "versions": [
         {
-          "version": "1.240 (240-d642e7b-release)",
+          "version": "1.241 (241-8e6f1a1-release)",
           "prerelease": false,
-          "versionCode": 240,
-          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v240/FuseHide-1.240_240-d642e7b-release.zip",
-          "changelog": "# FuseHide 1.240\n\n- **Version:** `1.240`\n- **VersionCode:** `240`\n- **Commit:** [`d642e7b`](https://github.com/XiaoTong6666/FuseHide/commit/d642e7beb8d249b2025bd58aff7ad568dd338417)\n- **Build time:** `5m 07s`\n\n## Assets\n\n- `FuseHide_v240.apk`\n- `FuseHide_Debug_v240.apk`\n- `FuseHide-1.240_240-d642e7b-release.zip`\n\n## SHA256\n\n- Release: `0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c`\n- Debug: `b3575cc53106c87ba8ce1289d3acfd6a888cb6becd4c2c9761761a1348f257d5`\n- Zygisk release: `0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c`\n\n## Message\n\n```text\nfix(reply): avoid request access after terminal replies, Meow\n\n```",
-          "changelogUrl": "https://github.com/XiaoTong6666/FuseHide/releases/tag/v240",
-          "size": 7432730,
-          "sha256": "0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c",
-          "timestamp": 1796918713000,
+          "versionCode": 241,
+          "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v241/FuseHide-1.241_241-8e6f1a1-release.zip",
+          "changelog": "# FuseHide 1.241\n\n- **Version:** `1.241`\n- **VersionCode:** `241`\n- **Commit:** [`8e6f1a1`](https://github.com/XiaoTong6666/FuseHide/commit/8e6f1a1a7022e7fcb5c64033ae05266c9a577b49)\n- **Build time:** `5m 32s`\n\n## Assets\n\n- `FuseHide_v241.apk`\n- `FuseHide_Debug_v241.apk`\n- `FuseHide-1.241_241-8e6f1a1-release.zip`\n\n## SHA256\n\n- Release: `6584590505bc3ab9be9f916fdebe3c2a571330f9bc9fd8330e7d3dc65d593d93`\n- Debug: `b344829bafe9a3c07aa96c8b000ec9d0ceadbeb64e449c5e875759d3fbba388b`\n- Zygisk release: `6584590505bc3ab9be9f916fdebe3c2a571330f9bc9fd8330e7d3dc65d593d93`\n\n## Message\n\n```text\nfix(fuse): diagnose slow readdir and stale snapshots, Meow\n\n```",
+          "changelogUrl": "https://github.com/XiaoTong6666/FuseHide/releases/tag/v241",
+          "size": 7481882,
+          "sha256": "6584590505bc3ab9be9f916fdebe3c2a571330f9bc9fd8330e7d3dc65d593d93",
+          "timestamp": 1796998643000,
           "assets": [
             {
-              "name": "FuseHide-1.240_240-d642e7b-release.zip",
-              "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v240/FuseHide-1.240_240-d642e7b-release.zip",
-              "size": 7432730,
-              "sha256": "0cba4a137c308d51a28623c5040e6eda68cb47b1b635873680d1a3df4dfbb84c"
+              "name": "FuseHide-1.241_241-8e6f1a1-release.zip",
+              "zipUrl": "https://github.com/XiaoTong6666/FuseHide/releases/download/v241/FuseHide-1.241_241-8e6f1a1-release.zip",
+              "size": 7481882,
+              "sha256": "6584590505bc3ab9be9f916fdebe3c2a571330f9bc9fd8330e7d3dc65d593d93"
             }
           ]
         }
