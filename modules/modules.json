@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 824,
+      "stars": 825,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1564,51 +1564,51 @@
       "webui": true,
       "versions": [
         {
-          "version": "v1.24",
+          "version": "v1.25",
           "prerelease": false,
-          "versionCode": 102400,
-          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.24/VD-Backup-v1.24-arm64-v8a-full.zip",
-          "changelog": "Improved:\n\n- Batch backups and restores now show an estimated time remaining, updated as the batch runs.\n\nFixed:\n\n- A backup could stall forever at the \"freezing\" step, and cleanup could hang, when another process on the device was stuck in an uninterruptible state. Those checks are now fail-safe and never block, so a backup always makes progress.\n\n- English users no longer see a raw message key when a batch skips an app; the \"skipped\" notice is shown properly.\n\n- The cooling notice shown during thermal throttling now reports the correct batch progress.\n\nHardened:\n\n- Restoring the root environment (/data/adb) now takes a rollback snapshot of exactly the paths it will overwrite before it writes anything, so the restore is reversible; if the snapshot cannot be taken, the restore aborts rather than overwrite unrecoverably.\n\n- A package name is now escaped wherever it is matched against the system databases, so it always matches that exact package and never a similarly named one.\n\n- The internal apply-busy marker is written atomically, so an interrupted operation no longer leaves a stale marker behind.\n\n- The WebUI \"authorize\" link accepts only secure (https) and loopback addresses.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
-          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.24",
-          "size": 61264003,
-          "sha256": "723a7a2a66e513dfd7e329c2e48bad99b17a1c5785713248d8c55c5157bd12f7",
-          "timestamp": 1796850369000,
+          "versionCode": 102500,
+          "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.25/VD-Backup-v1.25-arm64-v8a-full.zip",
+          "changelog": "New:\n\n- Restore directly from a restic snapshot. restic destinations now appear in the \"Restore from cloud remote\" browser, so a snapshot can be restored in place.\n\nImproved:\n\n- The WebUI now ships its own fonts and a single shared theme, interface-scale and accent system, for a consistent look across the app.\n\n- A backup to a Telegram destination that cannot be packed for lack of free space now fails with a clear \"not enough space\" message instead of a generic transfer error. The Telegram object store itself still splits a file of any size on upload.\n\nFixed:\n\n- restic repositories no longer fail to configure, test, back up or restore with a read-only /.cache error on the device.\n\nHardened:\n\n- The WebUI content security policy now also restricts form submissions and the document base address.\n\n- The self-update engine detects and clears a stale downgrade plan before resuming, so an interrupted update never rolls the module back.\n\n---\n📣 **Join the channel for updates:** @Priv8_VD https://t.me/Priv8_VD",
+          "changelogUrl": "https://github.com/VD171/VD-Backup/releases/tag/v1.25",
+          "size": 60949146,
+          "sha256": "3a4c5f2fb92536103bcc7c2db57648a5abc699d0d7e21b720f419b965dd74ea9",
+          "timestamp": 1797027789000,
           "assets": [
             {
-              "name": "VD-Backup-v1.24-arm64-v8a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.24/VD-Backup-v1.24-arm64-v8a-full.zip",
-              "size": 61264003,
-              "sha256": "723a7a2a66e513dfd7e329c2e48bad99b17a1c5785713248d8c55c5157bd12f7"
+              "name": "VD-Backup-v1.25-arm64-v8a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.25/VD-Backup-v1.25-arm64-v8a-full.zip",
+              "size": 60949146,
+              "sha256": "3a4c5f2fb92536103bcc7c2db57648a5abc699d0d7e21b720f419b965dd74ea9"
             },
             {
-              "name": "VD-Backup-v1.24-armeabi-v7a-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.24/VD-Backup-v1.24-armeabi-v7a-full.zip",
-              "size": 62030769,
-              "sha256": "81aa3fd4f92e7297b6dcf40fe40add7179d1950324be6643cccab9f7d7e47d98"
+              "name": "VD-Backup-v1.25-armeabi-v7a-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.25/VD-Backup-v1.25-armeabi-v7a-full.zip",
+              "size": 61707620,
+              "sha256": "27fb82a35576ed1eab56e74d55f9f62600ffa5f0c3d9b77ed0676203877663c5"
             },
             {
-              "name": "VD-Backup-v1.24-universal-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.24/VD-Backup-v1.24-universal-full.zip",
-              "size": 267920021,
-              "sha256": "b3aee74ec8b8b1b918bca417a542bbdeb7865a0406080b812ba035f5db8d27aa"
+              "name": "VD-Backup-v1.25-universal-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.25/VD-Backup-v1.25-universal-full.zip",
+              "size": 266567569,
+              "sha256": "3c943865ddd4fbfa3a67fee057f3c06ac994733c1870d39404000a5f4ea60e26"
             },
             {
-              "name": "VD-Backup-v1.24-universal-lite.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.24/VD-Backup-v1.24-universal-lite.zip",
-              "size": 66256647,
-              "sha256": "a68d92cbfc3eeeed3e0bb251bbfa0093b5339c01fd305dcd62b16fbabc40fac9"
+              "name": "VD-Backup-v1.25-universal-lite.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.25/VD-Backup-v1.25-universal-lite.zip",
+              "size": 66301790,
+              "sha256": "41b5a9c4cce3d47479160dc97dc13a31ccaf67ced9d9430a58bc72c12a9eb936"
             },
             {
-              "name": "VD-Backup-v1.24-x86-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.24/VD-Backup-v1.24-x86-full.zip",
-              "size": 75121824,
-              "sha256": "cf421807a4b60e768d9159e87b1506cd14d84da75241b78c3c8a15cffc183f63"
+              "name": "VD-Backup-v1.25-x86-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.25/VD-Backup-v1.25-x86-full.zip",
+              "size": 74837100,
+              "sha256": "42c40dd2e4f3939a109d28a49ddd96931db8f53532caeb8d71d896bdaf22bb67"
             },
             {
-              "name": "VD-Backup-v1.24-x86_64-full.zip",
-              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.24/VD-Backup-v1.24-x86_64-full.zip",
-              "size": 73074234,
-              "sha256": "24427600167fb23fb377e92f412e69bebf973ed07283e682955e596b834e3737"
+              "name": "VD-Backup-v1.25-x86_64-full.zip",
+              "zipUrl": "https://github.com/VD171/VD-Backup/releases/download/v1.25/VD-Backup-v1.25-x86_64-full.zip",
+              "size": 72788644,
+              "sha256": "562b024484085f9046ad94781bceb9c564299b55a7d4a3f6f01832e52e38620d"
             }
           ]
         }
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13542,
+      "stars": 13543,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
