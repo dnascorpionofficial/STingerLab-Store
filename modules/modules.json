@@ -608,7 +608,7 @@
       "homepage": "https://github.com/Hybrid-Mount/meta-hybrid_mount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 1938,
+      "stars": 1939,
       "repo": "Hybrid-Mount/meta-hybrid_mount",
       "webui": true,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4770,
+      "stars": 4771,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4224,
+      "stars": 4225,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 122,
+      "stars": 123,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1732,7 +1732,7 @@
       "homepage": "https://github.com/Rouyashiki/YukiZygisk",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 197,
+      "stars": 198,
       "repo": "Rouyashiki/YukiZygisk",
       "webui": true,
       "versions": [
