@@ -849,7 +849,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2723,
+      "stars": 2724,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -991,7 +991,7 @@
       "homepage": "https://github.com/qwq233/OhMyKeymint",
       "license": "",
       "category": "Integrity",
-      "stars": 861,
+      "stars": 862,
       "repo": "qwq233/OhMyKeymint",
       "webui": false,
       "versions": [
