@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4517,
+      "stars": 4518,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13537,
+      "stars": 13538,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1834,7 +1834,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1074,
+      "stars": 1075,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
@@ -1907,21 +1907,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "7.8.2",
+          "version": "7.8.3",
           "prerelease": false,
-          "versionCode": 782,
-          "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.8.2/COPG-v7.8.2.zip",
-          "changelog": "## COPG v7.8.2\n\n*Two new spoofs (GSF ID and OAID), a new Paper look for the WebUI (now the default), bug reports in one tap, your proxy no longer leaks DNS or your real IP, GPS and mock location keep working when the system returns no fix, turning CPU spoof off reverts to the real CPU, installs work on more broken ROMs, and Russian joins the languages.*\n\n### New spoofs\n*   **GSF ID** (`gsf`, `gsf=<id>`). Per-app Google Services Framework ID, the device anchor that Android ID and IMEI don't cover. Works even on devices that have no GSF ID of their own. Pin an exact ID or hit Randomize in the package editor. PRO, behind the \"use at your own risk\" warning.\n*   **OAID** (`oaid`, `oaid=<uuid>`). Per-app OAID, the advertising ID Chinese ROMs and SDKs use instead of GAID: covers the Huawei, Xiaomi, vivo, OPPO, ASUS and Lenovo providers and the MSA service. PRO, behind the same warning.\n\n### Per-app proxy\n*   **DNS no longer leaks past the proxy.** Name lookups were still going out over your real connection even with an app routed through a proxy, exposing your real IP and region. DNS is now tunnelled through the proxy with the rest of the app's traffic.\n*   **Block IPv6 and custom DNS.** Two new per-proxy options: Block IPv6 (stops a v6 leak around an IPv4 proxy) and a custom DNS resolver field.\n\n### Location\n*   **GPS and Mock Location Hide no longer drop out when there's no fix.** On newer Android the spoof stopped applying when the system handed back no location; it now builds a fix from your set position so the spoofed coordinates keep coming.\n*   **No IPv6 leak from VPN Hide / GPS.** Public IPv6 addresses are no longer exposed through the network interface list.\n\n### CPU spoof\n*   **Turning CPU spoof off reverts to the real CPU.** Disabling CPU spoof for an app used to leave the fake `/proc/cpuinfo` mounted, so it kept reading the spoofed CPU. It now switches back to the real one immediately.\n\n### GPU\n*   **Vulkan GPU name spoof fixed on more devices.** On some Adreno and Mali phones the Vulkan device name stayed real (apps like DevCheck showed the true GPU). It now applies reliably, and Mali's OpenGL driver is spoofed too.\n*   **Spoof OpenGL only, keep Vulkan real.** A new per-app `novk` option fakes the GL renderer but leaves Vulkan untouched, for apps that misbehave when Vulkan is spoofed.\n\n### Install & uninstall\n*   **Device code works on more broken ROMs.** On some ROMs with broken module installation the device code couldn't be generated. The binaries now install under a fixed name and self-heal at boot, so enrolment works on those devices.\n*   **Cleaner uninstall.** Uninstall now clears leftover files from past updates and unmounts any CPU spoof left on `/proc/cpuinfo`.\n\n### WebUI\n*   **New Paper style, now the default.** A flat, quiet design: solid surfaces, one accent color, no glow or gradients, and system values set like a spec sheet. The original look is still there as **Glass** under Settings → Style.\n*   **Mode and Accent.** In Paper, pick Light, Dark, AMOLED or Auto, and any of six accents (Indigo, Blue, Emerald, Ember, Rose, Frost) for each. New installs start on Paper + Light.\n*   **New Glass themes:** COPG, Emerald, Ember, Rose and Nord.\n*   **The license is now a pass.** Settings shows your license as a card with days left (or Lifetime) and its status; tap it to open the activation steps. Free users see a clear \"Unlock PRO\" slot.\n*   **Easier device code sharing.** A real Copy button leads Share, Save file and QR, and confirms when copied. The QR panel no longer shows up empty before you ask for it.\n*   **About** moved into its own sheet, with links to the Telegram group and Releases.\n*   **Full system info on Home.** Long values like the ABI list and Zygisk build now wrap instead of being cut off.\n*   **Cleaner package cards.** Tag labels are gone from the Library; the Android user an entry is scoped to shows in the line above the name.\n*   **Spoofing list in categories.** The package editor's 37 spoof toggles are grouped into Identifiers, Hardware, SIM & Carrier, Network, Location, System & Props and Web & App, each showing how many are on, plus a filter box. Randomize IDs sits at the top.\n*   **Edit together applies exactly what you set.** Bulk-editing several apps now gives every selected app the same spoofs as the form.\n*   **Bug report in one tap.** Settings → Export bug report collects logs, crashes and config into one `.tar.gz` (pick which parts), then shows the file with Copy and Share. License files are never included.\n*   **Faster.** App names load instantly across launches, names and icons refresh on their own when an app updates, long lists scroll smoother, and common actions run in a single shell call.\n*   **Supporter note** on the License card explaining what a license supports.\n\n### Under the hood\n*   **All COPG state in one folder.** Runtime files now live under `/data/adb/.config/COPG`; existing installs are moved there on update.\n*   **App icons survive updates.** Cached icons are carried over, so the Library no longer re-downloads them after updating.\n\n### Translations\n*   **Russian added.** Turkish and Portuguese (Brazil) are complete too, so every language is at full parity with English, including all the new screens above.\n\n### Config\n*   **Free Fire India** (`com.garena.game.ffi`) added to the device list, blocked for ban safety.\n\n---\n---\n**Build Date**: 2026-11-21 14:02:48 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)",
-          "changelogUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.8.2",
-          "size": 11548251,
-          "sha256": "62ba14b37c837cc1f3e3f350275dd8d759a24a091bafacfcb5543f1197c618bd",
-          "timestamp": 1795269771000,
+          "versionCode": 783,
+          "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.8.3/COPG-v7.8.3.zip",
+          "changelog": "## COPG v7.8.3\n\n*Keep your floating apps visible even in apps that try to hide or detect them, global Wi-Fi MAC control, the sensor, DRM and getprop spoofs now also cover apps that read those values with native code, and the per-app proxy recovers on its own instead of dying under heavy uploads.*\n\n### New\n*   **Keep Overlay Windows** (global, FREE). Some apps ask Android to hide every other app's floating/overlay window while they are on screen (the `HIDE_OVERLAY_WINDOWS` API). With this on, your floating apps stay visible. It also hides the overlay from apps that detect a covering window through obscured touch events (for example Trust Wallet), so they no longer warn or block. Device-wide, in Settings, behind the system-server master switch.\n*   **Wi-Fi MAC control** (global, FREE). Set or randomize the Wi-Fi MAC the system reports.\n\n### Spoofs now cover native (NDK) reads\n*   **Sensor, DRM and getprop.** Fingerprinting libraries that read the sensor list, the Widevine ID or system properties with native C code (not the Java APIs) were still seeing the real values. The sensor (`sensor`), DRM (`drm`) and getprop spoofs now also hook the native paths (`ASensorManager`, `AMediaDrm`, in-process `__system_property_get`), so native readers get the spoofed values too.\n\n### Per-app proxy\n*   **Tunnels recover on their own.** A proxy tunnel that crashed, for example killed under memory pressure during a large video upload, stayed dead until you re-saved the config, so uploads stalled and traffic could fall back to your real connection. The daemon now watches each tunnel and restarts it within about 3 seconds, and pins it so the low-memory killer cannot take it. Fixes video uploads stalling and routing dying on heavy multi-clone setups.\n\n### GPS spoof is harder to detect\n*   **Wi-Fi and cell scans no longer give away your real location.** Faking the GPS coordinates alone was not enough: map and location services also work out where you are from nearby Wi-Fi networks and cell towers, so they could still find your real position. While the GPS spoof (`gps=`) is active, those nearby Wi-Fi and cell scans are now hidden and raw satellite data is blocked, so nothing can work around the fake location. Your own Wi-Fi and mobile data keep working normally.\n\n### Other\n*   **CPU model change applies right away.** Changing an app's CPU profile now force-stops the app so the new model takes effect on its next launch.\n*   **A disabled NoMount module is now respected.** If you turn NoMount off, the CPU and boot_id spoofs no longer drive it (its leftover binary is ignored); they fall back to the bind-mount path instead.\n*   Updated the v7878 engine for better Android 17 stability.\n\n---\n---\n**Build Date**: 2026-12-11 09:39:45 UTC\n\nRead the full changelog for all versions in [changelog.md](https://github.com/AlirezaParsi/COPG/blob/JSON/changelog.md)",
+          "changelogUrl": "https://github.com/AlirezaParsi/COPG/releases/tag/v7.8.3",
+          "size": 12276455,
+          "sha256": "3f49ea555e2fd8f99208533f1e44d961da430cd82b1a0fda4a03519df653d441",
+          "timestamp": 1796981989000,
           "assets": [
             {
-              "name": "COPG-v7.8.2.zip",
-              "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.8.2/COPG-v7.8.2.zip",
-              "size": 11548251,
-              "sha256": "62ba14b37c837cc1f3e3f350275dd8d759a24a091bafacfcb5543f1197c618bd"
+              "name": "COPG-v7.8.3.zip",
+              "zipUrl": "https://github.com/AlirezaParsi/COPG/releases/download/v7.8.3/COPG-v7.8.3.zip",
+              "size": 12276455,
+              "sha256": "3f49ea555e2fd8f99208533f1e44d961da430cd82b1a0fda4a03519df653d441"
             }
           ]
         }
