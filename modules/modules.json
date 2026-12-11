@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 45,
+      "stars": 46,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -1737,21 +1737,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v0.6.0-10184",
+          "version": "v0.6.0-10190",
           "prerelease": false,
-          "versionCode": 10184,
-          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48471765622/YukiZygisk-v0.6.0-10184-all-kmi-arm64-v8a.zip",
-          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.6.0-10184`\n- Version code: `10184`\n- Ref: `main`\n- Commit: `281038a24609d457d1834f509b03bb8f9c5c55c7`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48471765622",
-          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-48471765622",
-          "size": 4062395,
-          "sha256": "552197dec7f83e5d94cda96648bd852fb7c5fdca9a2b351468be8b0559a102e5",
-          "timestamp": 1796876954000,
+          "versionCode": 10190,
+          "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48690211930/YukiZygisk-v0.6.0-10190-all-kmi-arm64-v8a.zip",
+          "changelog": "Automated all-KMI module build.\n\n- Version: `v0.6.0-10190`\n- Version code: `10190`\n- Ref: `main`\n- Commit: `bcf6fd1081cc5020663e20dc308902c07155de2c`\n- Build: https://github.com/Rouyashiki/YukiZygisk/actions/runs/48690211930",
+          "changelogUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/tag/ci-48690211930",
+          "size": 4126377,
+          "sha256": "ff18de904776f6afc88456dcb90d923d730b24dca5dda2626613d2e1f3c2dabe",
+          "timestamp": 1796952656000,
           "assets": [
             {
-              "name": "YukiZygisk-v0.6.0-10184-all-kmi-arm64-v8a.zip",
-              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48471765622/YukiZygisk-v0.6.0-10184-all-kmi-arm64-v8a.zip",
-              "size": 4062395,
-              "sha256": "552197dec7f83e5d94cda96648bd852fb7c5fdca9a2b351468be8b0559a102e5"
+              "name": "YukiZygisk-v0.6.0-10190-all-kmi-arm64-v8a.zip",
+              "zipUrl": "https://github.com/Rouyashiki/YukiZygisk/releases/download/ci-48690211930/YukiZygisk-v0.6.0-10190-all-kmi-arm64-v8a.zip",
+              "size": 4126377,
+              "sha256": "ff18de904776f6afc88456dcb90d923d730b24dca5dda2626613d2e1f3c2dabe"
             }
           ]
         }
