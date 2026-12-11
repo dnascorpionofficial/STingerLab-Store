@@ -112,7 +112,7 @@
       "homepage": "https://github.com/chenxiaolong/BCR",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 2997,
+      "stars": 2998,
       "repo": "chenxiaolong/BCR",
       "webui": false,
       "versions": [
@@ -214,7 +214,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 48,
+      "stars": 49,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -957,7 +957,7 @@
       "homepage": "https://github.com/HSSkyBoy/NyaZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 519,
+      "stars": 520,
       "repo": "HSSkyBoy/NyaZygisk",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13538,
+      "stars": 13539,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1902,7 +1902,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 448,
+      "stars": 449,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
