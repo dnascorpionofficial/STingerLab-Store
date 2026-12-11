@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 822,
+      "stars": 823,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 4225,
+      "stars": 4226,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
