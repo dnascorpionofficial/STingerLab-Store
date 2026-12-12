@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 126,
+      "stars": 127,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1657,7 +1657,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13552,
+      "stars": 13553,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1760,7 +1760,7 @@
     {
       "id": "zygisknextsu",
       "name": "ZNNext",
-      "author": "Rouyashiki Developers",
+      "author": "VeryBaaad",
       "description": "Standalone Zygisk Next module loader.",
       "icon": "",
       "homepage": "https://github.com/VeryBaaad/ZNNext",
@@ -1771,21 +1771,21 @@
       "webui": true,
       "versions": [
         {
-          "version": "v2.23.0 (519-aee2166-release)",
+          "version": "v3.0.0 (521-59cf8bf-release)",
           "prerelease": false,
-          "versionCode": 519,
-          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip",
-          "changelog": "**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4.1...v2.23.0",
-          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.23.0",
-          "size": 13393684,
-          "sha256": "3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b",
-          "timestamp": 1796464645000,
+          "versionCode": 521,
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.0.0/ZNNext-v3.0.0-521-59cf8bf-release.zip",
+          "changelog": "## What's Changed\n* feat(hook)!: plugin-based hook engines by @VeryBaaad in https://github.com/VeryBaaad/ZNNext/pull/277\n\n\n**Full Changelog**: https://github.com/VeryBaaad/ZNNext/compare/v2.23.0...v3.0.0",
+          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v3.0.0",
+          "size": 5190573,
+          "sha256": "f9276c52c7f3167fcdc3eea05fd407298b0c06760d52da8cbd36cb586e79112d",
+          "timestamp": 1797073377000,
           "assets": [
             {
-              "name": "ZNNext-v2.23.0-519-aee2166-release.zip",
-              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip",
-              "size": 13393684,
-              "sha256": "3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b"
+              "name": "ZNNext-v3.0.0-521-59cf8bf-release.zip",
+              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v3.0.0/ZNNext-v3.0.0-521-59cf8bf-release.zip",
+              "size": 5190573,
+              "sha256": "f9276c52c7f3167fcdc3eea05fd407298b0c06760d52da8cbd36cb586e79112d"
             }
           ]
         }
