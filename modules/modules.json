@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1602,
+      "stars": 1603,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4562,
+      "stars": 4563,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 828,
+      "stars": 829,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 558,
+      "stars": 559,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
