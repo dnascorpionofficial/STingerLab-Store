@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4549,
+      "stars": 4550,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -676,7 +676,7 @@
       "homepage": "https://github.com/silvzr/LSP-IrenaX",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 115,
+      "stars": 114,
       "repo": "silvzr/LSP-IrenaX",
       "webui": false,
       "versions": [
@@ -889,7 +889,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 826,
+      "stars": 827,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
