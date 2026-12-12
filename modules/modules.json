@@ -180,7 +180,7 @@
       "homepage": "https://github.com/bindhosts/bindhosts",
       "license": "WTFPL",
       "category": "Adblocker",
-      "stars": 1600,
+      "stars": 1601,
       "repo": "bindhosts/bindhosts",
       "webui": true,
       "versions": [
@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4546,
+      "stars": 4547,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
