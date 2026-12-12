@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4548,
+      "stars": 4549,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1623,7 +1623,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 41,
+      "stars": 42,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
@@ -1834,7 +1834,7 @@
       "homepage": "https://github.com/LSPosed/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 1075,
+      "stars": 1076,
       "repo": "LSPosed/ZygiskNext",
       "webui": true,
       "versions": [
