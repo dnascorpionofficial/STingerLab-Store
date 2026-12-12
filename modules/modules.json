@@ -1133,7 +1133,7 @@
       "homepage": "https://github.com/ZG089/Re-Malwack",
       "license": "GPL-3.0",
       "category": "Adblocker",
-      "stars": 518,
+      "stars": 519,
       "repo": "ZG089/Re-Malwack",
       "webui": true,
       "versions": [
@@ -1281,7 +1281,7 @@
       "homepage": "https://github.com/sidex15/susfs4ksu-module",
       "license": "AGPL-3.0",
       "category": "SuSFS",
-      "stars": 2846,
+      "stars": 2847,
       "repo": "sidex15/susfs4ksu-module",
       "webui": true,
       "versions": [
@@ -1800,7 +1800,7 @@
       "homepage": "https://github.com/XiaoTong6666/FuseHide",
       "license": "Apache-2.0",
       "category": "",
-      "stars": 557,
+      "stars": 558,
       "repo": "XiaoTong6666/FuseHide",
       "webui": false,
       "versions": [
