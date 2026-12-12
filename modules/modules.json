@@ -568,7 +568,7 @@
       "homepage": "https://github.com/frknkrc44/HMA-OSS",
       "license": "AGPL-3.0",
       "category": "RootHide",
-      "stars": 4553,
+      "stars": 4555,
       "repo": "frknkrc44/HMA-OSS",
       "webui": false,
       "versions": [
@@ -1099,7 +1099,7 @@
       "homepage": "https://github.com/osm0sis/PlayIntegrityFork",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 4771,
+      "stars": 4770,
       "repo": "osm0sis/PlayIntegrityFork",
       "webui": false,
       "versions": [
@@ -1207,7 +1207,7 @@
       "homepage": "https://github.com/PerformanC/ReZygisk",
       "license": "AGPL-3.0",
       "category": "Zygisk",
-      "stars": 4227,
+      "stars": 4228,
       "repo": "PerformanC/ReZygisk",
       "webui": true,
       "versions": [
@@ -1763,7 +1763,7 @@
       "author": "Rouyashiki Developers",
       "description": "Standalone Zygisk Next module loader.",
       "icon": "",
-      "homepage": "https://github.com/Rouyashiki/ZNNext",
+      "homepage": "https://github.com/VeryBaaad/ZNNext",
       "license": "GPL-3.0",
       "category": "",
       "stars": 134,
@@ -1774,16 +1774,16 @@
           "version": "v2.23.0 (519-aee2166-release)",
           "prerelease": false,
           "versionCode": 519,
-          "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip",
+          "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip",
           "changelog": "**Full Changelog**: https://github.com/Rouyashiki/ZNNext/compare/v2.22.4.1...v2.23.0",
-          "changelogUrl": "https://github.com/Rouyashiki/ZNNext/releases/tag/v2.23.0",
+          "changelogUrl": "https://github.com/VeryBaaad/ZNNext/releases/tag/v2.23.0",
           "size": 13393684,
           "sha256": "3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b",
           "timestamp": 1796464645000,
           "assets": [
             {
               "name": "ZNNext-v2.23.0-519-aee2166-release.zip",
-              "zipUrl": "https://github.com/Rouyashiki/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip",
+              "zipUrl": "https://github.com/VeryBaaad/ZNNext/releases/download/v2.23.0/ZNNext-v2.23.0-519-aee2166-release.zip",
               "size": 13393684,
               "sha256": "3fbabe764591d9a91822c2bef2dd9c7a913f476e51697d35388c386d288f409b"
             }
@@ -1902,7 +1902,7 @@
       "homepage": "https://github.com/AlirezaParsi/COPG",
       "license": "Apache-2.0",
       "category": "Spoofs",
-      "stars": 448,
+      "stars": 449,
       "repo": "AlirezaParsi/COPG",
       "webui": true,
       "versions": [
