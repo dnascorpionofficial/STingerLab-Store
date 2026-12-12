@@ -808,7 +808,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7776,
+      "stars": 7777,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
@@ -1491,7 +1491,7 @@
       "homepage": "https://github.com/VD171/VD-dropbear",
       "license": "Apache-2.0",
       "category": "SSH",
-      "stars": 32,
+      "stars": 33,
       "repo": "VD171/VD-dropbear",
       "webui": true,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/VD171/VD-Google",
       "license": "AGPL-3.0",
       "category": "Google",
-      "stars": 167,
+      "stars": 168,
       "repo": "VD171/VD-Google",
       "webui": true,
       "versions": [
@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/VD171/VD-Backup",
       "license": "AGPL-3.0",
       "category": "Backup",
-      "stars": 124,
+      "stars": 125,
       "repo": "VD171/VD-Backup",
       "webui": true,
       "versions": [
@@ -1623,7 +1623,7 @@
       "homepage": "https://github.com/VD171/VD-Installer",
       "license": "AGPL-3.0",
       "category": "Installer",
-      "stars": 42,
+      "stars": 43,
       "repo": "VD171/VD-Installer",
       "webui": true,
       "versions": [
@@ -1697,7 +1697,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7776,
+      "stars": 7777,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "split": true,
