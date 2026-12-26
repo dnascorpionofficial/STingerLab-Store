@@ -57,9 +57,9 @@ DEBUG = re.compile(r"debug", re.I)
 
 MODULE_KEYS = (
     "id", "name", "author", "description", "icon", "homepage", "license",
-    "category", "stars", "repo", "webui", "split", "versions",
+    "category", "stars", "archived", "repo", "webui", "split", "versions",
 )
-DETAIL_FIELDS = ("id", "name", "author", "description", "homepage", "license", "category")
+DETAIL_FIELDS = ("id", "name", "author", "description", "homepage", "license", "category", "archived")
 SUBJECT_LIMIT = 72
 GROUP_LIMIT = 8
 TINY = {
@@ -1128,6 +1128,11 @@ def main():
     write_entries(entries)
     prune_icons(modules)
     modules.sort(key=lambda m: m["name"].lower())
+    modules = [
+        {**{k: v for k, v in m.items() if k != "archived"},
+         **({"archived": True} if TAGS.get(m["repo"].lower()) == "archived" else {})}
+        for m in modules
+    ]
     write_modules(modules)
     write_tracked(entries, modules, failed)
     skips = save_skipped(skipped_rows, entries, ok_repos)
