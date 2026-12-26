@@ -602,7 +602,7 @@
       "homepage": "https://github.com/j-hc/revanced-magisk-module",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 7813,
+      "stars": 7814,
       "repo": "j-hc/revanced-magisk-module",
       "webui": false,
       "versions": [
@@ -916,7 +916,7 @@
       "homepage": "https://github.com/JingMatrix/NeoZygisk",
       "license": "GPL-3.0",
       "category": "Zygisk",
-      "stars": 2767,
+      "stars": 2768,
       "repo": "JingMatrix/NeoZygisk",
       "webui": false,
       "versions": [
@@ -1525,7 +1525,7 @@
       "homepage": "https://github.com/5ec1cff/TrickyStore",
       "license": "",
       "category": "Integrity",
-      "stars": 6578,
+      "stars": 6577,
       "repo": "5ec1cff/TrickyStore",
       "webui": false,
       "versions": [
@@ -1559,7 +1559,7 @@
       "homepage": "https://github.com/beakthoven/TrickyStoreOSS",
       "license": "GPL-3.0",
       "category": "Integrity",
-      "stars": 1652,
+      "stars": 1651,
       "repo": "beakthoven/TrickyStoreOSS",
       "webui": false,
       "versions": [
@@ -1759,7 +1759,7 @@
       "homepage": "https://github.com/JingMatrix/Vector",
       "license": "GPL-3.0",
       "category": "LSPosed",
-      "stars": 13704,
+      "stars": 13705,
       "repo": "JingMatrix/Vector",
       "webui": false,
       "versions": [
@@ -1969,7 +1969,7 @@
       "homepage": "https://github.com/Dr-TSNG/ZygiskNext",
       "license": "",
       "category": "Zygisk",
-      "stars": 11805,
+      "stars": 11806,
       "repo": "Dr-TSNG/ZygiskNext",
       "webui": true,
       "versions": [
