@@ -1,6 +1,6 @@
 # STingerLab-SN Store by [dnascorpionofficial](https://github.com/dnascorpionofficial)
 
-**55 repos** · **56 modules**
+**56 repos** · **57 modules**
 
 Auto-generated, don't edit. Add or remove in `repos.txt`.
 
@@ -59,6 +59,7 @@ Auto-generated, don't edit. Add or remove in `repos.txt`.
 | VDInstaller | [VD171/VD-Installer](https://github.com/VD171/VD-Installer) | Installer | ✅ |
 | Vector | [JingMatrix/Vector](https://github.com/JingMatrix/Vector) | LSPosed | ✅ |
 | WiFi Config Tuner | [sms1sis/WiFi-Config-Tuner](https://github.com/sms1sis/WiFi-Config-Tuner) | — | ✅ |
+| Yet Another Bootloop Protector | [Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector](https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector) | Bootloop Protector | ✅ |
 | YukiZygisk | [Rouyashiki/YukiZygisk](https://github.com/Rouyashiki/YukiZygisk) | Zygisk | ✅ |
 | ZNNext | [VeryBaaad/ZNNext](https://github.com/VeryBaaad/ZNNext) | — | ✅ |
 | Zygisk - FuseHide | [XiaoTong6666/FuseHide](https://github.com/XiaoTong6666/FuseHide) | — | ✅ |

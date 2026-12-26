@@ -8,7 +8,7 @@ STingerLab-SN Store by dnascorpionofficial
 # https://github.com/owner/name.git
 
 ADD_REPOS BELOW 👇
-1. https://github.com/Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector | Bootloop Protector
+1.
 2.
 
 REMOVE_REPOS BELOW 👇

@@ -137,6 +137,11 @@
       "state": ""
     },
     {
+      "repo": "Magisk-Modules-Alt-Repo/YetAnotherBootloopProtector",
+      "category": "Bootloop Protector",
+      "state": ""
+    },
+    {
       "repo": "maxsteeel/nomount",
       "category": "MetaModule",
       "state": ""
