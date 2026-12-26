@@ -1235,6 +1235,7 @@
       "license": "GPL-3.0",
       "category": "LSPosed",
       "stars": 908,
+      "archived": true,
       "repo": "ThePedroo/ReLSPosed",
       "webui": false,
       "versions": [
