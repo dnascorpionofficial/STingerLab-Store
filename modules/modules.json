@@ -248,7 +248,7 @@
       "homepage": "https://github.com/LyraVoid/Cofflon",
       "license": "GPL-3.0",
       "category": "",
-      "stars": 60,
+      "stars": 61,
       "repo": "LyraVoid/Cofflon",
       "webui": false,
       "versions": [
@@ -956,7 +956,7 @@
       "homepage": "https://github.com/maxsteeel/nomount",
       "license": "GPL-3.0",
       "category": "MetaModule",
-      "stars": 895,
+      "stars": 896,
       "repo": "maxsteeel/nomount",
       "webui": true,
       "versions": [
